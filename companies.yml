@@ -782,9 +782,9 @@ companies:
   - {name: "Mynaric", type: arbeitsagentur, employer: "Mynaric", tier: slow}
   - {name: "Constellr", type: arbeitsagentur, employer: "Constellr", tier: slow}
   - {name: "OroraTech", type: arbeitsagentur, employer: "OroraTech", tier: slow}
-  - {name: "Reflex Aerospace", type: arbeitsagentur, employer: "Reflex Aerospace", tier: slow}
+  - {name: "Reflex Aerospace", type: personio, subdomain: "reflex-aerospace-gmbh"}
   - {name: "Polaris Raumflugzeuge", type: arbeitsagentur, employer: "Polaris Raumflugzeuge", tier: slow}
-  - {name: "HyImpulse", type: arbeitsagentur, employer: "HyImpulse", tier: slow}
+  - {name: "HyImpulse", type: personio, subdomain: "hyimpulse-technologies-gmbh", tld: "com"}
   - {name: "Auterion", type: arbeitsagentur, employer: "Auterion", tier: slow}
   - {name: "Dedrone", type: arbeitsagentur, employer: "Dedrone", tier: slow}
   - {name: "Alpine Eagle", type: arbeitsagentur, employer: "Alpine Eagle", tier: slow}
@@ -1059,3 +1059,28 @@ companies:
   - {name: "Regierungspräsidium Stuttgart", type: arbeitsagentur, employer: "Regierungspräsidium Stuttgart", where: "Stuttgart", radius_km: 50, beamte: true, include: [ingenieur, engineer, techni, regierungs, beamt, verbeamt, referent, sachbearbeit, sachgebiet, fertigung, produktion, luftfahrt, prüf, qualit, entwicklung, konstruk, instandhaltung, mint, naturwissenschaft, physik, systemingenieur, projektingenieur, konfiguration, rüstung, wehrtechnik, bauingenieur, maschinenbau, elektrotechnik, mechatronik], tier: slow}
   - {name: "Freie und Hansestadt Hamburg", type: arbeitsagentur, employer: "Freie und Hansestadt Hamburg", where: "Hamburg", radius_km: 50, beamte: true, include: [ingenieur, engineer, techni, regierungs, beamt, verbeamt, referent, sachbearbeit, sachgebiet, fertigung, produktion, luftfahrt, prüf, qualit, entwicklung, konstruk, instandhaltung, mint, naturwissenschaft, physik, systemingenieur, projektingenieur, konfiguration, rüstung, wehrtechnik, bauingenieur, maschinenbau, elektrotechnik, mechatronik], tier: slow}
   - {name: "Bundesagentur für Arbeit (technical posts)", type: arbeitsagentur, employer: "Bundesagentur für Arbeit", beamte: true, include: [ingenieur, engineer, techni, regierungs, beamt, verbeamt, referent, sachbearbeit, sachgebiet, fertigung, produktion, luftfahrt, prüf, qualit, entwicklung, konstruk, instandhaltung, mint, naturwissenschaft, physik, systemingenieur, projektingenieur, konfiguration, rüstung, wehrtechnik, bauingenieur, maschinenbau, elektrotechnik, mechatronik], tier: slow}
+
+  # ---- Dec 2026: space and defence expansion (German military space budget) ---------------------
+  # Own career sites
+  - {name: "LiveEO", type: personio, subdomain: "liveeo-gmbh", locations: de}
+  - {name: "Vyoma", type: personio, subdomain: "vyoma-gmbh"}
+  - {name: "DCUBED", type: personio, subdomain: "dcubed"}
+  # Agency fallback (hidden unless "Include agency listings" is on)
+  - {name: "SpaceTech (Immenstaad)", type: arbeitsagentur, employer: "SpaceTech", tier: slow}
+  - {name: "IABG", type: arbeitsagentur, employer: "IABG", tier: slow}
+  - {name: "Exolaunch", type: arbeitsagentur, employer: "Exolaunch", tier: slow}
+  - {name: "Marble Imaging", type: arbeitsagentur, employer: "Marble Imaging", tier: slow}
+  - {name: "Berlin Space Technologies", type: arbeitsagentur, employer: "Berlin Space Technologies", tier: slow}
+  - {name: "German Orbital Systems", type: arbeitsagentur, employer: "German Orbital Systems", tier: slow}
+  - {name: "ND SatCom", type: arbeitsagentur, employer: "ND SatCom", tier: slow}
+  - {name: "ZARM Technik", type: arbeitsagentur, employer: "ZARM Technik", tier: slow}
+  - {name: "Vectronic Aerospace", type: arbeitsagentur, employer: "Vectronic", tier: slow}
+  - {name: "Azur Space", type: arbeitsagentur, employer: "AZUR SPACE", tier: slow}
+  - {name: "Deutsche Aircraft", type: arbeitsagentur, employer: "Deutsche Aircraft", tier: slow}
+  - {name: "AIM Infrarot-Module", type: arbeitsagentur, employer: "AIM Infrarot-Module", tier: slow}
+  - {name: "Junghans Defence", type: arbeitsagentur, employer: "Junghans", tier: slow}
+  - {name: "Nitrochemie", type: arbeitsagentur, employer: "Nitrochemie", tier: slow}
+  - {name: "PLATH", type: arbeitsagentur, employer: "PLATH", tier: slow}
+  - {name: "Blackned", type: arbeitsagentur, employer: "Blackned", tier: slow}
+  - {name: "Hypersonica", type: arbeitsagentur, employer: "Hypersonica", tier: slow}
+  - {name: "Wingcopter", type: arbeitsagentur, employer: "Wingcopter", tier: slow}
