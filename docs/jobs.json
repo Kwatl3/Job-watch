@@ -1435,7 +1435,7 @@
   },
   "Akkodis": {
    "ok": true,
-   "count": 158,
+   "count": 157,
    "raw": 300
   },
   "ALB Fils Klinikum": {
@@ -3885,8 +3885,8 @@
   },
   "Airbus Defence and Space": {
    "ok": true,
-   "count": 97,
-   "raw": 194
+   "count": 96,
+   "raw": 193
   },
   "Dornier": {
    "ok": true,
@@ -3930,7 +3930,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
    "count": 6
   },
   "Cerebras": {
@@ -4616,7 +4616,7 @@
   "Pure Storage": {
    "ok": true,
    "count": 2,
-   "raw": 437
+   "raw": 438
   },
   "EdgeConnex": {
    "ok": true,
@@ -4851,7 +4851,7 @@
   "OpenAI": {
    "ok": true,
    "count": 0,
-   "raw": 884
+   "raw": 883
   },
   "ClickHouse": {
    "ok": true,
@@ -4876,7 +4876,7 @@
   "Graphcore": {
    "ok": true,
    "count": 0,
-   "raw": 152
+   "raw": 151
   },
   "Scale AI": {
    "ok": true,
@@ -4886,7 +4886,7 @@
   "Databricks": {
    "ok": true,
    "count": 2,
-   "raw": 845
+   "raw": 846
   },
   "Anthropic": {
    "ok": true,
@@ -9342,7 +9342,8 @@
    "posted": "2026-12-04",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-04T08:31:21+00:00"
+   "first_seen": "2026-12-04T08:31:21+00:00",
+   "closed_at": "2026-12-07T04:30:15+00:00"
   },
   {
    "company": "Akkodis",
@@ -31722,10 +31723,10 @@
   },
   {
    "company": "Hensoldt",
-   "id": "https://jobs.hensoldt.net/job/Pforzheim-Testingenieur-f%C3%BCr-Validation-&-Verification-%28mwd%29-75179/1377345855/",
+   "id": "https://jobs.hensoldt.net/job/Pforzheim-Testingenieur-f%C3%BCr-Validation-&-Verification-%28mwd%29-75179/1377362755/",
    "title": "Testingenieur für Validation & Verification (m/w/d)",
    "location": "Pforzheim, DE, 75179",
-   "url": "https://jobs.hensoldt.net/job/Pforzheim-Testingenieur-f%C3%BCr-Validation-&-Verification-%28mwd%29-75179/1377345855/",
+   "url": "https://jobs.hensoldt.net/job/Pforzheim-Testingenieur-f%C3%BCr-Validation-&-Verification-%28mwd%29-75179/1377362755/",
    "posted": "2026-11-17",
    "match": 1,
    "src": "site",
@@ -31733,10 +31734,10 @@
   },
   {
    "company": "Hensoldt",
-   "id": "https://jobs.hensoldt.net/job/Pforzheim-Testingenieur-f%C3%BCr-Validation-&-Verification-%28mwd%29-75179/1377362755/",
+   "id": "https://jobs.hensoldt.net/job/Pforzheim-Testingenieur-f%C3%BCr-Validation-&-Verification-%28mwd%29-75179/1377345855/",
    "title": "Testingenieur für Validation & Verification (m/w/d)",
    "location": "Pforzheim, DE, 75179",
-   "url": "https://jobs.hensoldt.net/job/Pforzheim-Testingenieur-f%C3%BCr-Validation-&-Verification-%28mwd%29-75179/1377362755/",
+   "url": "https://jobs.hensoldt.net/job/Pforzheim-Testingenieur-f%C3%BCr-Validation-&-Verification-%28mwd%29-75179/1377345855/",
    "posted": "2026-11-17",
    "match": 1,
    "src": "site",
@@ -36950,7 +36951,7 @@
    "company": "Hensoldt",
    "id": "https://jobs.hensoldt.net/job/Wilhelmshaven-Techn_-Projektleiter-Maritime-%28Technische-Systemintegration%29-%28wmd%29-26389/1374371155/",
    "title": "Techn. Projektleiter Maritime (Technische Systemintegration) (w/m/d)",
-   "location": "Rostock, DE, 18057 • Kiel, DE, 24114 • Fürstenfeldbruck, DE, 82256 • Fürstenfeldbruck, DE, 82256 • Fürstenfeldbruck, DE, 82256 • Hamburg, DE, 22335 • Kiel, DE, 24145 • Fürstenfeldbruck, DE, 82256 • Wilhelmshaven, DE, 26389",
+   "location": "Hamburg, DE, 22335 • Rostock, DE, 18057 • Fürstenfeldbruck, DE, 82256 • Fürstenfeldbruck, DE, 82256 • Kiel, DE, 24145 • Kiel, DE, 24114 • Fürstenfeldbruck, DE, 82256 • Fürstenfeldbruck, DE, 82256 • Wilhelmshaven, DE, 26389",
    "url": "https://jobs.hensoldt.net/job/Wilhelmshaven-Techn_-Projektleiter-Maritime-%28Technische-Systemintegration%29-%28wmd%29-26389/1374371155/",
    "posted": "2026-11-24",
    "match": 1,
@@ -38140,7 +38141,7 @@
    "company": "Hensoldt",
    "id": "https://jobs.hensoldt.net/job/Ulm-Projektleiter-Exportkontrolle-compliance-%28wmd%29-89077/1350684755/",
    "title": "Projektleiter Exportkontrolle/-compliance (w/m/d)",
-   "location": "Oberkochen, DE, 73447 • Taufkirchen, DE, 82024 • Ulm, DE, 89077",
+   "location": "Taufkirchen, DE, 82024 • Oberkochen, DE, 73447 • Ulm, DE, 89077",
    "url": "https://jobs.hensoldt.net/job/Ulm-Projektleiter-Exportkontrolle-compliance-%28wmd%29-89077/1350684755/",
    "posted": "2026-11-19",
    "match": 1,
@@ -62628,18 +62629,6 @@
    "closed_at": "2026-11-30T09:43:08+00:00"
   },
   {
-   "company": "CERN",
-   "id": "744000161809414",
-   "title": "Junior Distributed Storage Engineer (IT-SD-PDS-2026-246-GRAE)",
-   "location": "Geneva, CH",
-   "url": "https://jobs.smartrecruiters.com/CERN/744000161809414",
-   "posted": "2026-11-16",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-11-16T18:18:22+00:00",
-   "closed_at": "2026-11-22T23:30:31+00:00"
-  },
-  {
    "company": "Bertrandt",
    "id": "12288-5001694858-S",
    "title": "Ingenieur Prozessentwicklung Metallätzen (m/w/d)",
@@ -77591,7 +77580,7 @@
    "company": "Hensoldt",
    "id": "https://jobs.hensoldt.net/job/F%C3%BCrstenfeldbruck-Musterpr%C3%BCfingenieur-Electrics-Avionics-%28wmd%29-82256/1334924355/",
    "title": "Musterprüfingenieur Electrics / Avionics (w/m/d)",
-   "location": "Koblenz, DE, 56073 • Kiel, DE, 24145 • Wilhelmshaven, DE, 26389 • Köln, DE, 50676 • Kiel, DE, 24114 • Bonn, DE, 53175 • Köln, DE, 51147 • Fürstenfeldbruck, DE, 82256",
+   "location": "Kiel, DE, 24114 • Wilhelmshaven, DE, 26389 • Kiel, DE, 24145 • Bonn, DE, 53175 • Köln, DE, 50676 • Koblenz, DE, 56073 • Köln, DE, 51147 • Fürstenfeldbruck, DE, 82256",
    "url": "https://jobs.hensoldt.net/job/F%C3%BCrstenfeldbruck-Musterpr%C3%BCfingenieur-Electrics-Avionics-%28wmd%29-82256/1334924355/",
    "posted": "2026-11-30",
    "match": 1,
@@ -81389,10 +81378,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892971002",
+   "id": "8892965002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Remote - Germany",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
+   "location": "Amsterdam, Netherlands",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
    "posted": "2026-12-04T04:21:30-05:00",
    "match": 2,
    "src": "site",
@@ -81400,10 +81389,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892965002",
+   "id": "8892971002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Amsterdam, Netherlands",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
+   "location": "Remote - Germany",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
    "posted": "2026-12-04T04:21:30-05:00",
    "match": 2,
    "src": "site",
@@ -91996,6 +91985,28 @@
   },
   {
    "company": "Hensoldt",
+   "id": "https://jobs.hensoldt.net/job/Oberkochen-Systemingenieur-f%C3%BCr-EMV-%28wmd%29-73447/1355538655/",
+   "title": "Systemingenieur für EMV (w/m/d)",
+   "location": "Oberkochen, DE, 73447",
+   "url": "https://jobs.hensoldt.net/job/Oberkochen-Systemingenieur-f%C3%BCr-EMV-%28wmd%29-73447/1355538655/",
+   "posted": "2026-12-07",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
+   "company": "Hensoldt",
+   "id": "https://jobs.hensoldt.net/job/Ulm-Senior-Systems-Engineer-Avionics-Communication-Systems-%28wmd%29-89077/1355587355/",
+   "title": "Senior Systems Engineer Avionics / Communication Systems (w/m/d)",
+   "location": "Ulm, DE, 89077 • Fürstenfeldbruck, DE, 82256 • Fürstenfeldbruck, DE, 82256 • Ulm, DE, 89077 • Ulm, DE, 89077 • Fürstenfeldbruck, DE, 82256 • Ulm, DE, 89077 • Fürstenfeldbruck, DE, 82256 • Ulm, DE, 89077",
+   "url": "https://jobs.hensoldt.net/job/Ulm-Senior-Systems-Engineer-Avionics-Communication-Systems-%28wmd%29-89077/1355587355/",
+   "posted": "2026-12-07",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
+   "company": "Hensoldt",
    "id": "https://jobs.hensoldt.net/job/Immenstaad-Systemingenieur-f%C3%BCr-System-Testframework-im-Bereich-Missionsplanung-%28wmd%29-88090/1363666855/",
    "title": "Systemingenieur für System-Testframework im Bereich Missionsplanung (w/m/d)",
    "location": "Immenstaad, DE, 88090",
@@ -92031,7 +92042,7 @@
    "company": "Hensoldt",
    "id": "https://jobs.hensoldt.net/job/F%C3%BCrstenfeldbruck-Senior-Systems-Engineer-Avionics-Communication-Systems-%28wmd%29-82256/1349445655/",
    "title": "Senior Systems Engineer Avionics / Communication Systems (w/m/d)",
-   "location": "Ulm, DE, 89077 • Fürstenfeldbruck, DE, 82256 • Ulm, DE, 89077 • Ulm, DE, 89077 • Ulm, DE, 89077 • Ulm, DE, 89077 • Fürstenfeldbruck, DE, 82256 • Fürstenfeldbruck, DE, 82256 • Fürstenfeldbruck, DE, 82256",
+   "location": "Ulm, DE, 89077 • Ulm, DE, 89077 • Fürstenfeldbruck, DE, 82256 • Fürstenfeldbruck, DE, 82256 • Ulm, DE, 89077 • Ulm, DE, 89077 • Fürstenfeldbruck, DE, 82256 • Ulm, DE, 89077 • Fürstenfeldbruck, DE, 82256",
    "url": "https://jobs.hensoldt.net/job/F%C3%BCrstenfeldbruck-Senior-Systems-Engineer-Avionics-Communication-Systems-%28wmd%29-82256/1349445655/",
    "posted": "2026-12-05",
    "match": 1,
@@ -92106,10 +92117,10 @@
   },
   {
    "company": "Hensoldt",
-   "id": "https://jobs.hensoldt.net/job/Ulm-Senior-Systemingenieur-luftgest%C3%BCtzte-Aufkl%C3%A4rung-%28wmd%29-89077/1370452655/",
+   "id": "https://jobs.hensoldt.net/job/Ulm-Senior-Systemingenieur-luftgest%C3%BCtzte-Aufkl%C3%A4rung-%28wmd%29-89077/1330050455/",
    "title": "Senior Systemingenieur luftgestützte Aufklärung (w/m/d)",
    "location": "Ulm, DE, 89077",
-   "url": "https://jobs.hensoldt.net/job/Ulm-Senior-Systemingenieur-luftgest%C3%BCtzte-Aufkl%C3%A4rung-%28wmd%29-89077/1370452655/",
+   "url": "https://jobs.hensoldt.net/job/Ulm-Senior-Systemingenieur-luftgest%C3%BCtzte-Aufkl%C3%A4rung-%28wmd%29-89077/1330050455/",
    "posted": "2026-12-02",
    "match": 1,
    "src": "site",
@@ -92117,10 +92128,10 @@
   },
   {
    "company": "Hensoldt",
-   "id": "https://jobs.hensoldt.net/job/Ulm-Senior-Systemingenieur-luftgest%C3%BCtzte-Aufkl%C3%A4rung-%28wmd%29-89077/1330050455/",
+   "id": "https://jobs.hensoldt.net/job/Ulm-Senior-Systemingenieur-luftgest%C3%BCtzte-Aufkl%C3%A4rung-%28wmd%29-89077/1370452655/",
    "title": "Senior Systemingenieur luftgestützte Aufklärung (w/m/d)",
    "location": "Ulm, DE, 89077",
-   "url": "https://jobs.hensoldt.net/job/Ulm-Senior-Systemingenieur-luftgest%C3%BCtzte-Aufkl%C3%A4rung-%28wmd%29-89077/1330050455/",
+   "url": "https://jobs.hensoldt.net/job/Ulm-Senior-Systemingenieur-luftgest%C3%BCtzte-Aufkl%C3%A4rung-%28wmd%29-89077/1370452655/",
    "posted": "2026-12-02",
    "match": 1,
    "src": "site",
@@ -92617,7 +92628,7 @@
    "company": "Hensoldt",
    "id": "https://jobs.hensoldt.net/job/F%C3%BCrstenfeldbruck-Musterpr%C3%BCfingenieur-Electrics-Avionics-%28wmd%29-82256/1334923755/",
    "title": "Musterprüfingenieur Electrics / Avionics (w/m/d)",
-   "location": "Köln, DE, 51147 • Koblenz, DE, 56073 • Bremen, DE, 28757 • Bremen, DE, 28757 • Kiel, DE, 24114 • Köln, DE, 50676 • Hamburg, DE, 22335 • Kiel, DE, 24145 • Wilhelmshaven, DE, 26389 • Fürstenfeldbruck, DE, 82256",
+   "location": "Wilhelmshaven, DE, 26389 • Kiel, DE, 24145 • Hamburg, DE, 22335 • Köln, DE, 51147 • Kiel, DE, 24114 • Köln, DE, 50676 • Koblenz, DE, 56073 • Bremen, DE, 28757 • Bremen, DE, 28757 • Fürstenfeldbruck, DE, 82256",
    "url": "https://jobs.hensoldt.net/job/F%C3%BCrstenfeldbruck-Musterpr%C3%BCfingenieur-Electrics-Avionics-%28wmd%29-82256/1334923755/",
    "posted": "2026-11-30",
    "match": 1,
@@ -92982,7 +92993,7 @@
    "company": "Hensoldt",
    "id": "https://jobs.hensoldt.net/job/Ulm-Finance-Accountant-Process-Specialist-%28wmd%29-89077/1353693555/",
    "title": "Finance Accountant Process Specialist (w/m/d)",
-   "location": "Fürstenfeldbruck, DE, 82256 • Taufkirchen, DE, 82024 • Ulm, DE, 89077",
+   "location": "Taufkirchen, DE, 82024 • Fürstenfeldbruck, DE, 82256 • Ulm, DE, 89077",
    "url": "https://jobs.hensoldt.net/job/Ulm-Finance-Accountant-Process-Specialist-%28wmd%29-89077/1353693555/",
    "posted": "2026-11-19",
    "match": 1,
@@ -93251,7 +93262,7 @@
    "company": "Hensoldt",
    "id": "https://jobs.hensoldt.net/job/Ulm-Chief-Engineer-%28wmd%29-89077/1355586655/",
    "title": "Chief Engineer (w/m/d)",
-   "location": "Fürstenfeldbruck, DE, 82256 • Fürstenfeldbruck, DE, 82256 • Ulm, DE, 89077 • Ulm, DE, 89077 • Fürstenfeldbruck, DE, 82256 • Fürstenfeldbruck, DE, 82256 • Ulm, DE, 89077 • Ulm, DE, 89077 • Ulm, DE, 89077",
+   "location": "Ulm, DE, 89077 • Fürstenfeldbruck, DE, 82256 • Ulm, DE, 89077 • Fürstenfeldbruck, DE, 82256 • Fürstenfeldbruck, DE, 82256 • Ulm, DE, 89077 • Fürstenfeldbruck, DE, 82256 • Ulm, DE, 89077 • Ulm, DE, 89077",
    "url": "https://jobs.hensoldt.net/job/Ulm-Chief-Engineer-%28wmd%29-89077/1355586655/",
    "posted": "2026-11-12",
    "match": 1,
@@ -93359,17 +93370,6 @@
   },
   {
    "company": "Hensoldt",
-   "id": "https://jobs.hensoldt.net/job/Oberkochen-Systemingenieur-f%C3%BCr-EMV-%28wmd%29-73447/1355538655/",
-   "title": "Systemingenieur für EMV (w/m/d)",
-   "location": "Oberkochen, DE, 73447",
-   "url": "https://jobs.hensoldt.net/job/Oberkochen-Systemingenieur-f%C3%BCr-EMV-%28wmd%29-73447/1355538655/",
-   "posted": "2026-11-08",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
-   "company": "Hensoldt",
    "id": "https://jobs.hensoldt.net/job/Ulm-Systemingenieur-Eurofighter-DASS-Back-Office-%28wmd%29-89077/1364463155/",
    "title": "Systemingenieur Eurofighter DASS Back-Office (w/m/d)",
    "location": "Ulm, DE, 89077",
@@ -93379,17 +93379,6 @@
    "src": "site",
    "first_seen": "2026-10-09T06:06:52+00:00",
    "closed_at": "2026-12-04T17:51:52+00:00"
-  },
-  {
-   "company": "Hensoldt",
-   "id": "https://jobs.hensoldt.net/job/Ulm-Senior-Systems-Engineer-Avionics-Communication-Systems-%28wmd%29-89077/1355587355/",
-   "title": "Senior Systems Engineer Avionics / Communication Systems (w/m/d)",
-   "location": "Ulm, DE, 89077 • Ulm, DE, 89077 • Fürstenfeldbruck, DE, 82256 • Ulm, DE, 89077 • Fürstenfeldbruck, DE, 82256 • Fürstenfeldbruck, DE, 82256 • Fürstenfeldbruck, DE, 82256 • Ulm, DE, 89077 • Ulm, DE, 89077",
-   "url": "https://jobs.hensoldt.net/job/Ulm-Senior-Systems-Engineer-Avionics-Communication-Systems-%28wmd%29-89077/1355587355/",
-   "posted": "2026-11-08",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
   },
   {
    "company": "Isar Aerospace",
@@ -97074,7 +97063,8 @@
    "first_seen": "2026-10-08T15:38:14+00:00",
    "seed": true,
    "src": "agency",
-   "employer": "Airbus Defence and Space GmbH"
+   "employer": "Airbus Defence and Space GmbH",
+   "closed_at": "2026-12-07T04:30:15+00:00"
   },
   {
    "company": "Airbus Defence and Space",
@@ -105105,34 +105095,6 @@
    "employer": "Aesculap AG"
   },
   {
-   "company": "Rud. Otto Meyer Technik",
-   "id": "18041-0064670089-S",
-   "title": "CAD-Konstrukteur (m/w/d), Technischer Systemplaner (m/w/d) für elektronische Systeme",
-   "location": "Düsseldorf, Nordrhein Westfalen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18041-0064670089-S",
-   "posted": "2026-05-11",
-   "match": 2,
-   "first_seen": "2026-10-08T13:38:18+00:00",
-   "seed": true,
-   "src": "agency",
-   "employer": "Rud. Otto Meyer Technik GmbH & Co. KG, Service & FM NL Bremen/ Hannover",
-   "closed_at": "2026-11-22T23:30:31+00:00"
-  },
-  {
-   "company": "Rud. Otto Meyer Technik",
-   "id": "18041-0064669249-S",
-   "title": "CAD-Konstrukteur (m/w/d), Technischer Systemplaner (m/w/d) für elektronische Systeme",
-   "location": "Frechen, Nordrhein Westfalen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18041-0064669249-S",
-   "posted": "2026-05-11",
-   "match": 2,
-   "first_seen": "2026-10-08T13:38:18+00:00",
-   "seed": true,
-   "src": "agency",
-   "employer": "Rud. Otto Meyer Technik GmbH & Co. KG, Service & FM NL Bremen/ Hannover",
-   "closed_at": "2026-11-22T23:30:31+00:00"
-  },
-  {
    "company": "Bardusch",
    "id": "10001-1003046714-S",
    "title": "Produktionsmitarbeiter (m/w/d) in der Wäscherei",
@@ -108580,5 +108542,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-06T23:11:24+00:00"
+ "updated": "2026-12-07T04:30:15+00:00"
 }
