@@ -980,8 +980,8 @@
  "companies": {
   "CERN": {
    "ok": true,
-   "count": 25,
-   "raw": 64
+   "count": 23,
+   "raw": 60
   },
   "Thales (Workday, Germany)": {
    "ok": false,
@@ -990,8 +990,8 @@
   },
   "ESA": {
    "ok": true,
-   "count": 16,
-   "raw": 29
+   "count": 18,
+   "raw": 31
   },
   "EUMETSAT": {
    "ok": true,
@@ -1091,7 +1091,7 @@
   "MTU Aero Engines": {
    "ok": true,
    "count": 1,
-   "raw": 75
+   "raw": 76
   },
   "Diehl": {
    "ok": false,
@@ -1105,13 +1105,13 @@
   },
   "Hensoldt": {
    "ok": true,
-   "count": 176,
-   "raw": 486
+   "count": 173,
+   "raw": 478
   },
   "TKMS": {
    "ok": true,
-   "count": 100,
-   "raw": 221
+   "count": 102,
+   "raw": 220
   },
   "RENK": {
    "ok": true,
@@ -1120,18 +1120,18 @@
   },
   "OHB": {
    "ok": true,
-   "count": 127,
-   "raw": 275
+   "count": 126,
+   "raw": 271
   },
   "Heckler & Koch": {
    "ok": true,
-   "count": 19,
-   "raw": 55
+   "count": 20,
+   "raw": 57
   },
   "Quantum Systems": {
    "ok": true,
-   "count": 15,
-   "raw": 217
+   "count": 14,
+   "raw": 212
   },
   "Terma": {
    "ok": true,
@@ -1191,7 +1191,7 @@
   "Naval": {
    "ok": true,
    "count": 0,
-   "raw": 1
+   "raw": 2
   },
   "Chantiers de l'Atlantique": {
    "ok": true,
@@ -1271,7 +1271,7 @@
   "Leonardo": {
    "ok": true,
    "count": 11,
-   "raw": 78
+   "raw": 80
   },
   "Fincantieri": {
    "ok": true,
@@ -1375,8 +1375,8 @@
   },
   "Rolls-Royce": {
    "ok": true,
-   "count": 19,
-   "raw": 37
+   "count": 21,
+   "raw": 41
   },
   "Babcock": {
    "ok": true,
@@ -1435,7 +1435,7 @@
   },
   "Akkodis": {
    "ok": true,
-   "count": 157,
+   "count": 154,
    "raw": 300
   },
   "ALB Fils Klinikum": {
@@ -1530,7 +1530,7 @@
   },
   "Bertrandt": {
    "ok": true,
-   "count": 124,
+   "count": 118,
    "raw": 300
   },
   "Beurer": {
@@ -3610,8 +3610,8 @@
   },
   "Lufthansa Technik": {
    "ok": true,
-   "count": 9,
-   "raw": 15
+   "count": 8,
+   "raw": 16
   },
   "Premium Aerotec": {
    "ok": true,
@@ -3621,12 +3621,12 @@
   "Airbus Helicopters": {
    "ok": true,
    "count": 3,
-   "raw": 13
+   "raw": 14
   },
   "Liebherr-Aerospace": {
    "ok": true,
-   "count": 35,
-   "raw": 55
+   "count": 39,
+   "raw": 61
   },
   "Collins Aerospace": {
    "ok": true,
@@ -3686,7 +3686,7 @@
   "Moog": {
    "ok": true,
    "count": 4,
-   "raw": 32
+   "raw": 31
   },
   "Spirit AeroSystems": {
    "ok": true,
@@ -3730,8 +3730,8 @@
   },
   "Jenoptik": {
    "ok": true,
-   "count": 8,
-   "raw": 182
+   "count": 29,
+   "raw": 50
   },
   "Carl Zeiss Optronics": {
    "ok": true,
@@ -3751,7 +3751,7 @@
   "Atlas Elektronik": {
    "ok": true,
    "count": 21,
-   "raw": 49
+   "raw": 47
   },
   "Vincorion": {
    "ok": true,
@@ -3766,7 +3766,7 @@
   "German Naval Yards": {
    "ok": true,
    "count": 0,
-   "raw": 0
+   "raw": 1
   },
   "Blohm+Voss": {
    "ok": true,
@@ -3791,7 +3791,7 @@
   "Dynamit Nobel Defence": {
    "ok": true,
    "count": 17,
-   "raw": 38
+   "raw": 39
   },
   "Hirtenberger": {
    "ok": true,
@@ -3870,8 +3870,8 @@
   },
   "The Exploration Company": {
    "ok": true,
-   "count": 80,
-   "raw": 131
+   "count": 81,
+   "raw": 133
   },
   "Autoflug": {
    "ok": true,
@@ -3885,8 +3885,8 @@
   },
   "Airbus Defence and Space": {
    "ok": true,
-   "count": 96,
-   "raw": 193
+   "count": 95,
+   "raw": 190
   },
   "Dornier": {
    "ok": true,
@@ -3906,7 +3906,7 @@
   "Safran Electronics": {
    "ok": true,
    "count": 4,
-   "raw": 8
+   "raw": 6
   },
   "Safran Landing Systems": {
    "ok": true,
@@ -3930,7 +3930,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
+   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
    "count": 6
   },
   "Cerebras": {
@@ -3941,12 +3941,12 @@
   "Lambda": {
    "ok": true,
    "count": 0,
-   "raw": 106
+   "raw": 108
   },
   "CoreWeave": {
    "ok": true,
    "count": 0,
-   "raw": 331
+   "raw": 330
   },
   "Infineon Technologies": {
    "ok": true,
@@ -4069,9 +4069,9 @@
    "raw": 15
   },
   "Northern Data": {
-   "ok": true,
-   "count": 0,
-   "raw": 0
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "count": 0
   },
   "IONOS": {
    "ok": true,
@@ -4161,7 +4161,7 @@
   "Formlabs": {
    "ok": true,
    "count": 2,
-   "raw": 278
+   "raw": 276
   },
   "Carbon": {
    "ok": false,
@@ -4176,7 +4176,7 @@
   "Protolabs": {
    "ok": true,
    "count": 0,
-   "raw": 76
+   "raw": 75
   },
   "EOS (additive)": {
    "ok": true,
@@ -4286,22 +4286,22 @@
   "Tenstorrent": {
    "ok": true,
    "count": 3,
-   "raw": 140
+   "raw": 141
   },
   "Nebius": {
    "ok": true,
-   "count": 13,
-   "raw": 340
+   "count": 14,
+   "raw": 346
   },
   "Together AI": {
    "ok": true,
    "count": 0,
-   "raw": 82
+   "raw": 86
   },
   "Rocket Lab": {
    "ok": true,
    "count": 0,
-   "raw": 544
+   "raw": 539
   },
   "Lightmatter": {
    "ok": true,
@@ -4311,7 +4311,7 @@
   "Crusoe": {
    "ok": true,
    "count": 0,
-   "raw": 295
+   "raw": 294
   },
   "Etched": {
    "ok": true,
@@ -4575,8 +4575,8 @@
   },
   "Black Semiconductor": {
    "ok": true,
-   "count": 18,
-   "raw": 35
+   "count": 19,
+   "raw": 36
   },
   "d-Matrix": {
    "ok": true,
@@ -4616,7 +4616,7 @@
   "Pure Storage": {
    "ok": true,
    "count": 2,
-   "raw": 438
+   "raw": 442
   },
   "EdgeConnex": {
    "ok": true,
@@ -4655,8 +4655,8 @@
   },
   "Q.ANT": {
    "ok": true,
-   "count": 0,
-   "raw": 0
+   "count": 3,
+   "raw": 15
   },
   "Smart Photonics": {
    "ok": true,
@@ -4766,7 +4766,7 @@
   "Black Forest Labs": {
    "ok": true,
    "count": 0,
-   "raw": 21
+   "raw": 20
   },
   "Knowunity": {
    "ok": true,
@@ -4811,17 +4811,17 @@
   "Twenty": {
    "ok": true,
    "count": 0,
-   "raw": 46
+   "raw": 42
   },
   "Synthesia": {
    "ok": true,
    "count": 0,
-   "raw": 21
+   "raw": 22
   },
   "ElevenLabs": {
    "ok": true,
    "count": 0,
-   "raw": 95
+   "raw": 92
   },
   "Krea": {
    "ok": true,
@@ -4846,17 +4846,17 @@
   "Wayve": {
    "ok": true,
    "count": 0,
-   "raw": 146
+   "raw": 145
   },
   "OpenAI": {
    "ok": true,
    "count": 0,
-   "raw": 883
+   "raw": 884
   },
   "ClickHouse": {
    "ok": true,
    "count": 4,
-   "raw": 215
+   "raw": 212
   },
   "Parloa": {
    "ok": false,
@@ -4866,7 +4866,7 @@
   "Celonis": {
    "ok": true,
    "count": 8,
-   "raw": 237
+   "raw": 235
   },
   "Dataiku": {
    "ok": true,
@@ -4876,22 +4876,22 @@
   "Graphcore": {
    "ok": true,
    "count": 0,
-   "raw": 151
+   "raw": 144
   },
   "Scale AI": {
    "ok": true,
    "count": 0,
-   "raw": 160
+   "raw": 159
   },
   "Databricks": {
    "ok": true,
-   "count": 2,
-   "raw": 846
+   "count": 3,
+   "raw": 838
   },
   "Anthropic": {
    "ok": true,
    "count": 0,
-   "raw": 666
+   "raw": 674
   },
   "Vectara": {
    "ok": true,
@@ -4906,7 +4906,7 @@
   "Elastic": {
    "ok": true,
    "count": 0,
-   "raw": 366
+   "raw": 374
   },
   "Merantix": {
    "ok": true,
@@ -4916,7 +4916,7 @@
   "Wandelbots": {
    "ok": true,
    "count": 0,
-   "raw": 7
+   "raw": 8
   },
   "Alice & Bob": {
    "ok": true,
@@ -4926,7 +4926,7 @@
   "Scaleway": {
    "ok": true,
    "count": 0,
-   "raw": 35
+   "raw": 38
   },
   "Neura Robotics": {
    "ok": true,
@@ -4936,7 +4936,7 @@
   "Agile Robots": {
    "ok": true,
    "count": 2,
-   "raw": 72
+   "raw": 74
   },
   "Mercedes-Benz (Stuttgart region)": {
    "ok": true,
@@ -5670,7 +5670,7 @@
   },
   "Airbus (Hamburg)": {
    "ok": true,
-   "count": 26,
+   "count": 25,
    "raw": 50
   },
   "Airbus (Bremen)": {
@@ -5691,7 +5691,7 @@
   "Airbus Defence and Space (Munich/Ottobrunn)": {
    "ok": true,
    "count": 4,
-   "raw": 22
+   "raw": 21
   },
   "Airbus Helicopters (Donauwörth)": {
    "ok": true,
@@ -5700,8 +5700,8 @@
   },
   "Lufthansa Technik (Hamburg)": {
    "ok": true,
-   "count": 8,
-   "raw": 13
+   "count": 7,
+   "raw": 14
   },
   "Premium Aerotec (Varel/Bremen)": {
    "ok": true,
@@ -5716,7 +5716,7 @@
   "MTU Aero Engines (Munich)": {
    "ok": true,
    "count": 8,
-   "raw": 42
+   "raw": 40
   },
   "MTU Aero Engines (Hannover)": {
    "ok": true,
@@ -5725,8 +5725,8 @@
   },
   "Rolls-Royce (Dahlewitz/Berlin)": {
    "ok": true,
-   "count": 0,
-   "raw": 5
+   "count": 1,
+   "raw": 7
   },
   "Diehl Aviation (Hamburg)": {
    "ok": true,
@@ -5740,8 +5740,8 @@
   },
   "Hensoldt (Ulm/Oberkochen)": {
    "ok": true,
-   "count": 21,
-   "raw": 56
+   "count": 20,
+   "raw": 54
   },
   "OHB (Bremen)": {
    "ok": true,
@@ -5860,6 +5860,443 @@
   }
  },
  "jobs": [
+  {
+   "company": "Nebius",
+   "id": "5060187101",
+   "title": "Construction Project Manager",
+   "location": "Béthune, Pas-de-Calais, France",
+   "url": "https://careers.nebius.com/?gh_jid=5060187101",
+   "posted": "2026-12-07T10:37:41-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-07T16:09:14+00:00"
+  },
+  {
+   "company": "Databricks",
+   "id": "8720999002",
+   "title": "Sr. Solutions Architect - Manufacturing and Energy",
+   "location": "Munich, Germany",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8720999002",
+   "posted": "2026-12-07T06:35:03-05:00",
+   "match": 2,
+   "src": "site",
+   "first_seen": "2026-12-07T16:09:14+00:00"
+  },
+  {
+   "company": "Helsing",
+   "id": "5059749101",
+   "title": "Computational Aerodynamics Engineer",
+   "location": "Munich",
+   "url": "https://helsing.ai/jobs/5059749101?gh_jid=5059749101",
+   "posted": "2026-12-07T04:30:39-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-07T16:09:14+00:00"
+  },
+  {
+   "company": "TKMS",
+   "id": "16604-978831-008-S",
+   "title": "Zerspanungsmechaniker für 5-Achs-Fräsmaschinen (m/w/d)",
+   "employer": "TKMS GmbH",
+   "location": "Kiel, Schleswig Holstein",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-978831-008-S",
+   "posted": "2026-12-07",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-07T16:09:14+00:00"
+  },
+  {
+   "company": "TKMS",
+   "id": "16604-978825-008-S",
+   "title": "Zerspanungsmechaniker Fräsen (m/w/d)",
+   "employer": "TKMS GmbH",
+   "location": "Kiel, Schleswig Holstein",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-978825-008-S",
+   "posted": "2026-12-07",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-07T16:09:14+00:00"
+  },
+  {
+   "company": "TKMS",
+   "id": "16604-978834-008-S",
+   "title": "Zerspanungsmechaniker Drehtechnik (m/w/d)",
+   "employer": "TKMS GmbH",
+   "location": "Kiel, Schleswig Holstein",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-978834-008-S",
+   "posted": "2026-12-07",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-07T16:09:14+00:00"
+  },
+  {
+   "company": "TKMS",
+   "id": "16604-978840-008-S",
+   "title": "Vorrichtungskonstrukteur (m/w/d)",
+   "employer": "TKMS GmbH",
+   "location": "Kiel, Schleswig Holstein",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-978840-008-S",
+   "posted": "2026-12-07",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-07T16:09:14+00:00"
+  },
+  {
+   "company": "Heckler & Koch",
+   "id": "13635-js_rw_723_JB5307089-S",
+   "title": "Versuchstechniker (m/w/d) im Bereich Entwicklung / Labor",
+   "employer": "Heckler & Koch GmbH",
+   "location": "Oberndorf am Neckar, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-js_rw_723_JB5307089-S",
+   "posted": "2026-12-07",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-07T16:09:14+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5019091461-S",
+   "title": "Verification Engineer Test Automation (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "München, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5019091461-S",
+   "posted": "2026-12-07",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-07T16:09:14+00:00"
+  },
+  {
+   "company": "TKMS",
+   "id": "16604-978765-008-S",
+   "title": "Systemingenieur für Navigationssysteme (m/w/d)",
+   "employer": "TKMS GmbH",
+   "location": "Emden, Ostfriesland, Niedersachsen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-978765-008-S",
+   "posted": "2026-12-07",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-07T16:09:14+00:00"
+  },
+  {
+   "company": "TKMS",
+   "id": "16604-978767-008-S",
+   "title": "Systemingenieur für Elektrotechnik und Elektronik (m/w/d)",
+   "employer": "TKMS GmbH",
+   "location": "Emden, Ostfriesland, Niedersachsen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-978767-008-S",
+   "posted": "2026-12-07",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-07T16:09:14+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-647981-7878-7577-S",
+   "title": "System Engineer Netzwerk (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Nürnberg, Mittelfranken, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647981-7878-7577-S",
+   "posted": "2026-12-07",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-07T16:09:14+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-647974-7878-5638-S",
+   "title": "Strategischer Einkäufer - Mechanische Komponenten (m/w/d) Aerospace",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Parsdorf, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647974-7878-5638-S",
+   "posted": "2026-12-07",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-07T16:09:14+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5019295134-S",
+   "title": "Spezialist Produktionslogistik / Logistikprozesse (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "Linsengericht, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5019295134-S",
+   "posted": "2026-12-07",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-07T16:09:14+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5019282728-S",
+   "title": "Senior Wissenschaftler (m/w/d) Analytische Entwicklung & Mikrobiologie",
+   "employer": "Bertrandt AG",
+   "location": "Biberach an der Riß, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5019282728-S",
+   "posted": "2026-12-07",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-07T16:09:14+00:00"
+  },
+  {
+   "company": "TKMS",
+   "id": "16604-978822-008-S",
+   "title": "Qualitätssicherer Torpedorohr- und H2-Speicherfertigung (m/w/d)",
+   "employer": "TKMS GmbH",
+   "location": "Kiel, Schleswig Holstein",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-978822-008-S",
+   "posted": "2026-12-07",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-07T16:09:14+00:00"
+  },
+  {
+   "company": "TKMS",
+   "id": "16604-978814-008-S",
+   "title": "Qualitätssicherer Elektrik (m/w/d)",
+   "employer": "TKMS GmbH",
+   "location": "Kiel, Schleswig Holstein",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-978814-008-S",
+   "posted": "2026-12-07",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-07T16:09:14+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-646919-7878-7938-S",
+   "title": "Quality Manager - Automotive (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Rotenburg an der Fulda, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-646919-7878-7938-S",
+   "posted": "2026-12-07",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-07T16:09:14+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5019067985-S",
+   "title": "Projektingenieur im chemischen Anlagenbau (m/w/d) Schwerpunkt Feststoffverfahrenstechnik",
+   "employer": "Bertrandt AG",
+   "location": "Schwarzheide, Brandenburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5019067985-S",
+   "posted": "2026-12-07",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-07T16:09:14+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5019062731-S",
+   "title": "Projektingenieur (w/m/d) Automatisierungstechnik",
+   "employer": "Bertrandt AG",
+   "location": "Berlin, Berlin",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5019062731-S",
+   "posted": "2026-12-07",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-07T16:09:14+00:00"
+  },
+  {
+   "company": "Rolls-Royce",
+   "id": "10001-1004120650-S",
+   "title": "Procurement & Supply Chain Business Partnering Specialist",
+   "employer": "Rolls-Royce Deutschland Ltd & Co. KG",
+   "location": "Blankenfelde-Mahlow, Brandenburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004120650-S",
+   "posted": "2026-12-07",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-07T16:09:14+00:00"
+  },
+  {
+   "company": "Rolls-Royce (Dahlewitz/Berlin)",
+   "id": "10001-1004120650-S",
+   "title": "Procurement & Supply Chain Business Partnering Specialist",
+   "employer": "Rolls-Royce Deutschland Ltd & Co. KG",
+   "location": "Blankenfelde-Mahlow, Brandenburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004120650-S",
+   "posted": "2026-12-07",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-07T16:09:14+00:00"
+  },
+  {
+   "company": "Black Semiconductor",
+   "id": "937e5dfb-96fa-4d07-a79a-ff688c70dc28",
+   "title": "Process Integration Engineer - Graphene Template & Growth Module (f/m/d)",
+   "location": "Aachen, Germany",
+   "url": "https://jobs.ashbyhq.com/blacksemiconductor/937e5dfb-96fa-4d07-a79a-ff688c70dc28",
+   "posted": "2026-12-07",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-07T16:09:14+00:00"
+  },
+  {
+   "company": "The Exploration Company",
+   "id": "c7802db3-ffee-473d-bb2f-a22f9e4228c2",
+   "title": "Principal Configuration Manager",
+   "location": "Munich, Germany",
+   "url": "https://jobs.ashbyhq.com/the-exploration-company/c7802db3-ffee-473d-bb2f-a22f9e4228c2",
+   "posted": "2026-12-07",
+   "match": 2,
+   "src": "site",
+   "first_seen": "2026-12-07T16:09:14+00:00"
+  },
+  {
+   "company": "Heckler & Koch",
+   "id": "13635-js_rw_727_JB5313272-S",
+   "title": "Mitarbeiter Qualitätssicherung (m/w/d)",
+   "employer": "Heckler & Koch GmbH",
+   "location": "Oberndorf am Neckar, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-js_rw_727_JB5313272-S",
+   "posted": "2026-12-07",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-07T16:09:14+00:00"
+  },
+  {
+   "company": "Dornier",
+   "id": "13635-7c51c965_JB5303572-S",
+   "title": "Mechatroniker / Industriemechaniker (Feinmechaniker) / Optomechaniker (m/w/d) in der Metropolregion",
+   "employer": "Dornier MedTech Systems GmbH",
+   "location": "Weßling, Oberbayern, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-7c51c965_JB5303572-S",
+   "posted": "2026-12-07",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-07T16:09:14+00:00"
+  },
+  {
+   "company": "CERN",
+   "id": "744000165706309",
+   "title": "Mechanical Technician  (TE-VSC-SCC-2026-212-GRAE)",
+   "location": "Geneva, CH",
+   "url": "https://jobs.smartrecruiters.com/CERN/744000165706309",
+   "posted": "2026-12-07",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-07T16:09:14+00:00"
+  },
+  {
+   "company": "Rolls-Royce",
+   "id": "10001-1004120853-S",
+   "title": "Lean Leader / Operational Excellence Leader (w/m/d)",
+   "employer": "Rolls-Royce Deutschland Ltd & Co. KG",
+   "location": "Oberursel (Taunus), Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004120853-S",
+   "posted": "2026-12-07",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-07T16:09:14+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5019083026-S",
+   "title": "Ingenieur Verfahrenstechnik (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "Dresden, Sachsen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5019083026-S",
+   "posted": "2026-12-07",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-07T16:09:14+00:00"
+  },
+  {
+   "company": "TKMS",
+   "id": "16604-978845-008-S",
+   "title": "IT System Specialist – AI Platform und MLOps Engineer (m/w/d)",
+   "employer": "TKMS GmbH",
+   "location": "Kiel, Schleswig Holstein",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-978845-008-S",
+   "posted": "2026-12-07",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-07T16:09:14+00:00"
+  },
+  {
+   "company": "Liebherr-Aerospace",
+   "id": "10000-1208945757-S",
+   "title": "Gruppenleiter System Safety & Reliability Aerospace (m/w/d)",
+   "employer": "Liebherr-Aerospace Lindenberg GmbH",
+   "location": "Lindenberg im Allgäu, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208945757-S",
+   "posted": "2026-12-07",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-07T16:09:14+00:00"
+  },
+  {
+   "company": "Liebherr-Aerospace",
+   "id": "10000-1208943018-S",
+   "title": "Gruppenleiter System Design & Integration Aerospace (m/w/d)",
+   "employer": "Liebherr-Aerospace Lindenberg GmbH",
+   "location": "Lindenberg im Allgäu, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208943018-S",
+   "posted": "2026-12-07",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-07T16:09:14+00:00"
+  },
+  {
+   "company": "Liebherr-Aerospace",
+   "id": "10000-1208945410-S",
+   "title": "Gruppenleiter PPL & Technical Leads Aerospace (m/w/d)",
+   "employer": "Liebherr-Aerospace Lindenberg GmbH",
+   "location": "Lindenberg im Allgäu, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208945410-S",
+   "posted": "2026-12-07",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-07T16:09:14+00:00"
+  },
+  {
+   "company": "Liebherr-Aerospace",
+   "id": "10000-1208942710-S",
+   "title": "Gruppenleiter Firmware Development Aerospace (m/w/d) - TESF",
+   "employer": "Liebherr-Aerospace Lindenberg GmbH",
+   "location": "Lindenberg im Allgäu, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208942710-S",
+   "posted": "2026-12-07",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-07T16:09:14+00:00"
+  },
+  {
+   "company": "Liebherr-Aerospace",
+   "id": "10000-1208942391-S",
+   "title": "Gruppenleiter FPGA Verifikation Aerospace (m/w/d)",
+   "employer": "Liebherr-Aerospace Lindenberg GmbH",
+   "location": "Lindenberg im Allgäu, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208942391-S",
+   "posted": "2026-12-07",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-07T16:09:14+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5019092203-S",
+   "title": "Elektroniker / Mechatroniker für Automatisierungstechnik (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "Leipzig, Sachsen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5019092203-S",
+   "posted": "2026-12-07",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-07T16:09:14+00:00"
+  },
+  {
+   "company": "ESA",
+   "id": "https://jobs.esa.int/job/Noordwijk-5G-System-Engineer/1428607633/",
+   "title": "5G System Engineer",
+   "location": "Noordwijk, NL",
+   "url": "https://jobs.esa.int/job/Noordwijk-5G-System-Engineer/1428607633/",
+   "posted": "",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-07T16:09:14+00:00"
+  },
   {
    "company": "Impact",
    "id": "11119-5019051754-S",
@@ -7255,7 +7692,8 @@
    "posted": "2026-12-05",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-05T00:49:33+00:00"
+   "first_seen": "2026-12-05T00:49:33+00:00",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "The Exploration Company",
@@ -8742,7 +9180,7 @@
    "first_seen": "2026-12-04T13:59:00+00:00"
   },
   {
-   "company": "Airbus Defence and Space",
+   "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-988358004-S",
    "title": "New Connectivity Design Hub Engineer (d/f/m)",
    "employer": "Airbus Defence and Space GmbH",
@@ -8754,7 +9192,7 @@
    "first_seen": "2026-12-04T13:59:00+00:00"
   },
   {
-   "company": "Airbus Defence and Space Friedrichshafen",
+   "company": "Airbus Defence and Space",
    "id": "16947-988358004-S",
    "title": "New Connectivity Design Hub Engineer (d/f/m)",
    "employer": "Airbus Defence and Space GmbH",
@@ -8998,7 +9436,7 @@
    "first_seen": "2026-12-04T13:59:00+00:00"
   },
   {
-   "company": "Airbus (Hamburg)",
+   "company": "Airbus Operations",
    "id": "16947-988389080-S",
    "title": "Maler, Lackierer und Verfahrensmechaniker für die A320 Single Aisle / Final Assembly Line  (d/m/w)",
    "employer": "Airbus Operations GmbH Werk Bremen",
@@ -9010,7 +9448,7 @@
    "first_seen": "2026-12-04T13:59:00+00:00"
   },
   {
-   "company": "Airbus Operations",
+   "company": "Airbus (Hamburg)",
    "id": "16947-988389080-S",
    "title": "Maler, Lackierer und Verfahrensmechaniker für die A320 Single Aisle / Final Assembly Line  (d/m/w)",
    "employer": "Airbus Operations GmbH Werk Bremen",
@@ -9301,7 +9739,7 @@
   {
    "company": "Vincorion",
    "id": "20367-55xeuqz4is-S",
-   "title": "Fertigungsplaner:in / Arbeitsvorbereiter:in (all genders) – Me...",
+   "title": "Fertigungsplaner:in / Arbeitsvorbereiter:in – Mechatronik",
    "employer": "VINCORION Advanced Systems GmbHWedel",
    "location": "Wedel, Schleswig Holstein",
    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20367-55xeuqz4is-S",
@@ -12766,6 +13204,17 @@
    "first_seen": "2026-12-03T13:46:12+00:00"
   },
   {
+   "company": "Helsing",
+   "id": "4872445101",
+   "title": "Quality Assurance Engineer - Development",
+   "location": "Munich",
+   "url": "https://helsing.ai/jobs/4872445101?gh_jid=4872445101",
+   "posted": "2026-12-07T04:30:39-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-03T13:46:12+00:00"
+  },
+  {
    "company": "Isar Aerospace",
    "id": "5022215101",
    "title": "Manufacturing Engineer (m/f/d)",
@@ -12879,17 +13328,6 @@
    "location": "Geneva, CH",
    "url": "https://jobs.smartrecruiters.com/CERN/744000164960189",
    "posted": "2026-12-03",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-12-03T13:46:12+00:00"
-  },
-  {
-   "company": "Helsing",
-   "id": "4872445101",
-   "title": "Quality Assurance Engineer - Development",
-   "location": "Munich",
-   "url": "https://helsing.ai/jobs/4872445101?gh_jid=4872445101",
-   "posted": "2026-12-02T11:53:52-05:00",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-03T13:46:12+00:00"
@@ -17990,7 +18428,8 @@
    "posted": "2026-12-01",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-12-02T02:46:44+00:00"
+   "first_seen": "2026-12-02T02:46:44+00:00",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "Jenoptik",
@@ -18001,7 +18440,8 @@
    "posted": "2026-12-01",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-12-02T02:46:44+00:00"
+   "first_seen": "2026-12-02T02:46:44+00:00",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "Dekra",
@@ -19794,8 +20234,7 @@
    "posted": "2026-12-01",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-01T12:05:59+00:00",
-   "closed_at": "2026-12-07T08:25:13+00:00"
+   "first_seen": "2026-12-01T12:05:59+00:00"
   },
   {
    "company": "TKMS",
@@ -23019,23 +23458,23 @@
    "closed_at": "2026-12-06T20:39:44+00:00"
   },
   {
+   "company": "Helsing",
+   "id": "4924017101",
+   "title": "Senior Systems Safety Engineer - Land",
+   "location": "Munich - London",
+   "url": "https://helsing.ai/jobs/4924017101?gh_jid=4924017101",
+   "posted": "2026-12-07T04:30:39-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-11-30T23:16:38+00:00"
+  },
+  {
    "company": "Isar Aerospace",
    "id": "4999579101",
    "title": "(Senior) GNC Engineer - Navigation/GNSS (m/f/d)",
    "location": "Parsdorf, Bavaria, Germany",
    "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4999579101",
    "posted": "2026-11-30T12:09:16-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-11-30T23:16:38+00:00"
-  },
-  {
-   "company": "Helsing",
-   "id": "4924017101",
-   "title": "Senior Systems Safety Engineer - Land",
-   "location": "Munich - London",
-   "url": "https://helsing.ai/jobs/4924017101?gh_jid=4924017101",
-   "posted": "2026-11-30T04:59:24-05:00",
    "match": 1,
    "src": "site",
    "first_seen": "2026-11-30T23:16:38+00:00"
@@ -23276,7 +23715,8 @@
    "posted": "2026-11-30",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-11-30T23:16:38+00:00"
+   "first_seen": "2026-11-30T23:16:38+00:00",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "Airbus (Hamburg)",
@@ -23288,7 +23728,8 @@
    "posted": "2026-11-30",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-11-30T23:16:38+00:00"
+   "first_seen": "2026-11-30T23:16:38+00:00",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "Akkodis",
@@ -23553,7 +23994,8 @@
    "posted": "2026-11-30",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-30T23:16:38+00:00"
+   "first_seen": "2026-11-30T23:16:38+00:00",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "Liebherr-Aerospace",
@@ -25233,8 +25675,7 @@
    "posted": "2026-11-28",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-28T02:55:28+00:00",
-   "closed_at": "2026-12-07T08:25:13+00:00"
+   "first_seen": "2026-11-28T02:55:28+00:00"
   },
   {
    "company": "CERN",
@@ -27156,7 +27597,8 @@
    "posted": "2026-11-27",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-27T20:13:53+00:00"
+   "first_seen": "2026-11-27T20:13:53+00:00",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "Bertrandt",
@@ -27298,7 +27740,8 @@
    "posted": "2026-11-27",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-11-27T20:13:53+00:00"
+   "first_seen": "2026-11-27T20:13:53+00:00",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "Bertrandt",
@@ -27433,7 +27876,8 @@
    "posted": "2026-11-27",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-27T20:13:53+00:00"
+   "first_seen": "2026-11-27T20:13:53+00:00",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "Quantum Systems",
@@ -27452,7 +27896,7 @@
    "title": "Procurement Project Manager",
    "location": "Munich",
    "url": "https://helsing.ai/jobs/4862537101?gh_jid=4862537101",
-   "posted": "2026-11-30T04:14:59-05:00",
+   "posted": "2026-12-07T04:30:39-05:00",
    "match": 1,
    "src": "site",
    "first_seen": "2026-11-27T11:18:58+00:00"
@@ -27782,7 +28226,8 @@
    "posted": "2026-11-27",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-27T11:18:58+00:00"
+   "first_seen": "2026-11-27T11:18:58+00:00",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "CERN",
@@ -30090,7 +30535,8 @@
    "posted": "2026-11-26",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-26T18:56:31+00:00"
+   "first_seen": "2026-11-26T18:56:31+00:00",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "Akkodis",
@@ -32042,7 +32488,8 @@
    "posted": "2026-11-25",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-25T15:58:31+00:00"
+   "first_seen": "2026-11-25T15:58:31+00:00",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "Akkodis",
@@ -32952,8 +33399,7 @@
    "posted": "2026-11-25",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-11-25T05:21:32+00:00",
-   "closed_at": "2026-12-07T08:25:13+00:00"
+   "first_seen": "2026-11-25T05:21:32+00:00"
   },
   {
    "company": "Jenoptik",
@@ -32965,8 +33411,7 @@
    "posted": "2026-11-25",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-25T05:21:32+00:00",
-   "closed_at": "2026-12-07T08:25:13+00:00"
+   "first_seen": "2026-11-25T05:21:32+00:00"
   },
   {
    "company": "Hensoldt (Ulm/Oberkochen)",
@@ -33363,7 +33808,8 @@
    "posted": "2026-11-24",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-11-24T22:32:38+00:00"
+   "first_seen": "2026-11-24T22:32:38+00:00",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "Dekra",
@@ -35875,7 +36321,8 @@
    "posted": "2026-11-23",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-11-24T00:00:15+00:00"
+   "first_seen": "2026-11-24T00:00:15+00:00",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "Leonhard Weiss",
@@ -36487,7 +36934,8 @@
    "posted": "2026-11-23",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-23T14:26:24+00:00"
+   "first_seen": "2026-11-23T14:26:24+00:00",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "Lufthansa Technik (Hamburg)",
@@ -36499,7 +36947,8 @@
    "posted": "2026-11-23",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-23T14:26:24+00:00"
+   "first_seen": "2026-11-23T14:26:24+00:00",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "Airbus Defence and Space",
@@ -36905,7 +37354,8 @@
    "posted": "2026-11-23",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-23T14:26:24+00:00"
+   "first_seen": "2026-11-23T14:26:24+00:00",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "Akkodis",
@@ -37893,8 +38343,7 @@
    "posted": "2026-10-30",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-22T23:30:31+00:00",
-   "closed_at": "2026-12-07T08:25:13+00:00"
+   "first_seen": "2026-11-22T23:30:31+00:00"
   },
   {
    "company": "Jenoptik",
@@ -37906,8 +38355,7 @@
    "posted": "2026-10-21",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-22T23:30:31+00:00",
-   "closed_at": "2026-12-07T08:25:13+00:00"
+   "first_seen": "2026-11-22T23:30:31+00:00"
   },
   {
    "company": "Jenoptik",
@@ -37919,8 +38367,7 @@
    "posted": "2026-09-17",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-22T23:30:31+00:00",
-   "closed_at": "2026-12-07T08:25:13+00:00"
+   "first_seen": "2026-11-22T23:30:31+00:00"
   },
   {
    "company": "Jenoptik",
@@ -37932,8 +38379,7 @@
    "posted": "2026-09-03",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-22T23:30:31+00:00",
-   "closed_at": "2026-12-07T08:25:13+00:00"
+   "first_seen": "2026-11-22T23:30:31+00:00"
   },
   {
    "company": "Deutsche Bahn",
@@ -38065,7 +38511,8 @@
    "posted": "2026-12-05",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-11-22T19:38:54+00:00"
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "Hensoldt",
@@ -38211,7 +38658,8 @@
    "posted": "2026-11-28",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-11-22T19:38:54+00:00"
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "OHB",
@@ -38610,18 +39058,6 @@
    "closed_at": "2026-11-27T21:24:53+00:00"
   },
   {
-   "company": "Bertrandt",
-   "id": "12288-5006786319-S",
-   "title": "Zerspanungsmechaniker (m/w/d)",
-   "employer": "Bertrandt AG",
-   "location": "Ahlen, Westfalen, Nordrhein Westfalen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5006786319-S",
-   "posted": "2026-11-20",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00"
-  },
-  {
    "company": "Walter",
    "id": "12322-UWRKAY11G79RDYRP-S",
    "title": "Zerspanungsmechaniker (m/w/d)",
@@ -38633,6 +39069,19 @@
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00",
    "closed_at": "2026-11-26T08:29:55+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5006786319-S",
+   "title": "Zerspanungsmechaniker (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "Ahlen, Westfalen, Nordrhein Westfalen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5006786319-S",
+   "posted": "2026-11-20",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "Franz & Wach Personalservice",
@@ -38745,20 +39194,6 @@
    "closed_at": "2026-11-30T23:16:38+00:00"
   },
   {
-   "company": "Airbus Defence and Space (Munich/Ottobrunn)",
-   "id": "16947-985065976-S",
-   "title": "Systems Engineer Optical Subsystems (d/f/m) (d/f/m)",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "München, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-985065976-S",
-   "posted": "2026-11-20",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true,
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
    "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-985065976-S",
    "title": "Systems Engineer Optical Subsystems (d/f/m) (d/f/m)",
@@ -38773,7 +39208,7 @@
    "closed_at": "2026-11-24T00:00:15+00:00"
   },
   {
-   "company": "Airbus (Hamburg)",
+   "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-985059618-S",
    "title": "System Safety Engineer (d/f/m)",
    "employer": "Airbus Defence and Space GmbH",
@@ -38786,7 +39221,7 @@
    "seed": true
   },
   {
-   "company": "Airbus Defence and Space Friedrichshafen",
+   "company": "Airbus (Hamburg)",
    "id": "16947-985059618-S",
    "title": "System Safety Engineer (d/f/m)",
    "employer": "Airbus Defence and Space GmbH",
@@ -38943,19 +39378,6 @@
    "closed_at": "2026-11-24T22:32:38+00:00"
   },
   {
-   "company": "Airbus Defence and Space",
-   "id": "16947-985085756-S",
-   "title": "Projektleiter Baumanagement (d/m/w)",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "Immenstaad am Bodensee, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-985085756-S",
-   "posted": "2026-11-20",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "closed_at": "2026-12-02T11:13:44+00:00"
-  },
-  {
    "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-985085756-S",
    "title": "Projektleiter Baumanagement (d/m/w)",
@@ -38968,6 +39390,19 @@
    "first_seen": "2026-11-22T19:38:54+00:00",
    "seed": true,
    "closed_at": "2026-12-03T07:35:40+00:00"
+  },
+  {
+   "company": "Airbus Defence and Space",
+   "id": "16947-985085756-S",
+   "title": "Projektleiter Baumanagement (d/m/w)",
+   "employer": "Airbus Defence and Space GmbH",
+   "location": "Immenstaad am Bodensee, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-985085756-S",
+   "posted": "2026-11-20",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "closed_at": "2026-12-02T11:13:44+00:00"
   },
   {
    "company": "Akkodis",
@@ -39264,7 +39699,8 @@
    "posted": "2026-11-19",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00"
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "TKMS",
@@ -39307,6 +39743,20 @@
    "closed_at": "2026-11-26T08:29:55+00:00"
   },
   {
+   "company": "Airbus Defence and Space Friedrichshafen",
+   "id": "16947-984750348-S",
+   "title": "Supply Chain Business Improvement Manager (d/f/m)",
+   "employer": "Airbus Defence and Space GmbH",
+   "location": "Hamburg, Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-984750348-S",
+   "posted": "2026-11-19",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "seed": true,
+   "closed_at": "2026-11-25T08:45:55+00:00"
+  },
+  {
    "company": "Airbus Defence and Space",
    "id": "16947-984750348-S",
    "title": "Supply Chain Business Improvement Manager (d/f/m)",
@@ -39332,20 +39782,6 @@
    "first_seen": "2026-11-22T19:38:54+00:00",
    "seed": true,
    "closed_at": "2026-11-25T15:58:31+00:00"
-  },
-  {
-   "company": "Airbus Defence and Space Friedrichshafen",
-   "id": "16947-984750348-S",
-   "title": "Supply Chain Business Improvement Manager (d/f/m)",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "Hamburg, Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-984750348-S",
-   "posted": "2026-11-19",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true,
-   "closed_at": "2026-11-25T08:45:55+00:00"
   },
   {
    "company": "TKMS",
@@ -39386,18 +39822,6 @@
    "first_seen": "2026-11-22T19:38:54+00:00",
    "seed": true,
    "closed_at": "2026-12-03T13:46:12+00:00"
-  },
-  {
-   "company": "FACC",
-   "id": "11949-17407876-S",
-   "title": "Projektleiter/in",
-   "employer": "FACC Operations GmbH",
-   "location": "Ried im Innkreis, Oberoesterreich",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11949-17407876-S",
-   "posted": "2026-11-19",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
    "company": "Bilfinger",
@@ -39474,6 +39898,18 @@
    "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
+   "company": "FACC",
+   "id": "11949-17407876-S",
+   "title": "Projektleiter/in",
+   "employer": "FACC Operations GmbH",
+   "location": "Ried im Innkreis, Oberoesterreich",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11949-17407876-S",
+   "posted": "2026-11-19",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00"
+  },
+  {
    "company": "Leonhard Weiss",
    "id": "12811-2381472-S",
    "title": "Projektleiter Umspannwerke 380 kV (m/w/d), LEONHARD WEISS GmbH & Co. KG",
@@ -39497,19 +39933,6 @@
    "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
-   "company": "Airbus Defence and Space",
-   "id": "16947-984752334-S",
-   "title": "Project Manager Eurofighter Simulation (d/w/m)",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "Manching, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-984752334-S",
-   "posted": "2026-11-19",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "closed_at": "2026-12-03T13:46:12+00:00"
-  },
-  {
    "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-984752334-S",
    "title": "Project Manager Eurofighter Simulation (d/w/m)",
@@ -39524,17 +39947,16 @@
    "closed_at": "2026-12-03T07:35:40+00:00"
   },
   {
-   "company": "Airbus Defence and Space (Munich/Ottobrunn)",
-   "id": "16947-984786654-S",
-   "title": "PhD-position on  Multiscale Simulation of Cold Gas Spraying Processes (d/f/m)",
+   "company": "Airbus Defence and Space",
+   "id": "16947-984752334-S",
+   "title": "Project Manager Eurofighter Simulation (d/w/m)",
    "employer": "Airbus Defence and Space GmbH",
-   "location": "München, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-984786654-S",
+   "location": "Manching, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-984752334-S",
    "posted": "2026-11-19",
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true,
    "closed_at": "2026-12-03T13:46:12+00:00"
   },
   {
@@ -39550,6 +39972,20 @@
    "first_seen": "2026-11-22T19:38:54+00:00",
    "seed": true,
    "closed_at": "2026-12-04T08:02:21+00:00"
+  },
+  {
+   "company": "Airbus Defence and Space (Munich/Ottobrunn)",
+   "id": "16947-984786654-S",
+   "title": "PhD-position on  Multiscale Simulation of Cold Gas Spraying Processes (d/f/m)",
+   "employer": "Airbus Defence and Space GmbH",
+   "location": "München, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-984786654-S",
+   "posted": "2026-11-19",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "seed": true,
+   "closed_at": "2026-12-03T13:46:12+00:00"
   },
   {
    "company": "Impact",
@@ -39640,7 +40076,7 @@
    "seed": true
   },
   {
-   "company": "Airbus (Hamburg)",
+   "company": "Airbus Operations",
    "id": "16947-984751367-S",
    "title": "Electromagnetic Hazards Lightning Direct Effects Engineer (d/f/m)",
    "employer": "Airbus Operations GmbH Werk Bremen",
@@ -39653,7 +40089,7 @@
    "seed": true
   },
   {
-   "company": "Airbus Operations",
+   "company": "Airbus (Hamburg)",
    "id": "16947-984751367-S",
    "title": "Electromagnetic Hazards Lightning Direct Effects Engineer (d/f/m)",
    "employer": "Airbus Operations GmbH Werk Bremen",
@@ -39972,20 +40408,6 @@
    "closed_at": "2026-11-26T21:41:27+00:00"
   },
   {
-   "company": "Airbus (Hamburg)",
-   "id": "16947-984332343-S",
-   "title": "IT Product & Service Manager Aircraft Delivery (w/d/m)",
-   "employer": "Airbus Operations GmbH Werk Bremen",
-   "location": "Hamburg, Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-984332343-S",
-   "posted": "2026-11-18",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true,
-   "closed_at": "2026-11-28T11:35:29+00:00"
-  },
-  {
    "company": "Airbus Operations",
    "id": "16947-984332343-S",
    "title": "IT Product & Service Manager Aircraft Delivery (w/d/m)",
@@ -39998,6 +40420,20 @@
    "first_seen": "2026-11-22T19:38:54+00:00",
    "seed": true,
    "closed_at": "2026-11-28T07:57:36+00:00"
+  },
+  {
+   "company": "Airbus (Hamburg)",
+   "id": "16947-984332343-S",
+   "title": "IT Product & Service Manager Aircraft Delivery (w/d/m)",
+   "employer": "Airbus Operations GmbH Werk Bremen",
+   "location": "Hamburg, Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-984332343-S",
+   "posted": "2026-11-18",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "seed": true,
+   "closed_at": "2026-11-28T11:35:29+00:00"
   },
   {
    "company": "Impact",
@@ -40447,7 +40883,7 @@
    "closed_at": "2026-12-01T02:19:36+00:00"
   },
   {
-   "company": "Airbus (Hamburg)",
+   "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-984297295-S",
    "title": "IT Solution Architect – AI & Quality Transformation (d/f/m)",
    "employer": "Airbus Defence and Space GmbH",
@@ -40460,7 +40896,7 @@
    "seed": true
   },
   {
-   "company": "Airbus Defence and Space Friedrichshafen",
+   "company": "Airbus (Hamburg)",
    "id": "16947-984297295-S",
    "title": "IT Solution Architect – AI & Quality Transformation (d/f/m)",
    "employer": "Airbus Defence and Space GmbH",
@@ -40686,18 +41122,6 @@
    "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
-   "company": "Airbus Defence and Space",
-   "id": "16947-983955180-S",
-   "title": "RISK & PERFORMANCE PROJECT MANAGER (D/M/F)",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "Donauwörth, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-983955180-S",
-   "posted": "2026-11-16",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00"
-  },
-  {
    "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-983955180-S",
    "title": "RISK & PERFORMANCE PROJECT MANAGER (D/M/F)",
@@ -40709,6 +41133,18 @@
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00",
    "seed": true
+  },
+  {
+   "company": "Airbus Defence and Space",
+   "id": "16947-983955180-S",
+   "title": "RISK & PERFORMANCE PROJECT MANAGER (D/M/F)",
+   "employer": "Airbus Defence and Space GmbH",
+   "location": "Donauwörth, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-983955180-S",
+   "posted": "2026-11-16",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
    "company": "Woodward",
@@ -41253,20 +41689,6 @@
    "closed_at": "2026-11-24T22:43:07+00:00"
   },
   {
-   "company": "Airbus (Hamburg)",
-   "id": "16947-983044287-S",
-   "title": "Processes, Methods & Tools (PMT) Focal for Flight Test Installation (FTI) (d/f/m)",
-   "employer": "Airbus Operations GmbH Werk Bremen",
-   "location": "Hamburg, Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-983044287-S",
-   "posted": "2026-11-13",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true,
-   "closed_at": "2026-11-27T11:18:58+00:00"
-  },
-  {
    "company": "Airbus Operations",
    "id": "16947-983044287-S",
    "title": "Processes, Methods & Tools (PMT) Focal for Flight Test Installation (FTI) (d/f/m)",
@@ -41281,6 +41703,20 @@
    "closed_at": "2026-11-27T08:44:15+00:00"
   },
   {
+   "company": "Airbus (Hamburg)",
+   "id": "16947-983044287-S",
+   "title": "Processes, Methods & Tools (PMT) Focal for Flight Test Installation (FTI) (d/f/m)",
+   "employer": "Airbus Operations GmbH Werk Bremen",
+   "location": "Hamburg, Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-983044287-S",
+   "posted": "2026-11-13",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "seed": true,
+   "closed_at": "2026-11-27T11:18:58+00:00"
+  },
+  {
    "company": "Ferchau (Stuttgart region)",
    "id": "12265-484348_JB5297442-S",
    "title": "Planungsingenieur Produktion und Logistik Automotive (m/w/d)",
@@ -41292,20 +41728,6 @@
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00",
    "seed": true
-  },
-  {
-   "company": "Airbus Defence and Space (Munich/Ottobrunn)",
-   "id": "16947-983012892-S",
-   "title": "Navigation Signal Experimentation Engineer (d/f/m)",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "München, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-983012892-S",
-   "posted": "2026-11-13",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true,
-   "closed_at": "2026-12-03T13:46:12+00:00"
   },
   {
    "company": "Airbus Defence and Space Friedrichshafen",
@@ -41322,17 +41744,18 @@
    "closed_at": "2026-12-03T07:35:40+00:00"
   },
   {
-   "company": "Liebherr-Aerospace",
-   "id": "12288-4998143683-S",
-   "title": "Monteur im Bereich Montage Flugsteuerung (m/w/d)",
-   "employer": "Liebherr-Aerospace Lindenberg GmbH",
-   "location": "Lindenberg im Allgäu, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4998143683-S",
+   "company": "Airbus Defence and Space (Munich/Ottobrunn)",
+   "id": "16947-983012892-S",
+   "title": "Navigation Signal Experimentation Engineer (d/f/m)",
+   "employer": "Airbus Defence and Space GmbH",
+   "location": "München, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-983012892-S",
    "posted": "2026-11-13",
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00",
-   "closed_at": "2026-11-23T14:26:24+00:00"
+   "seed": true,
+   "closed_at": "2026-12-03T13:46:12+00:00"
   },
   {
    "company": "Bürger",
@@ -41512,19 +41935,6 @@
    "seed": true
   },
   {
-   "company": "Akkodis",
-   "id": "12634-BB-647173-7878-1953-S",
-   "title": "Data & AI Business Analyst Lieferantenregress (m/w/d)",
-   "employer": "Akkodis Germany Tech Experts GmbH",
-   "location": "Stuttgart, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647173-7878-1953-S",
-   "posted": "2026-11-13",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "closed_at": "2026-11-24T12:19:51+00:00"
-  },
-  {
    "company": "Akkodis (Stuttgart region)",
    "id": "12634-BB-647173-7878-1953-S",
    "title": "Data & AI Business Analyst Lieferantenregress (m/w/d)",
@@ -41536,6 +41946,19 @@
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00",
    "seed": true
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-647173-7878-1953-S",
+   "title": "Data & AI Business Analyst Lieferantenregress (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Stuttgart, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647173-7878-1953-S",
+   "posted": "2026-11-13",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "closed_at": "2026-11-24T12:19:51+00:00"
   },
   {
    "company": "OHB",
@@ -41702,19 +42125,6 @@
    "seed": true
   },
   {
-   "company": "Akkodis",
-   "id": "12634-BB-647138-7878-2080-S",
-   "title": "Projektleiter (m/w/d) Großmotoren",
-   "employer": "Akkodis Germany Tech Experts GmbH",
-   "location": "Augsburg, Bayern, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647138-7878-2080-S",
-   "posted": "2026-11-12",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
    "company": "Bertrandt (Stuttgart region)",
    "id": "12288-4996072543-S",
    "title": "Projektingenieur (m/w/d) TGA",
@@ -41740,19 +42150,6 @@
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00",
    "seed": true
-  },
-  {
-   "company": "Bertrandt",
-   "id": "12288-4996080236-S",
-   "title": "Montage-/ Servicekoodinator (m/w/d)",
-   "employer": "Bertrandt AG",
-   "location": "Verden (Aller), Niedersachsen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996080236-S",
-   "posted": "2026-11-12",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "closed_at": "2026-11-23T14:26:24+00:00"
   },
   {
    "company": "Meyer Werft",
@@ -41797,7 +42194,7 @@
    "closed_at": "2026-12-01T02:19:36+00:00"
   },
   {
-   "company": "Airbus (Hamburg)",
+   "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-982849173-S",
    "title": "MODEL BASED SYSTEMS ENGINEER (D/F/M)",
    "employer": "Airbus Defence and Space GmbH",
@@ -41810,7 +42207,7 @@
    "seed": true
   },
   {
-   "company": "Airbus Defence and Space Friedrichshafen",
+   "company": "Airbus (Hamburg)",
    "id": "16947-982849173-S",
    "title": "MODEL BASED SYSTEMS ENGINEER (D/F/M)",
    "employer": "Airbus Defence and Space GmbH",
@@ -42639,19 +43036,6 @@
    "closed_at": "2026-12-05T00:49:33+00:00"
   },
   {
-   "company": "Lürssen",
-   "id": "12117-YF-51696-YF-S",
-   "title": "Forstwirt als Projektleiter Aufforstung (m/w/d)",
-   "employer": "F.-O. Lürssen Baumschulen GmbH & Co. KG",
-   "location": "Dresden, Sachsen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12117-YF-51696-YF-S",
-   "posted": "2026-11-09",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
    "company": "Ferchau (Stuttgart region)",
    "id": "12265-485008_JB5293684-S",
    "title": "Entwicklungsingenieur Systemvalidierung OBD & Compliance (m/w/d)",
@@ -43153,20 +43537,6 @@
    "closed_at": "2026-12-02T02:46:44+00:00"
   },
   {
-   "company": "Airbus (Bremen)",
-   "id": "16947-981713873-S",
-   "title": "Electrical Lab Test Means Design & Build Engineer (d/f/m)",
-   "employer": "Airbus Operations GmbH Werk Bremen",
-   "location": "Bremen, Bremen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-981713873-S",
-   "posted": "2026-11-06",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true,
-   "closed_at": "2026-11-26T18:56:31+00:00"
-  },
-  {
    "company": "Airbus Operations",
    "id": "16947-981713873-S",
    "title": "Electrical Lab Test Means Design & Build Engineer (d/f/m)",
@@ -43179,6 +43549,20 @@
    "first_seen": "2026-11-22T19:38:54+00:00",
    "seed": true,
    "closed_at": "2026-11-26T21:41:27+00:00"
+  },
+  {
+   "company": "Airbus (Bremen)",
+   "id": "16947-981713873-S",
+   "title": "Electrical Lab Test Means Design & Build Engineer (d/f/m)",
+   "employer": "Airbus Operations GmbH Werk Bremen",
+   "location": "Bremen, Bremen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-981713873-S",
+   "posted": "2026-11-06",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "seed": true,
+   "closed_at": "2026-11-26T18:56:31+00:00"
   },
   {
    "company": "Ferchau (Stuttgart region)",
@@ -43661,19 +44045,6 @@
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00",
    "closed_at": "2026-12-04T08:02:21+00:00"
-  },
-  {
-   "company": "RENK",
-   "id": "18121-0068558617-S",
-   "title": "RENK Bewerbertag Industriemechaniker (m/w/d) für die Getriebemontage",
-   "employer": "RENK GmbH",
-   "location": "Augsburg, Bayern, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18121-0068558617-S",
-   "posted": "2026-11-04",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "closed_at": "2026-11-23T14:26:24+00:00"
   },
   {
    "company": "Ed. Züblin",
@@ -44443,20 +44814,6 @@
    "closed_at": "2026-11-24T10:02:06+00:00"
   },
   {
-   "company": "Hensoldt (Ulm/Oberkochen)",
-   "id": "14225-4d4fe404f959e883-S",
-   "title": "Wirtschaftsingenieur (m/w/d)",
-   "employer": "HENSOLDT Sensors GmbH",
-   "location": "Oberkochen, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14225-4d4fe404f959e883-S",
-   "posted": "2026-10-30",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true,
-   "closed_at": "2026-11-29T01:10:12+00:00"
-  },
-  {
    "company": "Hensoldt Sensors",
    "id": "14225-4d4fe404f959e883-S",
    "title": "Wirtschaftsingenieur (m/w/d)",
@@ -44469,6 +44826,20 @@
    "first_seen": "2026-11-22T19:38:54+00:00",
    "seed": true,
    "closed_at": "2026-11-29T07:37:07+00:00"
+  },
+  {
+   "company": "Hensoldt (Ulm/Oberkochen)",
+   "id": "14225-4d4fe404f959e883-S",
+   "title": "Wirtschaftsingenieur (m/w/d)",
+   "employer": "HENSOLDT Sensors GmbH",
+   "location": "Oberkochen, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14225-4d4fe404f959e883-S",
+   "posted": "2026-10-30",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "seed": true,
+   "closed_at": "2026-11-29T01:10:12+00:00"
   },
   {
    "company": "Daimler Truck",
@@ -44748,19 +45119,6 @@
    "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
-   "company": "Airbus Defence and Space",
-   "id": "16947-980206759-S",
-   "title": "A400M Fluggerätmechaniker / Aircraft Mechanic (d/f/m)",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "Manching, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-980206759-S",
-   "posted": "2026-10-30",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "closed_at": "2026-11-27T11:18:58+00:00"
-  },
-  {
    "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-980206759-S",
    "title": "A400M Fluggerätmechaniker / Aircraft Mechanic (d/f/m)",
@@ -44773,6 +45131,19 @@
    "first_seen": "2026-11-22T19:38:54+00:00",
    "seed": true,
    "closed_at": "2026-11-27T08:44:15+00:00"
+  },
+  {
+   "company": "Airbus Defence and Space",
+   "id": "16947-980206759-S",
+   "title": "A400M Fluggerätmechaniker / Aircraft Mechanic (d/f/m)",
+   "employer": "Airbus Defence and Space GmbH",
+   "location": "Manching, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-980206759-S",
+   "posted": "2026-10-30",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "closed_at": "2026-11-27T11:18:58+00:00"
   },
   {
    "company": "Siemens Energy",
@@ -45114,7 +45485,7 @@
    "seed": true
   },
   {
-   "company": "Airbus Defence and Space (Munich/Ottobrunn)",
+   "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-979710724-S",
    "title": "IT Cloud Engineer  (d/m/w)",
    "employer": "Airbus Defence and Space GmbH",
@@ -45127,7 +45498,7 @@
    "seed": true
   },
   {
-   "company": "Airbus Defence and Space Friedrichshafen",
+   "company": "Airbus Defence and Space (Munich/Ottobrunn)",
    "id": "16947-979710724-S",
    "title": "IT Cloud Engineer  (d/m/w)",
    "employer": "Airbus Defence and Space GmbH",
@@ -45328,19 +45699,6 @@
   },
   {
    "company": "TKMS",
-   "id": "16604-974518-008-S",
-   "title": "Zerspanungsmechaniker Frästechnik (m/w/d)",
-   "employer": "TKMS GmbH",
-   "location": "Kiel, Schleswig Holstein",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-974518-008-S",
-   "posted": "2026-10-26",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
-   "company": "TKMS",
    "id": "16604-974619-008-S",
    "title": "Zerspanungsmechaniker Fachrichtung Dreh- und Frästechnik (m/w/d)",
    "employer": "TKMS Wismar GmbH",
@@ -45404,20 +45762,6 @@
    "seed": true
   },
   {
-   "company": "Airbus Defence and Space (Munich/Ottobrunn)",
-   "id": "16947-979277131-S",
-   "title": "Flugdynamik‑Ingenieur für Satellitenbetrieb (m/w/d)",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "München, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-979277131-S",
-   "posted": "2026-10-26",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true,
-   "closed_at": "2026-12-04T17:51:52+00:00"
-  },
-  {
    "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-979277131-S",
    "title": "Flugdynamik‑Ingenieur für Satellitenbetrieb (m/w/d)",
@@ -45430,6 +45774,20 @@
    "first_seen": "2026-11-22T19:38:54+00:00",
    "seed": true,
    "closed_at": "2026-12-04T20:58:04+00:00"
+  },
+  {
+   "company": "Airbus Defence and Space (Munich/Ottobrunn)",
+   "id": "16947-979277131-S",
+   "title": "Flugdynamik‑Ingenieur für Satellitenbetrieb (m/w/d)",
+   "employer": "Airbus Defence and Space GmbH",
+   "location": "München, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-979277131-S",
+   "posted": "2026-10-26",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "seed": true,
+   "closed_at": "2026-12-04T17:51:52+00:00"
   },
   {
    "company": "invenio",
@@ -45659,19 +46017,6 @@
    "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
-   "company": "TKMS",
-   "id": "16604-974312-008-S",
-   "title": "Project Manager Operation (m/w/d)",
-   "employer": "TKMS GmbH",
-   "location": "Kiel, Schleswig Holstein",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-974312-008-S",
-   "posted": "2026-10-21",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
    "company": "Infineon Technologies",
    "id": "12874-1645610-1-S",
    "title": "Project Manager Design System (f/m/div)",
@@ -45820,18 +46165,6 @@
    "seed": true
   },
   {
-   "company": "Airbus Defence and Space",
-   "id": "16947-977798221-S",
-   "title": "Project Manager Electronic Warfare Ground Systems (m/f/d)",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "Manching, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-977798221-S",
-   "posted": "2026-10-19",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00"
-  },
-  {
    "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-977798221-S",
    "title": "Project Manager Electronic Warfare Ground Systems (m/f/d)",
@@ -45843,6 +46176,18 @@
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00",
    "seed": true
+  },
+  {
+   "company": "Airbus Defence and Space",
+   "id": "16947-977798221-S",
+   "title": "Project Manager Electronic Warfare Ground Systems (m/f/d)",
+   "employer": "Airbus Defence and Space GmbH",
+   "location": "Manching, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-977798221-S",
+   "posted": "2026-10-19",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
    "company": "OHB (Bremen)",
@@ -46156,6 +46501,19 @@
    "seed": true
   },
   {
+   "company": "Airbus Defence and Space Friedrichshafen",
+   "id": "16947-976730261-S",
+   "title": "Mechanical Systems Integration Engineer (d/m/w)",
+   "employer": "Airbus Defence and Space GmbH",
+   "location": "Bremen, Bremen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-976730261-S",
+   "posted": "2026-10-14",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "seed": true
+  },
+  {
    "company": "Airbus (Bremen)",
    "id": "16947-976730261-S",
    "title": "Mechanical Systems Integration Engineer (d/m/w)",
@@ -46170,19 +46528,6 @@
   },
   {
    "company": "Airbus Defence and Space (Bremen)",
-   "id": "16947-976730261-S",
-   "title": "Mechanical Systems Integration Engineer (d/m/w)",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "Bremen, Bremen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-976730261-S",
-   "posted": "2026-10-14",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true
-  },
-  {
-   "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-976730261-S",
    "title": "Mechanical Systems Integration Engineer (d/m/w)",
    "employer": "Airbus Defence and Space GmbH",
@@ -46310,6 +46655,19 @@
    "closed_at": "2026-12-04T08:02:21+00:00"
   },
   {
+   "company": "Airbus Defence and Space Friedrichshafen",
+   "id": "16947-976249940-S",
+   "title": "Qualitätsprüfer (D/M/W)",
+   "employer": "Airbus Defence and Space GmbH",
+   "location": "Hamburg, Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-976249940-S",
+   "posted": "2026-10-12",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "seed": true
+  },
+  {
    "company": "Airbus (Hamburg)",
    "id": "16947-976249940-S",
    "title": "Qualitätsprüfer (D/M/W)",
@@ -46324,11 +46682,11 @@
   },
   {
    "company": "Airbus Defence and Space Friedrichshafen",
-   "id": "16947-976249940-S",
-   "title": "Qualitätsprüfer (D/M/W)",
+   "id": "16947-976237853-S",
+   "title": "Project Manager (d/m/w) Integrated Air and Missile Defence",
    "employer": "Airbus Defence and Space GmbH",
-   "location": "Hamburg, Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-976249940-S",
+   "location": "Ulm, Donau, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-976237853-S",
    "posted": "2026-10-12",
    "match": 1,
    "src": "agency",
@@ -46346,19 +46704,6 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00"
-  },
-  {
-   "company": "Airbus Defence and Space Friedrichshafen",
-   "id": "16947-976237853-S",
-   "title": "Project Manager (d/m/w) Integrated Air and Missile Defence",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "Ulm, Donau, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-976237853-S",
-   "posted": "2026-10-12",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true
   },
   {
    "company": "MTU Maintenance",
@@ -46626,19 +46971,6 @@
    "closed_at": "2026-12-07T08:25:13+00:00"
   },
   {
-   "company": "Rolls-Royce",
-   "id": "19146-100015711920-S",
-   "title": "Mitarbeiter (m/w/d) für unsere Motoren und Boxenmontage BR 4000",
-   "employer": "Rolls-Royce Power Systems AG",
-   "location": "Friedrichshafen, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19146-100015711920-S",
-   "posted": "2026-10-09",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "closed_at": "2026-12-05T08:55:42+00:00"
-  },
-  {
    "company": "Rolls-Royce Power Systems",
    "id": "19146-100015711920-S",
    "title": "Mitarbeiter (m/w/d) für unsere Motoren und Boxenmontage BR 4000",
@@ -46650,6 +46982,19 @@
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00",
    "closed_at": "2026-12-05T07:57:08+00:00"
+  },
+  {
+   "company": "Rolls-Royce",
+   "id": "19146-100015711920-S",
+   "title": "Mitarbeiter (m/w/d) für unsere Motoren und Boxenmontage BR 4000",
+   "employer": "Rolls-Royce Power Systems AG",
+   "location": "Friedrichshafen, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19146-100015711920-S",
+   "posted": "2026-10-09",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "closed_at": "2026-12-05T08:55:42+00:00"
   },
   {
    "company": "KNDS",
@@ -46738,18 +47083,6 @@
    "seed": true
   },
   {
-   "company": "Airbus Defence and Space",
-   "id": "16947-975633461-S",
-   "title": "Senior Project Manager Defence - Air C2 (d/f/m)",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "Immenstaad am Bodensee, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-975633461-S",
-   "posted": "2026-10-08",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00"
-  },
-  {
    "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-975633461-S",
    "title": "Senior Project Manager Defence - Air C2 (d/f/m)",
@@ -46761,6 +47094,18 @@
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00",
    "seed": true
+  },
+  {
+   "company": "Airbus Defence and Space",
+   "id": "16947-975633461-S",
+   "title": "Senior Project Manager Defence - Air C2 (d/f/m)",
+   "employer": "Airbus Defence and Space GmbH",
+   "location": "Immenstaad am Bodensee, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-975633461-S",
+   "posted": "2026-10-08",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
    "company": "OHB (Bremen)",
@@ -46854,7 +47199,7 @@
    "seed": true
   },
   {
-   "company": "Airbus (Hamburg)",
+   "company": "Airbus Operations",
    "id": "16947-975668542-S",
    "title": "Digital Project Manager (d/f/m) SAP S/4HANA Finance",
    "employer": "Airbus Operations GmbH Werk Bremen",
@@ -46867,7 +47212,7 @@
    "seed": true
   },
   {
-   "company": "Airbus Operations",
+   "company": "Airbus (Hamburg)",
    "id": "16947-975668542-S",
    "title": "Digital Project Manager (d/f/m) SAP S/4HANA Finance",
    "employer": "Airbus Operations GmbH Werk Bremen",
@@ -46956,18 +47301,6 @@
    "seed": true
   },
   {
-   "company": "Rolls-Royce",
-   "id": "10001-1003820316-S",
-   "title": "Mitarbeiter Motorenmontage BR 4000 - unbefristet und befristet (m/w/d)",
-   "employer": "Rolls-Royce Deutschland Ltd & Co. KG",
-   "location": "Friedrichshafen, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003820316-S",
-   "posted": "2026-10-07",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00"
-  },
-  {
    "company": "Rolls-Royce Deutschland",
    "id": "10001-1003820316-S",
    "title": "Mitarbeiter Motorenmontage BR 4000 - unbefristet und befristet (m/w/d)",
@@ -46982,11 +47315,11 @@
   },
   {
    "company": "Rolls-Royce",
-   "id": "10001-1003819893-S",
-   "title": "Mitarbeiter (m/w/d) für unsere Motoren und Boxenmontage BR 4000",
+   "id": "10001-1003820316-S",
+   "title": "Mitarbeiter Motorenmontage BR 4000 - unbefristet und befristet (m/w/d)",
    "employer": "Rolls-Royce Deutschland Ltd & Co. KG",
    "location": "Friedrichshafen, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003819893-S",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003820316-S",
    "posted": "2026-10-07",
    "match": 1,
    "src": "agency",
@@ -47004,6 +47337,18 @@
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00",
    "seed": true
+  },
+  {
+   "company": "Rolls-Royce",
+   "id": "10001-1003819893-S",
+   "title": "Mitarbeiter (m/w/d) für unsere Motoren und Boxenmontage BR 4000",
+   "employer": "Rolls-Royce Deutschland Ltd & Co. KG",
+   "location": "Friedrichshafen, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003819893-S",
+   "posted": "2026-10-07",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
    "company": "Würth",
@@ -47566,18 +47911,6 @@
    "seed": true
   },
   {
-   "company": "Airbus Defence and Space",
-   "id": "16947-973945090-S",
-   "title": "Procurement Manager Aerostructures - Fast Track & Special Programmes",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "Manching, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-973945090-S",
-   "posted": "2026-09-30",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00"
-  },
-  {
    "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-973945090-S",
    "title": "Procurement Manager Aerostructures - Fast Track & Special Programmes",
@@ -47589,6 +47922,18 @@
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00",
    "seed": true
+  },
+  {
+   "company": "Airbus Defence and Space",
+   "id": "16947-973945090-S",
+   "title": "Procurement Manager Aerostructures - Fast Track & Special Programmes",
+   "employer": "Airbus Defence and Space GmbH",
+   "location": "Manching, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-973945090-S",
+   "posted": "2026-09-30",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
    "company": "Fraunhofer (Luft- und Raumfahrt)",
@@ -47740,7 +48085,7 @@
    "seed": true
   },
   {
-   "company": "Airbus (Bremen)",
+   "company": "Airbus Operations",
    "id": "16947-973469994-S",
    "title": "Engineer for Aerodynamics (d/f/m)",
    "employer": "Airbus Operations GmbH Werk Bremen",
@@ -47753,7 +48098,7 @@
    "seed": true
   },
   {
-   "company": "Airbus Operations",
+   "company": "Airbus (Bremen)",
    "id": "16947-973469994-S",
    "title": "Engineer for Aerodynamics (d/f/m)",
    "employer": "Airbus Operations GmbH Werk Bremen",
@@ -47935,19 +48280,6 @@
    "match": 1,
    "src": "site",
    "first_seen": "2026-11-22T19:38:54+00:00"
-  },
-  {
-   "company": "TKMS",
-   "id": "16604-971572-008-S",
-   "title": "Zerspanungsmechaniker Fachrichtung Dreh- und Frästechnik (m/w/d)",
-   "employer": "TKMS GmbH",
-   "location": "Kiel, Schleswig Holstein",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-971572-008-S",
-   "posted": "2026-09-22",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "closed_at": "2026-11-23T14:26:24+00:00"
   },
   {
    "company": "Salzgitter",
@@ -48269,7 +48601,7 @@
    "seed": true
   },
   {
-   "company": "Airbus (Hamburg)",
+   "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-971295829-S",
    "title": "Entwicklungsingenieur Statik/Festigkeit Composite - Design Task Responsible (d/m/w)",
    "employer": "Airbus Defence and Space GmbH",
@@ -48282,7 +48614,7 @@
    "seed": true
   },
   {
-   "company": "Airbus Defence and Space Friedrichshafen",
+   "company": "Airbus (Hamburg)",
    "id": "16947-971295829-S",
    "title": "Entwicklungsingenieur Statik/Festigkeit Composite - Design Task Responsible (d/m/w)",
    "employer": "Airbus Defence and Space GmbH",
@@ -48319,7 +48651,7 @@
    "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
-   "company": "Airbus (Hamburg)",
+   "company": "Airbus Operations",
    "id": "16947-971063638-S",
    "title": "Process & Performance Manager - Technical Integration & SAP S/4HANA (d/f/m)",
    "employer": "Airbus Operations GmbH Werk Bremen",
@@ -48332,7 +48664,7 @@
    "seed": true
   },
   {
-   "company": "Airbus Operations",
+   "company": "Airbus (Hamburg)",
    "id": "16947-971063638-S",
    "title": "Process & Performance Manager - Technical Integration & SAP S/4HANA (d/f/m)",
    "employer": "Airbus Operations GmbH Werk Bremen",
@@ -48517,18 +48849,6 @@
    "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
-   "company": "Rolls-Royce",
-   "id": "10001-1003682985-S",
-   "title": "Mitarbeiter Motorenmontage BR 4000 - unbefristet und befristet (m/w/d)",
-   "employer": "Rolls-Royce Deutschland Ltd & Co. KG",
-   "location": "Friedrichshafen, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003682985-S",
-   "posted": "2026-09-10",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00"
-  },
-  {
    "company": "Rolls-Royce Deutschland",
    "id": "10001-1003682985-S",
    "title": "Mitarbeiter Motorenmontage BR 4000 - unbefristet und befristet (m/w/d)",
@@ -48543,11 +48863,11 @@
   },
   {
    "company": "Rolls-Royce",
-   "id": "10001-1003682948-S",
-   "title": "Mitarbeiter (m/w/d) für unsere Motoren und Boxenmontage BR 4000",
+   "id": "10001-1003682985-S",
+   "title": "Mitarbeiter Motorenmontage BR 4000 - unbefristet und befristet (m/w/d)",
    "employer": "Rolls-Royce Deutschland Ltd & Co. KG",
    "location": "Friedrichshafen, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003682948-S",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003682985-S",
    "posted": "2026-09-10",
    "match": 1,
    "src": "agency",
@@ -48565,6 +48885,18 @@
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00",
    "seed": true
+  },
+  {
+   "company": "Rolls-Royce",
+   "id": "10001-1003682948-S",
+   "title": "Mitarbeiter (m/w/d) für unsere Motoren und Boxenmontage BR 4000",
+   "employer": "Rolls-Royce Deutschland Ltd & Co. KG",
+   "location": "Friedrichshafen, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003682948-S",
+   "posted": "2026-09-10",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
    "company": "Alten (Stuttgart region)",
@@ -48646,7 +48978,7 @@
    "seed": true
   },
   {
-   "company": "Airbus (Hamburg)",
+   "company": "Airbus Operations",
    "id": "16947-969396108-S",
    "title": "Supply Chain & Quality Manager - Cabin Seat  (f/m/d)",
    "employer": "Airbus Operations GmbH Werk Bremen",
@@ -48659,7 +48991,7 @@
    "seed": true
   },
   {
-   "company": "Airbus Operations",
+   "company": "Airbus (Hamburg)",
    "id": "16947-969396108-S",
    "title": "Supply Chain & Quality Manager - Cabin Seat  (f/m/d)",
    "employer": "Airbus Operations GmbH Werk Bremen",
@@ -48800,18 +49132,6 @@
    "closed_at": "2026-12-06T23:11:24+00:00"
   },
   {
-   "company": "Airbus Defence and Space",
-   "id": "16947-969063803-S",
-   "title": "Project Manager (d/m/w) Ground Based Air Defence",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "Ulm, Donau, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-969063803-S",
-   "posted": "2026-09-07",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00"
-  },
-  {
    "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-969063803-S",
    "title": "Project Manager (d/m/w) Ground Based Air Defence",
@@ -48823,6 +49143,18 @@
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00",
    "seed": true
+  },
+  {
+   "company": "Airbus Defence and Space",
+   "id": "16947-969063803-S",
+   "title": "Project Manager (d/m/w) Ground Based Air Defence",
+   "employer": "Airbus Defence and Space GmbH",
+   "location": "Ulm, Donau, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-969063803-S",
+   "posted": "2026-09-07",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
    "company": "Airbus Defence and Space Friedrichshafen",
@@ -49116,7 +49448,7 @@
    "closed_at": "2026-12-03T13:46:12+00:00"
   },
   {
-   "company": "Airbus (Hamburg)",
+   "company": "Airbus Operations",
    "id": "16947-967925952-S",
    "title": "PICM3-Supply Chain and Quality Manager (d/f/m)",
    "employer": "Airbus Operations GmbH Werk Bremen",
@@ -49129,7 +49461,7 @@
    "seed": true
   },
   {
-   "company": "Airbus Operations",
+   "company": "Airbus (Hamburg)",
    "id": "16947-967925952-S",
    "title": "PICM3-Supply Chain and Quality Manager (d/f/m)",
    "employer": "Airbus Operations GmbH Werk Bremen",
@@ -49391,18 +49723,6 @@
    "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
-   "company": "Airbus Defence and Space",
-   "id": "16947-967401125-S",
-   "title": "Zerspanungsmechaniker (m/w/d)",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "Donauwörth, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-967401125-S",
-   "posted": "2026-08-31",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00"
-  },
-  {
    "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-967401125-S",
    "title": "Zerspanungsmechaniker (m/w/d)",
@@ -49414,6 +49734,18 @@
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00",
    "seed": true
+  },
+  {
+   "company": "Airbus Defence and Space",
+   "id": "16947-967401125-S",
+   "title": "Zerspanungsmechaniker (m/w/d)",
+   "employer": "Airbus Defence and Space GmbH",
+   "location": "Donauwörth, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-967401125-S",
+   "posted": "2026-08-31",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
    "company": "Heraeus",
@@ -49550,7 +49882,7 @@
    "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
-   "company": "Airbus Defence and Space (Munich/Ottobrunn)",
+   "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-966127702-S",
    "title": "SAP BI Technology Specialist in Germany  (d/f/m)",
    "employer": "Airbus Defence and Space GmbH",
@@ -49563,7 +49895,7 @@
    "seed": true
   },
   {
-   "company": "Airbus Defence and Space Friedrichshafen",
+   "company": "Airbus Defence and Space (Munich/Ottobrunn)",
    "id": "16947-966127702-S",
    "title": "SAP BI Technology Specialist in Germany  (d/f/m)",
    "employer": "Airbus Defence and Space GmbH",
@@ -49615,7 +49947,7 @@
    "seed": true
   },
   {
-   "company": "Airbus (Hamburg)",
+   "company": "Airbus Operations",
    "id": "16947-966378032-S",
    "title": "Fatigue & Damage Tolerance Engineer (d/f/m)",
    "employer": "Airbus Operations GmbH Werk Bremen",
@@ -49628,7 +49960,7 @@
    "seed": true
   },
   {
-   "company": "Airbus Operations",
+   "company": "Airbus (Hamburg)",
    "id": "16947-966378032-S",
    "title": "Fatigue & Damage Tolerance Engineer (d/f/m)",
    "employer": "Airbus Operations GmbH Werk Bremen",
@@ -49680,18 +50012,6 @@
    "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
-   "company": "Airbus Defence and Space",
-   "id": "16947-965827395-S",
-   "title": "Projektleiter Ground Support Equipment (d/w/m)",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "Manching, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-965827395-S",
-   "posted": "2026-08-24",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00"
-  },
-  {
    "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-965827395-S",
    "title": "Projektleiter Ground Support Equipment (d/w/m)",
@@ -49703,6 +50023,18 @@
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00",
    "seed": true
+  },
+  {
+   "company": "Airbus Defence and Space",
+   "id": "16947-965827395-S",
+   "title": "Projektleiter Ground Support Equipment (d/w/m)",
+   "employer": "Airbus Defence and Space GmbH",
+   "location": "Manching, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-965827395-S",
+   "posted": "2026-08-24",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
    "company": "Dynamit Nobel Defence",
@@ -49781,7 +50113,7 @@
    "seed": true
   },
   {
-   "company": "Airbus (Hamburg)",
+   "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-964877187-S",
    "title": "Structural Analysis Engineer VTP (d/f/m)",
    "employer": "Airbus Defence and Space GmbH",
@@ -49794,7 +50126,7 @@
    "seed": true
   },
   {
-   "company": "Airbus Defence and Space Friedrichshafen",
+   "company": "Airbus (Hamburg)",
    "id": "16947-964877187-S",
    "title": "Structural Analysis Engineer VTP (d/f/m)",
    "employer": "Airbus Defence and Space GmbH",
@@ -49939,19 +50271,6 @@
    "closed_at": "2026-12-04T08:02:21+00:00"
   },
   {
-   "company": "Airbus (Hamburg)",
-   "id": "16947-963958075-S",
-   "title": "F&DT Structural Analysis Engineer (d/f/m)",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "Hamburg, Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-963958075-S",
-   "posted": "2026-08-14",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true
-  },
-  {
    "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-963958075-S",
    "title": "F&DT Structural Analysis Engineer (d/f/m)",
@@ -49966,6 +50285,19 @@
   },
   {
    "company": "Airbus (Hamburg)",
+   "id": "16947-963958075-S",
+   "title": "F&DT Structural Analysis Engineer (d/f/m)",
+   "employer": "Airbus Defence and Space GmbH",
+   "location": "Hamburg, Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-963958075-S",
+   "posted": "2026-08-14",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "seed": true
+  },
+  {
+   "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-963957852-S",
    "title": "F&DT Stress Engineer for Fuselage (d/f/m)",
    "employer": "Airbus Defence and Space GmbH",
@@ -49978,7 +50310,7 @@
    "seed": true
   },
   {
-   "company": "Airbus Defence and Space Friedrichshafen",
+   "company": "Airbus (Hamburg)",
    "id": "16947-963957852-S",
    "title": "F&DT Stress Engineer for Fuselage (d/f/m)",
    "employer": "Airbus Defence and Space GmbH",
@@ -50017,6 +50349,19 @@
    "seed": true
   },
   {
+   "company": "Airbus Defence and Space Friedrichshafen",
+   "id": "16947-963094831-S",
+   "title": "Ausrüstungselektriker (d/m/w) für die Ausrüstungsmontage in Hamburg",
+   "employer": "Airbus Defence and Space GmbH",
+   "location": "Hamburg, Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-963094831-S",
+   "posted": "2026-08-11",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "seed": true
+  },
+  {
    "company": "Airbus Defence and Space",
    "id": "16947-963094831-S",
    "title": "Ausrüstungselektriker (d/m/w) für die Ausrüstungsmontage in Hamburg",
@@ -50030,19 +50375,6 @@
   },
   {
    "company": "Airbus (Hamburg)",
-   "id": "16947-963094831-S",
-   "title": "Ausrüstungselektriker (d/m/w) für die Ausrüstungsmontage in Hamburg",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "Hamburg, Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-963094831-S",
-   "posted": "2026-08-11",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true
-  },
-  {
-   "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-963094831-S",
    "title": "Ausrüstungselektriker (d/m/w) für die Ausrüstungsmontage in Hamburg",
    "employer": "Airbus Defence and Space GmbH",
@@ -50141,19 +50473,6 @@
    "seed": true
   },
   {
-   "company": "Airbus (Hamburg)",
-   "id": "16947-962176442-S",
-   "title": "Prüfer (D/M/W) für Funktionstests Final Assembly Line",
-   "employer": "Airbus Operations GmbH Werk Bremen",
-   "location": "Hamburg, Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-962176442-S",
-   "posted": "2026-08-06",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true
-  },
-  {
    "company": "Airbus Operations",
    "id": "16947-962176442-S",
    "title": "Prüfer (D/M/W) für Funktionstests Final Assembly Line",
@@ -50168,11 +50487,11 @@
   },
   {
    "company": "Airbus (Hamburg)",
-   "id": "16947-962168090-S",
-   "title": "Maler, Lackierer und Verfahrensmechaniker für die A320 Single Aisle / Final Assembly Line  (d/m/w)",
+   "id": "16947-962176442-S",
+   "title": "Prüfer (D/M/W) für Funktionstests Final Assembly Line",
    "employer": "Airbus Operations GmbH Werk Bremen",
    "location": "Hamburg, Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-962168090-S",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-962176442-S",
    "posted": "2026-08-06",
    "match": 1,
    "src": "agency",
@@ -50194,6 +50513,19 @@
   },
   {
    "company": "Airbus (Hamburg)",
+   "id": "16947-962168090-S",
+   "title": "Maler, Lackierer und Verfahrensmechaniker für die A320 Single Aisle / Final Assembly Line  (d/m/w)",
+   "employer": "Airbus Operations GmbH Werk Bremen",
+   "location": "Hamburg, Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-962168090-S",
+   "posted": "2026-08-06",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "seed": true
+  },
+  {
+   "company": "Airbus Operations",
    "id": "16947-962167729-S",
    "title": "Maler und Lackierer (d/w/m) für die A320 Single Aisle / Final Assembly Line in Hamburg",
    "employer": "Airbus Operations GmbH Werk Bremen",
@@ -50206,7 +50538,7 @@
    "seed": true
   },
   {
-   "company": "Airbus Operations",
+   "company": "Airbus (Hamburg)",
    "id": "16947-962167729-S",
    "title": "Maler und Lackierer (d/w/m) für die A320 Single Aisle / Final Assembly Line in Hamburg",
    "employer": "Airbus Operations GmbH Werk Bremen",
@@ -50243,6 +50575,19 @@
    "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
+   "company": "Airbus Defence and Space Friedrichshafen",
+   "id": "16947-961564511-S",
+   "title": "Strukturmechaniker (d/m/w) für die Strukturmontage in Hamburg (Generische)",
+   "employer": "Airbus Defence and Space GmbH",
+   "location": "Hamburg, Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-961564511-S",
+   "posted": "2026-08-04",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "seed": true
+  },
+  {
    "company": "Airbus Defence and Space",
    "id": "16947-961564511-S",
    "title": "Strukturmechaniker (d/m/w) für die Strukturmontage in Hamburg (Generische)",
@@ -50256,19 +50601,6 @@
   },
   {
    "company": "Airbus (Hamburg)",
-   "id": "16947-961564511-S",
-   "title": "Strukturmechaniker (d/m/w) für die Strukturmontage in Hamburg (Generische)",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "Hamburg, Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-961564511-S",
-   "posted": "2026-08-04",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true
-  },
-  {
-   "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-961564511-S",
    "title": "Strukturmechaniker (d/m/w) für die Strukturmontage in Hamburg (Generische)",
    "employer": "Airbus Defence and Space GmbH",
@@ -50316,7 +50648,7 @@
    "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
-   "company": "Airbus (Hamburg)",
+   "company": "Airbus Operations",
    "id": "16947-961602684-S",
    "title": "F&DT Lead Engineer for Fuselage Primary Structure (d/f/m)",
    "employer": "Airbus Operations GmbH Werk Bremen",
@@ -50329,7 +50661,7 @@
    "seed": true
   },
   {
-   "company": "Airbus Operations",
+   "company": "Airbus (Hamburg)",
    "id": "16947-961602684-S",
    "title": "F&DT Lead Engineer for Fuselage Primary Structure (d/f/m)",
    "employer": "Airbus Operations GmbH Werk Bremen",
@@ -50763,18 +51095,6 @@
    "seed": true
   },
   {
-   "company": "Airbus Defence and Space",
-   "id": "16947-957312658-S",
-   "title": "Zerspanungsmechaniker (m/w/d)",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "Donauwörth, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-957312658-S",
-   "posted": "2026-07-14",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00"
-  },
-  {
    "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-957312658-S",
    "title": "Zerspanungsmechaniker (m/w/d)",
@@ -50786,6 +51106,18 @@
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00",
    "seed": true
+  },
+  {
+   "company": "Airbus Defence and Space",
+   "id": "16947-957312658-S",
+   "title": "Zerspanungsmechaniker (m/w/d)",
+   "employer": "Airbus Defence and Space GmbH",
+   "location": "Donauwörth, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-957312658-S",
+   "posted": "2026-07-14",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
    "company": "ASML",
@@ -50814,7 +51146,7 @@
    "closed_at": "2026-11-26T21:41:27+00:00"
   },
   {
-   "company": "Airbus Defence and Space (Munich/Ottobrunn)",
+   "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-956959207-S",
    "title": "Lead Engineer Network Systems for Satellite Communication Systems (m/f/d)",
    "employer": "Airbus Defence and Space GmbH",
@@ -50827,7 +51159,7 @@
    "seed": true
   },
   {
-   "company": "Airbus Defence and Space Friedrichshafen",
+   "company": "Airbus Defence and Space (Munich/Ottobrunn)",
    "id": "16947-956959207-S",
    "title": "Lead Engineer Network Systems for Satellite Communication Systems (m/f/d)",
    "employer": "Airbus Defence and Space GmbH",
@@ -50890,6 +51222,19 @@
    "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
+   "company": "Airbus Defence and Space Friedrichshafen",
+   "id": "16947-956112533-S",
+   "title": "Ausrüstungsmechaniker (d/m/w) für die Ausrüstungsmontage in Hamburg",
+   "employer": "Airbus Defence and Space GmbH",
+   "location": "Hamburg, Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-956112533-S",
+   "posted": "2026-07-08",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "seed": true
+  },
+  {
    "company": "Airbus Defence and Space",
    "id": "16947-956112533-S",
    "title": "Ausrüstungsmechaniker (d/m/w) für die Ausrüstungsmontage in Hamburg",
@@ -50903,19 +51248,6 @@
   },
   {
    "company": "Airbus (Hamburg)",
-   "id": "16947-956112533-S",
-   "title": "Ausrüstungsmechaniker (d/m/w) für die Ausrüstungsmontage in Hamburg",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "Hamburg, Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-956112533-S",
-   "posted": "2026-07-08",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true
-  },
-  {
-   "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-956112533-S",
    "title": "Ausrüstungsmechaniker (d/m/w) für die Ausrüstungsmontage in Hamburg",
    "employer": "Airbus Defence and Space GmbH",
@@ -51511,7 +51843,7 @@
    "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
-   "company": "Airbus (Hamburg)",
+   "company": "Airbus Operations",
    "id": "16947-941111555-S",
    "title": "Digital SAP Business Analyst - Quality (QM) (d/f/m)",
    "employer": "Airbus Operations GmbH Werk Bremen",
@@ -51524,7 +51856,7 @@
    "seed": true
   },
   {
-   "company": "Airbus Operations",
+   "company": "Airbus (Hamburg)",
    "id": "16947-941111555-S",
    "title": "Digital SAP Business Analyst - Quality (QM) (d/f/m)",
    "employer": "Airbus Operations GmbH Werk Bremen",
@@ -51699,19 +52031,6 @@
    "seed": true
   },
   {
-   "company": "Hensoldt (Ulm/Oberkochen)",
-   "id": "10000-1206067891-S",
-   "title": "Mitarbeiter Produktion Elektronikmontage (w/m/d) - Laichingen",
-   "employer": "HENSOLDT Sensors GmbH",
-   "location": "Laichingen, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1206067891-S",
-   "posted": "2026-04-02",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true
-  },
-  {
    "company": "Hensoldt (Stuttgart region)",
    "id": "10000-1206067891-S",
    "title": "Mitarbeiter Produktion Elektronikmontage (w/m/d) - Laichingen",
@@ -51726,6 +52045,19 @@
   },
   {
    "company": "Hensoldt Sensors",
+   "id": "10000-1206067891-S",
+   "title": "Mitarbeiter Produktion Elektronikmontage (w/m/d) - Laichingen",
+   "employer": "HENSOLDT Sensors GmbH",
+   "location": "Laichingen, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1206067891-S",
+   "posted": "2026-04-02",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "seed": true
+  },
+  {
+   "company": "Hensoldt (Ulm/Oberkochen)",
    "id": "10000-1206067891-S",
    "title": "Mitarbeiter Produktion Elektronikmontage (w/m/d) - Laichingen",
    "employer": "HENSOLDT Sensors GmbH",
@@ -53730,8 +54062,7 @@
    "posted": "2026-11-21",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-21T06:54:46+00:00",
-   "closed_at": "2026-12-07T08:25:13+00:00"
+   "first_seen": "2026-11-21T06:54:46+00:00"
   },
   {
    "company": "Formlabs",
@@ -55225,19 +55556,6 @@
    "first_seen": "2026-11-20T20:28:42+00:00"
   },
   {
-   "company": "Liebherr-Aerospace",
-   "id": "12288-5006821182-S",
-   "title": "Zwischenprüfer im Bereich Fertigung Fahrwerk (m/w/d)",
-   "employer": "Liebherr-Aerospace Lindenberg GmbH",
-   "location": "Lindenberg im Allgäu, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5006821182-S",
-   "posted": "2026-11-20",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-20T17:58:37+00:00",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
    "company": "Akkodis",
    "id": "12634-BB-637031-7878-5705-S",
    "title": "Zerspanungsmechaniker - Luftfahrt (m/w/d)",
@@ -55300,19 +55618,6 @@
    "src": "agency",
    "first_seen": "2026-11-20T17:58:37+00:00",
    "closed_at": "2026-11-30T00:40:46+00:00"
-  },
-  {
-   "company": "Airbus Defence and Space",
-   "id": "16947-985065976-S",
-   "title": "Systems Engineer Optical Subsystems (d/f/m) (d/f/m)",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "München, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-985065976-S",
-   "posted": "2026-11-20",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-20T17:58:37+00:00",
-   "closed_at": "2026-11-23T14:26:24+00:00"
   },
   {
    "company": "OHB",
@@ -55438,7 +55743,8 @@
    "posted": "2026-11-20",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-20T17:58:37+00:00"
+   "first_seen": "2026-11-20T17:58:37+00:00",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "Bertrandt",
@@ -55450,7 +55756,8 @@
    "posted": "2026-11-20",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-11-20T17:58:37+00:00"
+   "first_seen": "2026-11-20T17:58:37+00:00",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "Lufthansa Technik",
@@ -55486,7 +55793,8 @@
    "posted": "2026-11-20",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-20T17:58:37+00:00"
+   "first_seen": "2026-11-20T17:58:37+00:00",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "Akkodis",
@@ -55572,7 +55880,8 @@
    "posted": "2026-11-20",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-11-20T17:58:37+00:00"
+   "first_seen": "2026-11-20T17:58:37+00:00",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "Bertrandt",
@@ -57491,7 +57800,7 @@
    "title": "Senior Systems Engineer - Mission System Compute Platform",
    "location": "Munich",
    "url": "https://helsing.ai/jobs/5042583101?gh_jid=5042583101",
-   "posted": "2026-11-30T04:14:59-05:00",
+   "posted": "2026-12-07T04:30:39-05:00",
    "match": 1,
    "src": "site",
    "first_seen": "2026-11-19T18:35:14+00:00"
@@ -57502,7 +57811,7 @@
    "title": "Senior Systems Engineer - Flight & Mission Planning",
    "location": "Munich",
    "url": "https://helsing.ai/jobs/5042223101?gh_jid=5042223101",
-   "posted": "2026-11-30T04:14:59-05:00",
+   "posted": "2026-12-07T04:30:39-05:00",
    "match": 1,
    "src": "site",
    "first_seen": "2026-11-19T18:35:14+00:00"
@@ -57564,7 +57873,8 @@
    "posted": "2026-11-19",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-19T18:35:14+00:00"
+   "first_seen": "2026-11-19T18:35:14+00:00",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "Airbus Defence and Space",
@@ -57729,7 +58039,8 @@
    "posted": "2026-11-19",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-19T18:35:14+00:00"
+   "first_seen": "2026-11-19T18:35:14+00:00",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "FACC",
@@ -57842,7 +58153,8 @@
    "posted": "2026-11-19",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-19T18:35:14+00:00"
+   "first_seen": "2026-11-19T18:35:14+00:00",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "Airbus Defence and Space",
@@ -57867,7 +58179,8 @@
    "posted": "2026-11-19",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-19T18:35:14+00:00"
+   "first_seen": "2026-11-19T18:35:14+00:00",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "Bertrandt",
@@ -57879,7 +58192,8 @@
    "posted": "2026-11-19",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-19T18:35:14+00:00"
+   "first_seen": "2026-11-19T18:35:14+00:00",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "Akkodis",
@@ -57969,7 +58283,8 @@
    "posted": "2026-11-19",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-11-19T18:35:14+00:00"
+   "first_seen": "2026-11-19T18:35:14+00:00",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "Vincorion",
@@ -58054,7 +58369,8 @@
    "posted": "2026-11-19",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-19T18:35:14+00:00"
+   "first_seen": "2026-11-19T18:35:14+00:00",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "Hensoldt",
@@ -58378,19 +58694,6 @@
    "src": "agency",
    "first_seen": "2026-11-19T09:22:38+00:00",
    "closed_at": "2026-11-30T23:16:38+00:00"
-  },
-  {
-   "company": "Liebherr-Aerospace",
-   "id": "12288-5004331183-S",
-   "title": "Avionic Systems - Safety & Reliability Engineer (m/w/d)",
-   "employer": "Liebherr-Aerospace Lindenberg GmbH",
-   "location": "Lindenberg im Allgäu, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5004331183-S",
-   "posted": "2026-11-19",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-19T09:22:38+00:00",
-   "closed_at": "2026-11-23T14:26:24+00:00"
   },
   {
    "company": "Exyte",
@@ -59357,6 +59660,17 @@
    "closed_at": "2026-11-25T21:47:52+00:00"
   },
   {
+   "company": "Helsing",
+   "id": "4893273101",
+   "title": "IT Engineer",
+   "location": "Munich",
+   "url": "https://helsing.ai/jobs/4893273101?gh_jid=4893273101",
+   "posted": "2026-12-07T04:30:39-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-11-18T19:20:54+00:00"
+  },
+  {
    "company": "Hensoldt",
    "id": "https://jobs.hensoldt.net/job/Ulm-Teilprojektleiter-Produktentwicklung-%28wmd%29-89077/1375984255/",
    "title": "Teilprojektleiter Produktentwicklung (w/m/d)",
@@ -59364,17 +59678,6 @@
    "url": "https://jobs.hensoldt.net/job/Ulm-Teilprojektleiter-Produktentwicklung-%28wmd%29-89077/1375984255/",
    "posted": "2026-12-05",
    "match": 2,
-   "src": "site",
-   "first_seen": "2026-11-18T19:20:54+00:00"
-  },
-  {
-   "company": "Helsing",
-   "id": "4893273101",
-   "title": "IT Engineer",
-   "location": "Munich",
-   "url": "https://helsing.ai/jobs/4893273101?gh_jid=4893273101",
-   "posted": "2026-11-30T04:14:59-05:00",
-   "match": 1,
    "src": "site",
    "first_seen": "2026-11-18T19:20:54+00:00"
   },
@@ -59399,19 +59702,6 @@
    "match": 1,
    "src": "site",
    "first_seen": "2026-11-18T19:20:54+00:00"
-  },
-  {
-   "company": "Akkodis",
-   "id": "12634-BB-647339-7878-8527-S",
-   "title": "System Engineer (m/w/d) Windows & Citrix",
-   "employer": "Akkodis Germany Tech Experts GmbH",
-   "location": "Nürnberg, Mittelfranken, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647339-7878-8527-S",
-   "posted": "2026-11-18",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-18T19:20:54+00:00",
-   "closed_at": "2026-11-23T14:26:24+00:00"
   },
   {
    "company": "RENK",
@@ -59504,7 +59794,7 @@
    "title": "Produktionsmitarbeiter / Monteur",
    "location": "Munich",
    "url": "https://helsing.ai/jobs/4820991101?gh_jid=4820991101",
-   "posted": "2026-11-30T04:14:59-05:00",
+   "posted": "2026-12-07T04:30:39-05:00",
    "match": 1,
    "src": "site",
    "first_seen": "2026-11-18T10:37:10+00:00"
@@ -59686,19 +59976,6 @@
    "src": "agency",
    "first_seen": "2026-11-18T10:37:10+00:00",
    "closed_at": "2026-11-26T18:56:31+00:00"
-  },
-  {
-   "company": "Akkodis",
-   "id": "12634-BB-647314-7878-2383-S",
-   "title": "Industrial Engineer (m/w/d) - Modellierung-Simulation",
-   "employer": "Akkodis Germany Tech Experts GmbH",
-   "location": "Augsburg, Bayern, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647314-7878-2383-S",
-   "posted": "2026-11-18",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-11-18T10:37:10+00:00",
-   "closed_at": "2026-11-23T14:26:24+00:00"
   },
   {
    "company": "TKMS",
@@ -60657,7 +60934,7 @@
    "title": "Senior Warhead Engineer – Lethality Centre of Excellence",
    "location": "Munich",
    "url": "https://helsing.ai/jobs/5040443101?gh_jid=5040443101",
-   "posted": "2026-11-30T04:14:59-05:00",
+   "posted": "2026-12-07T04:30:39-05:00",
    "match": 1,
    "src": "site",
    "first_seen": "2026-11-17T19:45:00+00:00"
@@ -60668,7 +60945,7 @@
    "title": "Qualitätstechniker - Produktion (m/w/d)",
    "location": "Munich",
    "url": "https://helsing.ai/jobs/5040418101?gh_jid=5040418101",
-   "posted": "2026-11-30T04:14:59-05:00",
+   "posted": "2026-12-07T04:30:39-05:00",
    "match": 1,
    "src": "site",
    "first_seen": "2026-11-17T19:45:00+00:00"
@@ -60679,7 +60956,7 @@
    "title": "Qualitätsprüfer - Wareneingang (m/w/d)",
    "location": "Munich",
    "url": "https://helsing.ai/jobs/5040299101?gh_jid=5040299101",
-   "posted": "2026-11-30T04:14:59-05:00",
+   "posted": "2026-12-07T04:30:39-05:00",
    "match": 1,
    "src": "site",
    "first_seen": "2026-11-17T19:45:00+00:00"
@@ -60728,19 +61005,6 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-17T19:45:00+00:00"
-  },
-  {
-   "company": "Liebherr-Aerospace",
-   "id": "12288-5002915598-S",
-   "title": "Test- und Qualifikationsingenieur Fahrwerk Aerospace (m/w/d)",
-   "employer": "Liebherr-Aerospace Lindenberg GmbH",
-   "location": "Lindenberg im Allgäu, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5002915598-S",
-   "posted": "2026-11-17",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-17T19:45:00+00:00",
-   "closed_at": "2026-11-23T14:26:24+00:00"
   },
   {
    "company": "Akkodis",
@@ -60882,19 +61146,6 @@
    "first_seen": "2026-11-17T19:45:00+00:00"
   },
   {
-   "company": "Liebherr-Aerospace",
-   "id": "12288-5002912472-S",
-   "title": "PLD/FPGA HW-Tester Aerospace (m/w/d)",
-   "employer": "Liebherr-Aerospace Lindenberg GmbH",
-   "location": "Lindenberg im Allgäu, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5002912472-S",
-   "posted": "2026-11-17",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-17T19:45:00+00:00",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
    "company": "CERN",
    "id": "744000162069479",
    "title": "Mechanical Technician  (TE-VSC-SCC-2026-212-GRAE)",
@@ -60903,7 +61154,8 @@
    "posted": "2026-11-17",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-11-17T19:45:00+00:00"
+   "first_seen": "2026-11-17T19:45:00+00:00",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "Akkodis",
@@ -63162,7 +63414,8 @@
    "posted": "2026-11-20",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-11-16T18:18:22+00:00"
+   "first_seen": "2026-11-16T18:18:22+00:00",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "Isar Aerospace",
@@ -63560,7 +63813,8 @@
    "posted": "2026-11-16",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-11-16T18:18:22+00:00"
+   "first_seen": "2026-11-16T18:18:22+00:00",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "Akkodis",
@@ -65173,7 +65427,8 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-13T17:06:47+00:00",
-   "employer": "TKMS GmbH"
+   "employer": "TKMS GmbH",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "Akkodis",
@@ -65366,19 +65621,6 @@
    "first_seen": "2026-11-13T17:06:47+00:00",
    "employer": "Akkodis Germany Tech Experts GmbH",
    "closed_at": "2026-11-25T15:58:31+00:00"
-  },
-  {
-   "company": "Liebherr-Aerospace",
-   "id": "12288-4998150309-S",
-   "title": "Abteilungsleiter im Bereich Solution Development (m/w/d)",
-   "location": "Lindenberg im Allgäu, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4998150309-S",
-   "posted": "2026-11-13",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-13T17:06:47+00:00",
-   "employer": "Liebherr-Aerospace Lindenberg GmbH",
-   "closed_at": "2026-11-23T14:26:24+00:00"
   },
   {
    "company": "Thales (Workday, Germany)",
@@ -65946,6 +66188,17 @@
   },
   {
    "company": "Helsing",
+   "id": "5035194101",
+   "title": "Early Careers - Electronics and RF Engineering",
+   "location": "London; Munich",
+   "url": "https://helsing.ai/jobs/5035194101?gh_jid=5035194101",
+   "posted": "2026-12-07T04:30:39-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-11-12T20:23:46+00:00"
+  },
+  {
+   "company": "Helsing",
    "id": "5035173101",
    "title": "Early Careers - Aerospace and Aeronautical Engineering",
    "location": "London; Munich",
@@ -65955,17 +66208,6 @@
    "src": "site",
    "first_seen": "2026-11-12T20:23:46+00:00",
    "closed_at": "2026-11-30T23:16:38+00:00"
-  },
-  {
-   "company": "Helsing",
-   "id": "5035194101",
-   "title": "Early Careers - Electronics and RF Engineering",
-   "location": "London; Munich",
-   "url": "https://helsing.ai/jobs/5035194101?gh_jid=5035194101",
-   "posted": "2026-11-30T04:14:59-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-11-12T20:23:46+00:00"
   },
   {
    "company": "Akkodis",
@@ -65990,7 +66232,8 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-12T20:23:46+00:00",
-   "employer": "Dornier MedTech Systems GmbH"
+   "employer": "Dornier MedTech Systems GmbH",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "Akkodis",
@@ -67159,45 +67402,6 @@
    "closed_at": "2026-11-26T18:56:31+00:00"
   },
   {
-   "company": "Liebherr-Aerospace",
-   "id": "12288-4996081547-S",
-   "title": "Werkstoffprüfer im Bereich Qualitätssicherung Behandlung (m/w/d) - Befristet für 24 Monate",
-   "location": "Lindenberg im Allgäu, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996081547-S",
-   "posted": "2026-11-12",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-12T12:29:36+00:00",
-   "employer": "Liebherr-Aerospace Lindenberg GmbH",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
-   "company": "Liebherr-Aerospace",
-   "id": "12288-4996073837-S",
-   "title": "Werkstoffprüfer im Bereich Qualitätssicherung Behandlung (m/w/d)",
-   "location": "Lindenberg im Allgäu, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996073837-S",
-   "posted": "2026-11-12",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-12T12:29:36+00:00",
-   "employer": "Liebherr-Aerospace Lindenberg GmbH",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
-   "company": "Liebherr-Aerospace",
-   "id": "12288-4996071645-S",
-   "title": "Vormonteur im Bereich Fertigung Fahrwerk (m/w/d)",
-   "location": "Lindenberg im Allgäu, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996071645-S",
-   "posted": "2026-11-12",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-12T12:29:36+00:00",
-   "employer": "Liebherr-Aerospace Lindenberg GmbH",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
    "company": "Bertrandt",
    "id": "12288-4996079737-S",
    "title": "Versuchsingenieur (m/w/d) für Hardwaretests",
@@ -67224,32 +67428,6 @@
    "closed_at": "2026-11-30T09:43:08+00:00"
   },
   {
-   "company": "Liebherr-Aerospace",
-   "id": "12288-4996061642-S",
-   "title": "Verification Engineer Electronic Systems Aerospace (m/w/d)",
-   "location": "Lindenberg im Allgäu, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996061642-S",
-   "posted": "2026-11-12",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-12T12:29:36+00:00",
-   "employer": "Liebherr-Aerospace Lindenberg GmbH",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
-   "company": "Bertrandt",
-   "id": "12288-4996072772-S",
-   "title": "Testingenieur für Energieübertragungs-Anlagen (m/w/d)",
-   "location": "Nürnberg, Mittelfranken, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996072772-S",
-   "posted": "2026-11-12",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-12T12:29:36+00:00",
-   "employer": "Bertrandt AG",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
    "company": "Fichtner",
    "id": "12288-4996076217-S",
    "title": "Technischer Zeichner / Konstrukteur (m/w/d) mit Hands-on-Mentalität",
@@ -67263,71 +67441,6 @@
   },
   {
    "company": "Bertrandt",
-   "id": "12288-4996080265-S",
-   "title": "Technischer Produktdesigner (m/w/d) Elektro- & Hydraulikplanung",
-   "location": "Düsseldorf, Nordrhein Westfalen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996080265-S",
-   "posted": "2026-11-12",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-11-12T12:29:36+00:00",
-   "employer": "Bertrandt AG",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
-   "company": "Bertrandt",
-   "id": "12288-4996074503-S",
-   "title": "Technischer Produktdesigner (m/w/d)",
-   "location": "Flensburg, Schleswig Holstein",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996074503-S",
-   "posted": "2026-11-12",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-11-12T12:29:36+00:00",
-   "employer": "Bertrandt AG",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
-   "company": "Bertrandt",
-   "id": "12288-4996072028-S",
-   "title": "Techniker / Ingenieur Maschinensicherheit & CE-Konformität (m/w/d)",
-   "location": "Weinstadt, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996072028-S",
-   "posted": "2026-11-12",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-12T12:29:36+00:00",
-   "employer": "Bertrandt AG",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
-   "company": "Bertrandt",
-   "id": "12288-4996080242-S",
-   "title": "Techniker (m/w/d) Fachrichtung Elektronik oder Mechatronik",
-   "location": "Dresden, Sachsen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996080242-S",
-   "posted": "2026-11-12",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-12T12:29:36+00:00",
-   "employer": "Bertrandt AG",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
-   "company": "Bertrandt",
-   "id": "12288-4996077342-S",
-   "title": "Teamleiter Produktion (m/w/d) Roche",
-   "location": "Mannheim, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996077342-S",
-   "posted": "2026-11-12",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-12T12:29:36+00:00",
-   "employer": "Bertrandt AG",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
-   "company": "Bertrandt",
    "id": "12288-4996079725-S",
    "title": "TGA Ingenieur (m/w/d)",
    "location": "Erlangen, Bayern",
@@ -67338,19 +67451,6 @@
    "first_seen": "2026-11-12T12:29:36+00:00",
    "employer": "Bertrandt AG",
    "closed_at": "2026-11-27T20:13:53+00:00"
-  },
-  {
-   "company": "Bertrandt",
-   "id": "12288-4996078915-S",
-   "title": "Sicherheitsingenieur / Fachkraft für Arbeitssicherheit (m/w/d)",
-   "location": "Oberkochen, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996078915-S",
-   "posted": "2026-11-12",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-12T12:29:36+00:00",
-   "employer": "Bertrandt AG",
-   "closed_at": "2026-11-23T14:26:24+00:00"
   },
   {
    "company": "Bertrandt",
@@ -67390,19 +67490,6 @@
    "first_seen": "2026-11-12T12:29:36+00:00",
    "employer": "Bertrandt AG",
    "closed_at": "2026-12-03T13:46:12+00:00"
-  },
-  {
-   "company": "Liebherr-Aerospace",
-   "id": "12288-4996075617-S",
-   "title": "Senior Application Manager PLM/ CAD im Bereich Solution Management (m/w/d)",
-   "location": "Lindenberg im Allgäu, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996075617-S",
-   "posted": "2026-11-12",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-11-12T12:29:36+00:00",
-   "employer": "Liebherr-Aerospace Lindenberg GmbH",
-   "closed_at": "2026-11-23T14:26:24+00:00"
   },
   {
    "company": "Bertrandt",
@@ -67458,71 +67545,6 @@
   },
   {
    "company": "Bertrandt",
-   "id": "12288-4996076132-S",
-   "title": "Quality Assurance Specialist (m/w/d) Pharma - Roche",
-   "location": "Penzberg, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996076132-S",
-   "posted": "2026-11-12",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-12T12:29:36+00:00",
-   "employer": "Bertrandt AG",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
-   "company": "Liebherr-Aerospace",
-   "id": "12288-4996071008-S",
-   "title": "Prozessoptimierungsberater im Bereich Produktionsorganisation (m/w/d)",
-   "location": "Friedrichshafen, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996071008-S",
-   "posted": "2026-11-12",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-11-12T12:29:36+00:00",
-   "employer": "Liebherr-Aerospace Lindenberg GmbH",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
-   "company": "Bertrandt",
-   "id": "12288-4996079643-S",
-   "title": "Prozessmanager (m/w/d)",
-   "location": "Auerbach in der Oberpfalz, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996079643-S",
-   "posted": "2026-11-12",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-11-12T12:29:36+00:00",
-   "employer": "Bertrandt AG",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
-   "company": "Bertrandt",
-   "id": "12288-4996078799-S",
-   "title": "Prozessingenieur Kunststofftechnik (m/w/d)",
-   "location": "Nagold, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996078799-S",
-   "posted": "2026-11-12",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-11-12T12:29:36+00:00",
-   "employer": "Bertrandt AG",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
-   "company": "Bertrandt",
-   "id": "12288-4996072472-S",
-   "title": "Prozessentwickler für optische Modul- & Systemintegration (m/w/d)",
-   "location": "Oberkochen, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996072472-S",
-   "posted": "2026-11-12",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-11-12T12:29:36+00:00",
-   "employer": "Bertrandt AG",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
-   "company": "Bertrandt",
    "id": "12288-4996082297-S",
    "title": "Projektingenieur im chemischen Anlagenbau (m/w/d) Schwerpunkt Feststoffverfahrenstechnik",
    "location": "Schwarzheide, Brandenburg",
@@ -67549,45 +67571,6 @@
   },
   {
    "company": "Bertrandt",
-   "id": "12288-4996080060-S",
-   "title": "Projektingenieur Versorgungstechnik (m/w/d)",
-   "location": "Stuttgart, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996080060-S",
-   "posted": "2026-11-12",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-12T12:29:36+00:00",
-   "employer": "Bertrandt AG",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
-   "company": "Bertrandt",
-   "id": "12288-4996079965-S",
-   "title": "Projektingenieur (m/w/d) Versorgungstechnik und HKLS im Anlagenbau",
-   "location": "Dresden, Sachsen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996079965-S",
-   "posted": "2026-11-12",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-12T12:29:36+00:00",
-   "employer": "Bertrandt AG",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
-   "company": "Bertrandt",
-   "id": "12288-4996072543-S",
-   "title": "Projektingenieur (m/w/d) TGA",
-   "location": "Stuttgart, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996072543-S",
-   "posted": "2026-11-12",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-12T12:29:36+00:00",
-   "employer": "Bertrandt AG",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
-   "company": "Bertrandt",
    "id": "12288-4996077113-S",
    "title": "Projektingenieur (m/w/d) Anlagenbau",
    "location": "Schwarzenbek, Schleswig Holstein",
@@ -67598,19 +67581,6 @@
    "first_seen": "2026-11-12T12:29:36+00:00",
    "employer": "Bertrandt AG",
    "closed_at": "2026-11-25T15:58:31+00:00"
-  },
-  {
-   "company": "Bertrandt",
-   "id": "12288-4996073571-S",
-   "title": "Produktionsmitarbeiter (m/w/d) Montage",
-   "location": "Berlin, Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996073571-S",
-   "posted": "2026-11-12",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-12T12:29:36+00:00",
-   "employer": "Bertrandt AG",
-   "closed_at": "2026-11-23T14:26:24+00:00"
   },
   {
    "company": "Bertrandt",
@@ -67627,32 +67597,6 @@
   },
   {
    "company": "Bertrandt",
-   "id": "12288-4996073699-S",
-   "title": "Process Engineer (m/w/d) Mikrooptik",
-   "location": "Berlin, Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996073699-S",
-   "posted": "2026-11-12",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-11-12T12:29:36+00:00",
-   "employer": "Bertrandt AG",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
-   "company": "Bertrandt",
-   "id": "12288-4996073808-S",
-   "title": "Process Engineer (m/w/d) Automatisierungstechnik",
-   "location": "Berlin, Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996073808-S",
-   "posted": "2026-11-12",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-11-12T12:29:36+00:00",
-   "employer": "Bertrandt AG",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
-   "company": "Bertrandt",
    "id": "12288-4996072844-S",
    "title": "Process Development Engineer Assembly & Integration (m/w/d)",
    "location": "Oberkochen, Baden Wuerttemberg",
@@ -67663,45 +67607,6 @@
    "first_seen": "2026-11-12T12:29:36+00:00",
    "employer": "Bertrandt AG",
    "closed_at": "2026-12-03T13:46:12+00:00"
-  },
-  {
-   "company": "Bertrandt",
-   "id": "12288-4996080065-S",
-   "title": "Polier im Bereich Ingenieurbau (m/w/d)",
-   "location": "Hamburg, Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996080065-S",
-   "posted": "2026-11-12",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-12T12:29:36+00:00",
-   "employer": "Bertrandt AG",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
-   "company": "Bertrandt",
-   "id": "12288-4996077223-S",
-   "title": "NX Konstrukteur (m/w/d)",
-   "location": "Nürnberg, Mittelfranken, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996077223-S",
-   "posted": "2026-11-12",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-11-12T12:29:36+00:00",
-   "employer": "Bertrandt AG",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
-   "company": "Bertrandt",
-   "id": "12288-4996079880-S",
-   "title": "Mitarbeiter Qualitätssicherung (m/w/d) Elektronische Geräte und Systeme",
-   "location": "Norderstedt, Schleswig Holstein",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996079880-S",
-   "posted": "2026-11-12",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-12T12:29:36+00:00",
-   "employer": "Bertrandt AG",
-   "closed_at": "2026-11-23T14:26:24+00:00"
   },
   {
    "company": "Bertrandt",
@@ -67730,71 +67635,6 @@
    "closed_at": "2026-11-25T15:58:31+00:00"
   },
   {
-   "company": "Bertrandt",
-   "id": "12288-4996076706-S",
-   "title": "Mechatroniker (m/w/d) Technisches Gebäudemanagement",
-   "location": "Kölleda, Thueringen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996076706-S",
-   "posted": "2026-11-12",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-12T12:29:36+00:00",
-   "employer": "Bertrandt AG",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
-   "company": "Bertrandt",
-   "id": "12288-4996079779-S",
-   "title": "Mechaniker / Mechatroniker (m/w/d)",
-   "location": "Berlin, Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996079779-S",
-   "posted": "2026-11-12",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-12T12:29:36+00:00",
-   "employer": "Bertrandt AG",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
-   "company": "Bertrandt",
-   "id": "12288-4996075188-S",
-   "title": "Mechaniker (m/w/d) in der Luftfahrt",
-   "location": "Hamburg, Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996075188-S",
-   "posted": "2026-11-12",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-12T12:29:36+00:00",
-   "employer": "Bertrandt AG",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
-   "company": "Bertrandt",
-   "id": "12288-4996073691-S",
-   "title": "Mechanical Engineer (m/w/d)",
-   "location": "München, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996073691-S",
-   "posted": "2026-11-12",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-12T12:29:36+00:00",
-   "employer": "Bertrandt AG",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
-   "company": "Bertrandt",
-   "id": "12288-4996077105-S",
-   "title": "Mechanical Design Architect (m/w/d)",
-   "location": "Erlangen, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996077105-S",
-   "posted": "2026-11-12",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-11-12T12:29:36+00:00",
-   "employer": "Bertrandt AG",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
    "company": "CERN",
    "id": "744000161227765",
    "title": "Machine Learning Engineer (TE-DPS-AIM-2026-223-LD)",
@@ -67804,19 +67644,6 @@
    "match": 1,
    "src": "site",
    "first_seen": "2026-11-12T12:29:36+00:00"
-  },
-  {
-   "company": "Liebherr-Aerospace",
-   "id": "12288-4996071879-S",
-   "title": "Lieferantenentwickler für den Bereich Supplier Development - Make to Spec (m/w/d)",
-   "location": "Lindenberg im Allgäu, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996071879-S",
-   "posted": "2026-11-12",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-12T12:29:36+00:00",
-   "employer": "Liebherr-Aerospace Lindenberg GmbH",
-   "closed_at": "2026-11-23T14:26:24+00:00"
   },
   {
    "company": "Rud. Otto Meyer Technik",
@@ -67844,19 +67671,6 @@
   },
   {
    "company": "Bertrandt",
-   "id": "12288-4996073967-S",
-   "title": "Konstruktionsmechaniker (m/w/d) Maschinen- und Anlagenbau",
-   "location": "Quickborn, Kreis Pinneberg, Schleswig Holstein",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996073967-S",
-   "posted": "2026-11-12",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-11-12T12:29:36+00:00",
-   "employer": "Bertrandt AG",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
-   "company": "Bertrandt",
    "id": "12288-4996079558-S",
    "title": "Konstrukteur Sondermaschinen- und Anlagenbau (m/w/d)",
    "location": "Dresden, Sachsen",
@@ -67867,19 +67681,6 @@
    "first_seen": "2026-11-12T12:29:36+00:00",
    "employer": "Bertrandt AG",
    "closed_at": "2026-11-25T15:58:31+00:00"
-  },
-  {
-   "company": "Bertrandt",
-   "id": "12288-4996072253-S",
-   "title": "Konstrukteur Inventor (m/w/d) Sonderanlagenbau",
-   "location": "Köln, Nordrhein Westfalen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996072253-S",
-   "posted": "2026-11-12",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-11-12T12:29:36+00:00",
-   "employer": "Bertrandt AG",
-   "closed_at": "2026-11-23T14:26:24+00:00"
   },
   {
    "company": "Bertrandt",
@@ -67909,19 +67710,6 @@
   },
   {
    "company": "Bertrandt",
-   "id": "12288-4996081199-S",
-   "title": "Konstrukteur / Technischer Zeichner (m/w/d) für Rohrleitungssysteme",
-   "location": "Dresden, Sachsen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996081199-S",
-   "posted": "2026-11-12",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-11-12T12:29:36+00:00",
-   "employer": "Bertrandt AG",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
-   "company": "Bertrandt",
    "id": "12288-4996074064-S",
    "title": "Konstrukteur (m/w/d) Systemtechnik / Sondermaschinenbau",
    "location": "Bremerhaven, Bremen",
@@ -67945,19 +67733,6 @@
    "first_seen": "2026-11-12T12:29:36+00:00",
    "employer": "Bertrandt AG",
    "closed_at": "2026-11-30T09:43:08+00:00"
-  },
-  {
-   "company": "Bertrandt",
-   "id": "12288-4996077139-S",
-   "title": "Konstrukteur (m/w/d) Kunststoffkomponenten",
-   "location": "Ginsheim-Gustavsburg, Hessen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996077139-S",
-   "posted": "2026-11-12",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-11-12T12:29:36+00:00",
-   "employer": "Bertrandt AG",
-   "closed_at": "2026-11-23T14:26:24+00:00"
   },
   {
    "company": "Akkodis",
@@ -67997,58 +67772,6 @@
    "first_seen": "2026-11-12T12:29:36+00:00",
    "employer": "Bertrandt AG",
    "closed_at": "2026-11-27T20:13:53+00:00"
-  },
-  {
-   "company": "Liebherr-Aerospace",
-   "id": "12288-4996062137-S",
-   "title": "Galvaniseur im Fertigungsbereich Behandlung (m/w/d)",
-   "location": "Lindenberg im Allgäu, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996062137-S",
-   "posted": "2026-11-12",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-12T12:29:36+00:00",
-   "employer": "Liebherr-Aerospace Lindenberg GmbH",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
-   "company": "Liebherr-Aerospace",
-   "id": "12288-4996061389-S",
-   "title": "Galvaniseur im Fertigungsbereich Behandlung (m/w/d)",
-   "location": "Lindenberg im Allgäu, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996061389-S",
-   "posted": "2026-11-12",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-12T12:29:36+00:00",
-   "employer": "Liebherr-Aerospace Lindenberg GmbH",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
-   "company": "Bertrandt",
-   "id": "12288-4996077883-S",
-   "title": "Fertigungssteuerer (m/w/d)",
-   "location": "Oberkochen, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996077883-S",
-   "posted": "2026-11-12",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-11-12T12:29:36+00:00",
-   "employer": "Bertrandt AG",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
-   "company": "Bertrandt",
-   "id": "12288-4996074918-S",
-   "title": "Fertigungsplaner (m/w/d) in der Luftfahrt",
-   "location": "Hamburg, Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996074918-S",
-   "posted": "2026-11-12",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-11-12T12:29:36+00:00",
-   "employer": "Bertrandt AG",
-   "closed_at": "2026-11-23T14:26:24+00:00"
   },
   {
    "company": "Bertrandt",
@@ -68130,32 +67853,6 @@
   },
   {
    "company": "Bertrandt",
-   "id": "12288-4996079565-S",
-   "title": "Entwicklungsingenieur Elektrotechnik / Elektrokonstruktion (m/w/d)",
-   "location": "Darmstadt, Hessen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996079565-S",
-   "posted": "2026-11-12",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-11-12T12:29:36+00:00",
-   "employer": "Bertrandt AG",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
-   "company": "Bertrandt",
-   "id": "12288-4996079910-S",
-   "title": "Entwicklungsingenieur Elektrotechnik (m/w/d)",
-   "location": "Weil am Rhein, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996079910-S",
-   "posted": "2026-11-12",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-11-12T12:29:36+00:00",
-   "employer": "Bertrandt AG",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
-   "company": "Bertrandt",
    "id": "12288-4996078269-S",
    "title": "Entwicklungsingenieur Elektronik für Aerospace & Avionics (m/w/d)",
    "location": "München, Bayern",
@@ -68179,45 +67876,6 @@
    "first_seen": "2026-11-12T12:29:36+00:00",
    "employer": "Bertrandt AG",
    "closed_at": "2026-11-25T15:58:31+00:00"
-  },
-  {
-   "company": "Bertrandt",
-   "id": "12288-4996076989-S",
-   "title": "Entwicklungsingenieur Bildverarbeitung (m/w/d)",
-   "location": "Nürnberg, Mittelfranken, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996076989-S",
-   "posted": "2026-11-12",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-11-12T12:29:36+00:00",
-   "employer": "Bertrandt AG",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
-   "company": "Akkodis",
-   "id": "12634-BB-647087-7878-6951-S",
-   "title": "Entwicklungsingenieur (m/w/d) militärische Elektronik",
-   "location": "Schrobenhausen, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647087-7878-6951-S",
-   "posted": "2026-11-12",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-11-12T12:29:36+00:00",
-   "employer": "Akkodis Germany Tech Experts GmbH",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
-   "company": "Bertrandt",
-   "id": "12288-4996075865-S",
-   "title": "Elektroniker / Mechatroniker für Automatisierungstechnik (m/w/d)",
-   "location": "Leipzig, Sachsen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996075865-S",
-   "posted": "2026-11-12",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-12T12:29:36+00:00",
-   "employer": "Bertrandt AG",
-   "closed_at": "2026-11-23T14:26:24+00:00"
   },
   {
    "company": "Bertrandt",
@@ -68295,32 +67953,6 @@
    "first_seen": "2026-11-12T12:29:36+00:00",
    "employer": "Akkodis Germany Tech Experts GmbH",
    "closed_at": "2026-11-24T12:19:51+00:00"
-  },
-  {
-   "company": "Liebherr-Aerospace",
-   "id": "12288-4996071971-S",
-   "title": "CNC-Schleifer im Fertigungssegment Flugsteuerung (m/w/d)",
-   "location": "Lindenberg im Allgäu, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996071971-S",
-   "posted": "2026-11-12",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-12T12:29:36+00:00",
-   "employer": "Liebherr-Aerospace Lindenberg GmbH",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
-   "company": "Liebherr-Aerospace",
-   "id": "12288-4996071810-S",
-   "title": "CNC-Dreher im Fertigungssegment Flugsteuerung (m/w/d)",
-   "location": "Lindenberg im Allgäu, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996071810-S",
-   "posted": "2026-11-12",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-12T12:29:36+00:00",
-   "employer": "Liebherr-Aerospace Lindenberg GmbH",
-   "closed_at": "2026-11-23T14:26:24+00:00"
   },
   {
    "company": "Bertrandt",
@@ -68718,8 +68350,7 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-12T03:45:18+00:00",
-   "employer": "Jenoptik AG",
-   "closed_at": "2026-12-07T08:25:13+00:00"
+   "employer": "Jenoptik AG"
   },
   {
    "company": "Jenoptik",
@@ -68731,8 +68362,7 @@
    "match": 2,
    "src": "agency",
    "first_seen": "2026-11-12T03:45:18+00:00",
-   "employer": "Jenoptik AG",
-   "closed_at": "2026-12-07T08:25:13+00:00"
+   "employer": "Jenoptik AG"
   },
   {
    "company": "Airbus (Workday, Germany)",
@@ -69127,7 +68757,8 @@
    "posted": "2026-11-11",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-11-11T19:42:05+00:00"
+   "first_seen": "2026-11-11T19:42:05+00:00",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "Robert Bosch",
@@ -69358,19 +68989,6 @@
   },
   {
    "company": "Akkodis",
-   "id": "12634-BB-647074-7878-4143-S",
-   "title": "Senior System Engineer (m/w/d)",
-   "location": "Berlin, Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647074-7878-4143-S",
-   "posted": "2026-11-11",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-11T16:02:43+00:00",
-   "employer": "Akkodis Germany Tech Experts GmbH",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
-   "company": "Akkodis",
    "id": "12634-BB-647070-7878-9299-S",
    "title": "Senior Standards Engineer (m/w/d) - Electrical Systems",
    "location": "München, Bayern",
@@ -69491,19 +69109,6 @@
    "src": "agency",
    "first_seen": "2026-11-11T16:02:43+00:00",
    "employer": "TKMS ATLAS ELEKTRONIK GmbH"
-  },
-  {
-   "company": "Akkodis",
-   "id": "12634-BB-647077-7878-4657-S",
-   "title": "IT Support Engineer (m/w/d)",
-   "location": "Ansbach, Mittelfranken, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647077-7878-4657-S",
-   "posted": "2026-11-11",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-11T16:02:43+00:00",
-   "employer": "Akkodis Germany Tech Experts GmbH",
-   "closed_at": "2026-11-23T14:26:24+00:00"
   },
   {
    "company": "KNDS",
@@ -70166,8 +69771,7 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-11-10T12:55:23+00:00",
-   "closed_at": "2026-12-02T11:13:44+00:00"
+   "first_seen": "2026-11-10T12:55:23+00:00"
   },
   {
    "company": "Sika",
@@ -70332,8 +69936,7 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-10T04:02:36+00:00",
-   "employer": "Jenoptik AG",
-   "closed_at": "2026-12-07T08:25:13+00:00"
+   "employer": "Jenoptik AG"
   },
   {
    "company": "Vishay",
@@ -70878,19 +70481,6 @@
    "employer": "Airbus Defence and Space GmbH"
   },
   {
-   "company": "Airbus Defence and Space",
-   "id": "16947-982119585-S",
-   "title": "#ET22G General Environment & Electromagnetic Compatibility Engineer (d/f/m)",
-   "location": "Donauwörth, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-982119585-S",
-   "posted": "2026-11-09",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-09T21:37:00+00:00",
-   "employer": "Airbus Defence and Space GmbH",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
    "company": "Airbus (Workday, Germany)",
    "id": "/job/Donauwrth/XMLNAME--ET22-Additive-Layer-Manufacturing-Design---Stress-Spezialist--m-w-d-_JR10453172",
    "title": "#ET22 Additive Layer Manufacturing Design & Stress Spezialist (m/w/d)",
@@ -70907,7 +70497,7 @@
    "title": "(Senior) Systems Engineer V&V – Land",
    "location": "Munich - Berlin",
    "url": "https://helsing.ai/jobs/5029985101?gh_jid=5029985101",
-   "posted": "2026-11-30T04:14:59-05:00",
+   "posted": "2026-12-07T04:30:39-05:00",
    "match": 1,
    "src": "site",
    "first_seen": "2026-11-09T11:16:24+00:00"
@@ -70947,7 +70537,8 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-09T11:16:24+00:00",
-   "employer": "TKMS GmbH"
+   "employer": "TKMS GmbH",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "TKMS",
@@ -70959,7 +70550,8 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-09T11:16:24+00:00",
-   "employer": "TKMS GmbH"
+   "employer": "TKMS GmbH",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "TKMS",
@@ -70984,7 +70576,8 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-09T11:16:24+00:00",
-   "employer": "TKMS GmbH"
+   "employer": "TKMS GmbH",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "TKMS",
@@ -71277,8 +70870,7 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-07T03:07:00+00:00",
-   "employer": "Jenoptik AG",
-   "closed_at": "2026-12-07T08:25:13+00:00"
+   "employer": "Jenoptik AG"
   },
   {
    "company": "Helsing",
@@ -71286,7 +70878,7 @@
    "title": "Staff AI Research Engineer -  3D Computer Vision",
    "location": "Munich - Berlin - London - Paris",
    "url": "https://helsing.ai/jobs/5028718101?gh_jid=5028718101",
-   "posted": "2026-11-30T04:14:59-05:00",
+   "posted": "2026-12-07T04:30:39-05:00",
    "match": 1,
    "src": "site",
    "first_seen": "2026-11-06T23:26:41+00:00"
@@ -71297,7 +70889,7 @@
    "title": "AI Research Engineer - Reinforcement Learning",
    "location": "Munich - Berlin - London - Paris",
    "url": "https://helsing.ai/jobs/5028731101?gh_jid=5028731101",
-   "posted": "2026-11-30T04:14:59-05:00",
+   "posted": "2026-12-07T04:30:39-05:00",
    "match": 1,
    "src": "site",
    "first_seen": "2026-11-06T23:26:41+00:00"
@@ -71308,7 +70900,7 @@
    "title": "AI Research Engineer - ML & Signal Processing",
    "location": "Munich - Berlin - London - Paris",
    "url": "https://helsing.ai/jobs/5028719101?gh_jid=5028719101",
-   "posted": "2026-11-30T04:14:59-05:00",
+   "posted": "2026-12-07T04:30:39-05:00",
    "match": 1,
    "src": "site",
    "first_seen": "2026-11-06T23:26:41+00:00"
@@ -71792,7 +71384,7 @@
    "title": "(Senior) Systems Engineer – IT Architect",
    "location": "Munich",
    "url": "https://helsing.ai/jobs/5029924101?gh_jid=5029924101",
-   "posted": "2026-11-30T04:18:15-05:00",
+   "posted": "2026-12-07T04:30:39-05:00",
    "match": 1,
    "src": "site",
    "first_seen": "2026-11-06T18:19:51+00:00"
@@ -71839,7 +71431,7 @@
    "title": "Lead Systems Engineer – Fuzes & Warheads (Wirksysteme)",
    "location": "Munich",
    "url": "https://helsing.ai/jobs/5027618101?gh_jid=5027618101",
-   "posted": "2026-11-30T04:14:59-05:00",
+   "posted": "2026-12-07T04:30:39-05:00",
    "match": 1,
    "src": "site",
    "first_seen": "2026-11-06T11:25:20+00:00"
@@ -71904,7 +71496,8 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-06T11:25:20+00:00",
-   "employer": "TKMS GmbH"
+   "employer": "TKMS GmbH",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "TKMS",
@@ -71916,7 +71509,8 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-06T11:25:20+00:00",
-   "employer": "TKMS GmbH"
+   "employer": "TKMS GmbH",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "Vincorion",
@@ -71975,7 +71569,8 @@
    "posted": "2026-11-06",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-11-06T11:25:20+00:00"
+   "first_seen": "2026-11-06T11:25:20+00:00",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "TKMS",
@@ -72539,7 +72134,7 @@
    "title": "Systems Engineer – C2 & Fire Control, Air Defence (Contra)",
    "location": "Munich",
    "url": "https://helsing.ai/jobs/5027521101?gh_jid=5027521101",
-   "posted": "2026-11-30T04:14:59-05:00",
+   "posted": "2026-12-07T04:30:39-05:00",
    "match": 1,
    "src": "site",
    "first_seen": "2026-11-05T16:43:16+00:00"
@@ -72554,7 +72149,8 @@
    "match": 2,
    "src": "agency",
    "first_seen": "2026-11-05T16:43:16+00:00",
-   "employer": "TKMS GmbH"
+   "employer": "TKMS GmbH",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "OHB",
@@ -73337,7 +72933,7 @@
    "title": "Test Engineer - Ground",
    "location": "Munich",
    "url": "https://helsing.ai/jobs/5026473101?gh_jid=5026473101",
-   "posted": "2026-11-30T04:14:59-05:00",
+   "posted": "2026-12-07T04:30:39-05:00",
    "match": 1,
    "src": "site",
    "first_seen": "2026-11-04T20:55:03+00:00"
@@ -73348,7 +72944,7 @@
    "title": "Test Engineer - Environmental",
    "location": "Munich",
    "url": "https://helsing.ai/jobs/5026460101?gh_jid=5026460101",
-   "posted": "2026-11-30T04:14:59-05:00",
+   "posted": "2026-12-07T04:30:39-05:00",
    "match": 1,
    "src": "site",
    "first_seen": "2026-11-04T20:55:03+00:00"
@@ -74472,7 +74068,7 @@
    "title": "Systems Engineer - Interceptors",
    "location": "Munich",
    "url": "https://helsing.ai/jobs/5024730101?gh_jid=5024730101",
-   "posted": "2026-11-30T04:14:59-05:00",
+   "posted": "2026-12-07T04:30:39-05:00",
    "match": 1,
    "src": "site",
    "first_seen": "2026-11-03T10:42:52+00:00"
@@ -74487,32 +74083,6 @@
    "match": 2,
    "src": "site",
    "first_seen": "2026-11-03T10:42:52+00:00"
-  },
-  {
-   "company": "TKMS",
-   "id": "16604-975172-008-S",
-   "title": "Zuverlässigkeitsingenieur Entwicklung (m/w/d)",
-   "location": "Bremen, Bremen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-975172-008-S",
-   "posted": "2026-11-03",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-03T10:42:52+00:00",
-   "employer": "TKMS ATLAS ELEKTRONIK GmbH",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
-   "company": "Atlas Elektronik",
-   "id": "16604-975172-008-S",
-   "title": "Zuverlässigkeitsingenieur Entwicklung (m/w/d)",
-   "location": "Bremen, Bremen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-975172-008-S",
-   "posted": "2026-11-03",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-03T10:42:52+00:00",
-   "employer": "TKMS ATLAS ELEKTRONIK GmbH",
-   "closed_at": "2026-11-23T14:26:24+00:00"
   },
   {
    "company": "TKMS",
@@ -74588,7 +74158,8 @@
    "posted": "2026-11-03",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-11-03T10:42:52+00:00"
+   "first_seen": "2026-11-03T10:42:52+00:00",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "CERN",
@@ -74752,18 +74323,6 @@
    "first_seen": "2026-11-03T02:35:22+00:00",
    "employer": "Jenoptik AG",
    "closed_at": "2026-11-24T22:32:38+00:00"
-  },
-  {
-   "company": "Hensoldt",
-   "id": "https://jobs.hensoldt.net/job/Ulm-SAP-PLM-Sachbearbeiter-%28wmd%29-89077/1374365455/",
-   "title": "SAP PLM Sachbearbeiter (w/m/d)",
-   "location": "Ulm, DE, 89077",
-   "url": "https://jobs.hensoldt.net/job/Ulm-SAP-PLM-Sachbearbeiter-%28wmd%29-89077/1374365455/",
-   "posted": "2026-10-26",
-   "match": 2,
-   "src": "site",
-   "first_seen": "2026-11-03T02:35:22+00:00",
-   "closed_at": "2026-11-23T14:26:24+00:00"
   },
   {
    "company": "ZF Friedrichshafen",
@@ -76340,7 +75899,7 @@
    "title": "Simulation Engineer",
    "location": "Berlin; London; Munich; Paris; Stockholm",
    "url": "https://helsing.ai/jobs/4981556101?gh_jid=4981556101",
-   "posted": "2026-12-02T09:35:57-05:00",
+   "posted": "2026-12-07T04:30:39-05:00",
    "match": 1,
    "src": "site",
    "first_seen": "2026-10-30T15:17:24+00:00"
@@ -77004,8 +76563,7 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-10-30T01:49:18+00:00",
-   "employer": "Jenoptik AG",
-   "closed_at": "2026-12-07T08:25:13+00:00"
+   "employer": "Jenoptik AG"
   },
   {
    "company": "Aumovio",
@@ -79000,23 +78558,23 @@
    "first_seen": "2026-10-26T15:06:17+00:00"
   },
   {
+   "company": "Helsing",
+   "id": "4995452101",
+   "title": "Flight Dynamics Modelling Engineer",
+   "location": "Munich",
+   "url": "https://helsing.ai/jobs/4995452101?gh_jid=4995452101",
+   "posted": "2026-12-07T04:30:39-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-26T15:06:17+00:00"
+  },
+  {
    "company": "Hensoldt",
    "id": "https://jobs.hensoldt.net/job/F%C3%BCrstenfeldbruck-Senior-Systemingenieur-f%C3%BCr-komplexe-IT-Systeme-%28wmd%29-82256/1345478755/",
    "title": "Senior Systemingenieur für komplexe IT-Systeme (w/m/d)",
    "location": "Fürstenfeldbruck, DE, 82256",
    "url": "https://jobs.hensoldt.net/job/F%C3%BCrstenfeldbruck-Senior-Systemingenieur-f%C3%BCr-komplexe-IT-Systeme-%28wmd%29-82256/1345478755/",
    "posted": "2026-12-02",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-26T15:06:17+00:00"
-  },
-  {
-   "company": "Helsing",
-   "id": "4995452101",
-   "title": "Flight Dynamics Modelling Engineer",
-   "location": "Munich",
-   "url": "https://helsing.ai/jobs/4995452101?gh_jid=4995452101",
-   "posted": "2026-11-30T04:14:59-05:00",
    "match": 1,
    "src": "site",
    "first_seen": "2026-10-26T15:06:17+00:00"
@@ -79632,45 +79190,6 @@
   },
   {
    "company": "TKMS",
-   "id": "16604-974461-008-S",
-   "title": "Konstruktionsmechaniker Ausrüstungstechnik (m/w/d)",
-   "location": "Kiel, Schleswig Holstein",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-974461-008-S",
-   "posted": "2026-10-23",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-10-23T11:26:21+00:00",
-   "employer": "TKMS GmbH",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
-   "company": "TKMS",
-   "id": "16604-974478-008-S",
-   "title": "Konfigurationsmanager Produkt (m/w/d)",
-   "location": "Wedel, Schleswig Holstein",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-974478-008-S",
-   "posted": "2026-10-23",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-10-23T11:26:21+00:00",
-   "employer": "TKMS ATLAS ELEKTRONIK GmbH",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
-   "company": "Atlas Elektronik",
-   "id": "16604-974478-008-S",
-   "title": "Konfigurationsmanager Produkt (m/w/d)",
-   "location": "Wedel, Schleswig Holstein",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-974478-008-S",
-   "posted": "2026-10-23",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-10-23T11:26:21+00:00",
-   "employer": "TKMS ATLAS ELEKTRONIK GmbH",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
-   "company": "TKMS",
    "id": "16604-974421-008-S",
    "title": "Integration Engineer Field Services (m/w/d)",
    "location": "Wilhelmshaven, Niedersachsen",
@@ -79819,7 +79338,7 @@
    "title": "Electronics Engineer",
    "location": "Munich",
    "url": "https://helsing.ai/jobs/4660594101?gh_jid=4660594101",
-   "posted": "2026-11-30T17:51:36-05:00",
+   "posted": "2026-12-07T04:30:39-05:00",
    "match": 1,
    "src": "site",
    "first_seen": "2026-10-22T17:56:22+00:00"
@@ -80501,8 +80020,7 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-10-22T01:44:54+00:00",
-   "employer": "Jenoptik AG",
-   "closed_at": "2026-12-07T08:25:13+00:00"
+   "employer": "Jenoptik AG"
   },
   {
    "company": "Jenoptik",
@@ -80514,8 +80032,7 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-10-22T01:44:54+00:00",
-   "employer": "Jenoptik AG",
-   "closed_at": "2026-12-07T08:25:13+00:00"
+   "employer": "Jenoptik AG"
   },
   {
    "company": "Isar Aerospace",
@@ -80538,18 +80055,6 @@
    "match": 1,
    "src": "site",
    "first_seen": "2026-10-21T19:32:06+00:00"
-  },
-  {
-   "company": "The Exploration Company",
-   "id": "da706f4a-ebb5-4fae-8309-bd16070f7efc",
-   "title": "Propulsion AIT Engineer",
-   "location": "Bordeaux, France",
-   "url": "https://jobs.ashbyhq.com/the-exploration-company/da706f4a-ebb5-4fae-8309-bd16070f7efc",
-   "posted": "2026-10-21",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-21T19:32:06+00:00",
-   "closed_at": "2026-11-23T14:26:24+00:00"
   },
   {
    "company": "The Exploration Company",
@@ -81706,8 +81211,7 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-10-17T01:14:16+00:00",
-   "employer": "Jenoptik AG",
-   "closed_at": "2026-12-07T08:25:13+00:00"
+   "employer": "Jenoptik AG"
   },
   {
    "company": "The Exploration Company",
@@ -81899,19 +81403,6 @@
    "first_seen": "2026-10-16T16:30:47+00:00"
   },
   {
-   "company": "RENK",
-   "id": "18121-0068137471-S",
-   "title": "Produktionsplaner (m/w/d) Fahrzeuggetriebe",
-   "location": "Augsburg, Bayern, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18121-0068137471-S",
-   "posted": "2026-10-16",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-10-16T11:50:20+00:00",
-   "employer": "RENK GmbH",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
    "company": "Siemens Energy",
    "id": "15170-490992517-S",
    "title": "Specialist Engineer (f/m/d) - High-Voltage Testing & PD Diagnostics",
@@ -82078,8 +81569,7 @@
    "match": 2,
    "src": "agency",
    "first_seen": "2026-10-16T01:10:20+00:00",
-   "employer": "Jenoptik AG",
-   "closed_at": "2026-12-07T08:25:13+00:00"
+   "employer": "Jenoptik AG"
   },
   {
    "company": "Databricks",
@@ -82146,7 +81636,8 @@
    "posted": "2026-11-13",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-10-15T17:08:24+00:00"
+   "first_seen": "2026-10-15T17:08:24+00:00",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "Infineon Technologies",
@@ -82262,7 +81753,7 @@
    "title": "Mechanical Engineer, Kinematic Systems and Mechanisms",
    "location": "Munich",
    "url": "https://helsing.ai/jobs/4880174101?gh_jid=4880174101",
-   "posted": "2026-11-30T04:14:59-05:00",
+   "posted": "2026-12-07T04:30:39-05:00",
    "match": 1,
    "src": "site",
    "first_seen": "2026-10-15T15:18:48+00:00"
@@ -82277,19 +81768,6 @@
    "match": 2,
    "src": "site",
    "first_seen": "2026-10-15T15:18:48+00:00"
-  },
-  {
-   "company": "RENK",
-   "id": "18121-0068126456-S",
-   "title": "Configuration Manager (m/w/d)",
-   "location": "Augsburg, Bayern, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18121-0068126456-S",
-   "posted": "2026-10-15",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-10-15T15:18:48+00:00",
-   "employer": "RENK GmbH",
-   "closed_at": "2026-11-23T14:26:24+00:00"
   },
   {
    "company": "Alfred Kärcher",
@@ -83058,19 +82536,6 @@
    "match": 1,
    "src": "site",
    "first_seen": "2026-10-13T18:28:52+00:00"
-  },
-  {
-   "company": "Dynamit Nobel Defence",
-   "id": "12811-2356632-S",
-   "title": "Research Engineer - Energetic Materials (m/w/d), Burbach",
-   "location": "Burbach, Siegerl, Nordrhein Westfalen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2356632-S",
-   "posted": "2026-10-13",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-10-13T18:28:52+00:00",
-   "employer": "Dynamit Nobel Defence GmbH",
-   "closed_at": "2026-11-23T14:26:24+00:00"
   },
   {
    "company": "Quantum Systems",
@@ -84011,7 +83476,8 @@
    "posted": "2026-11-30",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-10-12T18:29:50+00:00"
+   "first_seen": "2026-10-12T18:29:50+00:00",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "Jenoptik",
@@ -84058,7 +83524,8 @@
    "posted": "2026-11-22",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-10-12T18:29:50+00:00"
+   "first_seen": "2026-10-12T18:29:50+00:00",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "Jenoptik",
@@ -84171,8 +83638,7 @@
    "posted": "2026-05-15",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-10-12T18:29:50+00:00",
-   "closed_at": "2026-12-07T08:25:13+00:00"
+   "first_seen": "2026-10-12T18:29:50+00:00"
   },
   {
    "company": "Q.ANT",
@@ -84183,8 +83649,7 @@
    "posted": "2026-04-23",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-10-12T18:29:50+00:00",
-   "closed_at": "2026-12-07T08:25:13+00:00"
+   "first_seen": "2026-10-12T18:29:50+00:00"
   },
   {
    "company": "Q.ANT",
@@ -84195,8 +83660,7 @@
    "posted": "2026-03-12",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-10-12T18:29:50+00:00",
-   "closed_at": "2026-12-07T08:25:13+00:00"
+   "first_seen": "2026-10-12T18:29:50+00:00"
   },
   {
    "company": "Quantum Systems",
@@ -88875,18 +88339,6 @@
   },
   {
    "company": "OHB",
-   "id": "8757",
-   "title": "Subsystems Engineer Propulsion (m/w/d)",
-   "location": "Bremen, DE",
-   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8757?c=career-ohb",
-   "posted": "2026-10-02",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T13:07:35+00:00",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
-   "company": "OHB",
    "id": "8753",
    "title": "Zuverlässigkeitsingenieur*in (m/w/d)",
    "location": "Augsburg, DE",
@@ -89158,7 +88610,8 @@
    "posted": "2026-06-05",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-10-09T13:07:35+00:00"
+   "first_seen": "2026-10-09T13:07:35+00:00",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "OHB",
@@ -92688,6 +92141,435 @@
    "closed_at": "2026-12-01T02:19:36+00:00"
   },
   {
+   "company": "Helsing",
+   "id": "4888975101",
+   "title": "Technical Lead Engineer, UAV Development",
+   "location": "Munich",
+   "url": "https://helsing.ai/jobs/4888975101?gh_jid=4888975101",
+   "posted": "2026-12-07T04:30:39-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
+   "company": "Helsing",
+   "id": "4995343101",
+   "title": "Systems Engineer - Weapon Integration",
+   "location": "Munich",
+   "url": "https://helsing.ai/jobs/4995343101?gh_jid=4995343101",
+   "posted": "2026-12-07T04:30:39-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
+   "company": "Helsing",
+   "id": "4972262101",
+   "title": "Systems Engineer - Space",
+   "location": "Munich - Berlin",
+   "url": "https://helsing.ai/jobs/4972262101?gh_jid=4972262101",
+   "posted": "2026-12-07T04:30:39-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
+   "company": "Helsing",
+   "id": "4995384101",
+   "title": "Systems Engineer - Low Observability Testing",
+   "location": "Munich",
+   "url": "https://helsing.ai/jobs/4995384101?gh_jid=4995384101",
+   "posted": "2026-12-07T04:30:39-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
+   "company": "Helsing",
+   "id": "4865559101",
+   "title": "Systems Engineer - Electromagnetic Interference (EMI)",
+   "location": "Munich",
+   "url": "https://helsing.ai/jobs/4865559101?gh_jid=4865559101",
+   "posted": "2026-12-07T04:30:39-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
+   "company": "Helsing",
+   "id": "4995372101",
+   "title": "Systems Engineer - Armament Control System Testing",
+   "location": "Munich",
+   "url": "https://helsing.ai/jobs/4995372101?gh_jid=4995372101",
+   "posted": "2026-12-07T04:30:39-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
+   "company": "Helsing",
+   "id": "4995351101",
+   "title": "Systems Engineer - Armament Control System",
+   "location": "Munich",
+   "url": "https://helsing.ai/jobs/4995351101?gh_jid=4995351101",
+   "posted": "2026-12-07T04:30:39-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
+   "company": "Helsing",
+   "id": "4902679101",
+   "title": "Systems Engineer (Avionics)",
+   "location": "Munich",
+   "url": "https://helsing.ai/jobs/4902679101?gh_jid=4902679101",
+   "posted": "2026-12-07T04:30:39-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
+   "company": "Helsing",
+   "id": "4876328101",
+   "title": "Stress & Dynamics Engineer",
+   "location": "Munich",
+   "url": "https://helsing.ai/jobs/4876328101?gh_jid=4876328101",
+   "posted": "2026-12-07T04:30:39-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
+   "company": "Helsing",
+   "id": "4778869101",
+   "title": "Staff AI Research Engineer - ML Engineering",
+   "location": "Berlin; London; Munich",
+   "url": "https://helsing.ai/jobs/4778869101?gh_jid=4778869101",
+   "posted": "2026-12-07T04:30:39-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
+   "company": "Helsing",
+   "id": "4347030101",
+   "title": "Site Reliability Engineer",
+   "location": "Berlin; London; Munich; Paris",
+   "url": "https://helsing.ai/jobs/4347030101?gh_jid=4347030101",
+   "posted": "2026-12-07T04:30:39-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
+   "company": "Helsing",
+   "id": "4972255101",
+   "title": "Simulation Engineer - Space",
+   "location": "Munich - Berlin",
+   "url": "https://helsing.ai/jobs/4972255101?gh_jid=4972255101",
+   "posted": "2026-12-07T04:30:39-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
+   "company": "Helsing",
+   "id": "4972086101",
+   "title": "Simulation Engineer",
+   "location": "Munich",
+   "url": "https://helsing.ai/jobs/4972086101?gh_jid=4972086101",
+   "posted": "2026-12-07T04:30:39-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
+   "company": "Helsing",
+   "id": "4924427101",
+   "title": "Senior Systems Engineer – EA Antenna & Payload Design",
+   "location": "Munich",
+   "url": "https://helsing.ai/jobs/4924427101?gh_jid=4924427101",
+   "posted": "2026-12-07T04:30:39-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
+   "company": "Helsing",
+   "id": "4972249101",
+   "title": "Senior Systems Engineer – Combat Aircraft (Security)",
+   "location": "Munich",
+   "url": "https://helsing.ai/jobs/4972249101?gh_jid=4972249101",
+   "posted": "2026-12-07T04:30:39-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
+   "company": "Helsing",
+   "id": "4924407101",
+   "title": "Senior Systems Engineer ESM / ELS",
+   "location": "Munich",
+   "url": "https://helsing.ai/jobs/4924407101?gh_jid=4924407101",
+   "posted": "2026-12-07T04:30:39-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
+   "company": "Helsing",
+   "id": "4823231101",
+   "title": "Schichtleiter in der Produktion",
+   "location": "Munich",
+   "url": "https://helsing.ai/jobs/4823231101?gh_jid=4823231101",
+   "posted": "2026-12-07T04:30:39-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
+   "company": "Helsing",
+   "id": "4862586101",
+   "title": "Quality Inspector - Production Quality",
+   "location": "Munich",
+   "url": "https://helsing.ai/jobs/4862586101?gh_jid=4862586101",
+   "posted": "2026-12-07T04:30:39-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
+   "company": "Helsing",
+   "id": "4947489101",
+   "title": "Optical Sensing Test Engineer",
+   "location": "Munich",
+   "url": "https://helsing.ai/jobs/4947489101?gh_jid=4947489101",
+   "posted": "2026-12-07T04:30:39-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
+   "company": "Helsing",
+   "id": "4938743101",
+   "title": "Multimodal Sensing and Fusion Engineer",
+   "location": "Berlin; London; Munich",
+   "url": "https://helsing.ai/jobs/4938743101?gh_jid=4938743101",
+   "posted": "2026-12-07T04:30:39-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
+   "company": "Helsing",
+   "id": "4971997101",
+   "title": "Mechanical Engineer",
+   "location": "Munich",
+   "url": "https://helsing.ai/jobs/4971997101?gh_jid=4971997101",
+   "posted": "2026-12-07T04:30:39-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
+   "company": "Helsing",
+   "id": "4876267101",
+   "title": "Mechanical Designer",
+   "location": "Munich",
+   "url": "https://helsing.ai/jobs/4876267101?gh_jid=4876267101",
+   "posted": "2026-12-07T04:30:39-05:00",
+   "match": 2,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
+   "company": "Helsing",
+   "id": "4924405101",
+   "title": "Lead Systems Engineer – Military Communications",
+   "location": "Munich",
+   "url": "https://helsing.ai/jobs/4924405101?gh_jid=4924405101",
+   "posted": "2026-12-07T04:30:39-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
+   "company": "Helsing",
+   "id": "4888238101",
+   "title": "Lead Systems Engineer - Passive RF Sensing",
+   "location": "Munich",
+   "url": "https://helsing.ai/jobs/4888238101?gh_jid=4888238101",
+   "posted": "2026-12-07T04:30:39-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
+   "company": "Helsing",
+   "id": "4844205101",
+   "title": "Lead Systems Engineer - Low Observability Shaping & Materials",
+   "location": "Munich",
+   "url": "https://helsing.ai/jobs/4844205101?gh_jid=4844205101",
+   "posted": "2026-12-07T04:30:39-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
+   "company": "Helsing",
+   "id": "4782354101",
+   "title": "Lead Systems Engineer - LO Emission Control & RF Interoperability",
+   "location": "Munich",
+   "url": "https://helsing.ai/jobs/4782354101?gh_jid=4782354101",
+   "posted": "2026-12-07T04:30:39-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
+   "company": "Helsing",
+   "id": "4998692101",
+   "title": "Lead Systems Engineer - LO Calculations & Supplier Parts",
+   "location": "Munich",
+   "url": "https://helsing.ai/jobs/4998692101?gh_jid=4998692101",
+   "posted": "2026-12-07T04:30:39-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
+   "company": "Helsing",
+   "id": "4782393101",
+   "title": "Lead Systems Engineer - EO/IR Sensing",
+   "location": "Munich",
+   "url": "https://helsing.ai/jobs/4782393101?gh_jid=4782393101",
+   "posted": "2026-12-07T04:30:39-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
+   "company": "Helsing",
+   "id": "4900888101",
+   "title": "Lead Systems Engineer - Active RF Sensing",
+   "location": "Munich",
+   "url": "https://helsing.ai/jobs/4900888101?gh_jid=4900888101",
+   "posted": "2026-12-07T04:30:39-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
+   "company": "Helsing",
+   "id": "4997901101",
+   "title": "Lead IT Engineer",
+   "location": "Munich - Berlin - London - Paris",
+   "url": "https://helsing.ai/jobs/4997901101?gh_jid=4997901101",
+   "posted": "2026-12-07T04:30:39-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
+   "company": "Helsing",
+   "id": "4948287101",
+   "title": "LSA Engineer",
+   "location": "Munich - Berlin",
+   "url": "https://helsing.ai/jobs/4948287101?gh_jid=4948287101",
+   "posted": "2026-12-07T04:30:39-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
+   "company": "Helsing",
+   "id": "4861198101",
+   "title": "Incoming Inspector - Production Quality",
+   "location": "Munich",
+   "url": "https://helsing.ai/jobs/4861198101?gh_jid=4861198101",
+   "posted": "2026-12-07T04:30:39-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
+   "company": "Helsing",
+   "id": "4972083101",
+   "title": "Guidance, Navigation, & Control Engineer",
+   "location": "Munich",
+   "url": "https://helsing.ai/jobs/4972083101?gh_jid=4972083101",
+   "posted": "2026-12-07T04:30:39-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
+   "company": "Helsing",
+   "id": "4743310101",
+   "title": "Flight Control Systems Engineer",
+   "location": "Munich",
+   "url": "https://helsing.ai/jobs/4743310101?gh_jid=4743310101",
+   "posted": "2026-12-07T04:30:39-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
+   "company": "Helsing",
+   "id": "4871604101",
+   "title": "Finance Data Engineer",
+   "location": "Munich",
+   "url": "https://helsing.ai/jobs/4871604101?gh_jid=4871604101",
+   "posted": "2026-12-07T04:30:39-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
+   "company": "Helsing",
+   "id": "4972029101",
+   "title": "Electrical & Electronics Engineer",
+   "location": "Munich",
+   "url": "https://helsing.ai/jobs/4972029101?gh_jid=4972029101",
+   "posted": "2026-12-07T04:30:39-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
+   "company": "Helsing",
+   "id": "4972108101",
+   "title": "Deployed Hardware Engineer",
+   "location": "Munich",
+   "url": "https://helsing.ai/jobs/4972108101?gh_jid=4972108101",
+   "posted": "2026-12-07T04:30:39-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
+   "company": "Helsing",
+   "id": "4516967101",
+   "title": "Deployed AI Engineer",
+   "location": "Berlin; London; Munich; Paris",
+   "url": "https://helsing.ai/jobs/4516967101?gh_jid=4516967101",
+   "posted": "2026-12-07T04:30:39-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
+   "company": "Helsing",
+   "id": "4953387101",
+   "title": "AI Research Engineer - GPU Simulation",
+   "location": "Munich - Berlin - London - Paris",
+   "url": "https://helsing.ai/jobs/4953387101?gh_jid=4953387101",
+   "posted": "2026-12-07T04:30:39-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
    "company": "Hensoldt",
    "id": "https://jobs.hensoldt.net/job/Oberkochen-Systemingenieur-f%C3%BCr-EMV-%28wmd%29-73447/1355538655/",
    "title": "Systemingenieur für EMV (w/m/d)",
@@ -92842,17 +92724,6 @@
    "first_seen": "2026-10-09T06:06:52+00:00"
   },
   {
-   "company": "Helsing",
-   "id": "4997901101",
-   "title": "Lead IT Engineer",
-   "location": "Munich - Berlin - London - Paris",
-   "url": "https://helsing.ai/jobs/4997901101?gh_jid=4997901101",
-   "posted": "2026-12-01T12:00:46-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
    "company": "Hensoldt",
    "id": "https://jobs.hensoldt.net/job/F%C3%BCrstenfeldbruck-Projektleiter-Mission-UAS-Production-%28mwd%29-82256/1351976355/",
    "title": "Projektleiter Mission UAS Production (m/w/d)",
@@ -92877,39 +92748,6 @@
   },
   {
    "company": "Helsing",
-   "id": "4971997101",
-   "title": "Mechanical Engineer",
-   "location": "Munich",
-   "url": "https://helsing.ai/jobs/4971997101?gh_jid=4971997101",
-   "posted": "2026-11-30T17:58:06-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
-   "company": "Helsing",
-   "id": "4876267101",
-   "title": "Mechanical Designer",
-   "location": "Munich",
-   "url": "https://helsing.ai/jobs/4876267101?gh_jid=4876267101",
-   "posted": "2026-11-30T17:56:54-05:00",
-   "match": 2,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
-   "company": "Helsing",
-   "id": "4972029101",
-   "title": "Electrical & Electronics Engineer",
-   "location": "Munich",
-   "url": "https://helsing.ai/jobs/4972029101?gh_jid=4972029101",
-   "posted": "2026-11-30T17:53:09-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
-   "company": "Helsing",
    "id": "4839745101",
    "title": "Systems Engineer",
    "location": "Munich",
@@ -92922,17 +92760,6 @@
   },
   {
    "company": "Helsing",
-   "id": "4888975101",
-   "title": "Technical Lead Engineer, UAV Development",
-   "location": "Munich",
-   "url": "https://helsing.ai/jobs/4888975101?gh_jid=4888975101",
-   "posted": "2026-11-30T04:14:59-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
-   "company": "Helsing",
    "id": "4813822101",
    "title": "Systems Engineer V&V - Air",
    "location": "Munich",
@@ -92940,40 +92767,8 @@
    "posted": "2026-11-30T04:14:59-05:00",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
-   "company": "Helsing",
-   "id": "4995343101",
-   "title": "Systems Engineer - Weapon Integration",
-   "location": "Munich",
-   "url": "https://helsing.ai/jobs/4995343101?gh_jid=4995343101",
-   "posted": "2026-11-30T04:14:59-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
-   "company": "Helsing",
-   "id": "4972262101",
-   "title": "Systems Engineer - Space",
-   "location": "Munich - Berlin",
-   "url": "https://helsing.ai/jobs/4972262101?gh_jid=4972262101",
-   "posted": "2026-11-30T04:14:59-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
-   "company": "Helsing",
-   "id": "4995384101",
-   "title": "Systems Engineer - Low Observability Testing",
-   "location": "Munich",
-   "url": "https://helsing.ai/jobs/4995384101?gh_jid=4995384101",
-   "posted": "2026-11-30T04:14:59-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
+   "first_seen": "2026-10-09T06:06:52+00:00",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "Helsing",
@@ -92986,347 +92781,6 @@
    "src": "site",
    "first_seen": "2026-10-09T06:06:52+00:00",
    "closed_at": "2026-12-02T11:13:44+00:00"
-  },
-  {
-   "company": "Helsing",
-   "id": "4865559101",
-   "title": "Systems Engineer - Electromagnetic Interference (EMI)",
-   "location": "Munich",
-   "url": "https://helsing.ai/jobs/4865559101?gh_jid=4865559101",
-   "posted": "2026-11-30T04:14:59-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
-   "company": "Helsing",
-   "id": "4995372101",
-   "title": "Systems Engineer - Armament Control System Testing",
-   "location": "Munich",
-   "url": "https://helsing.ai/jobs/4995372101?gh_jid=4995372101",
-   "posted": "2026-11-30T04:14:59-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
-   "company": "Helsing",
-   "id": "4995351101",
-   "title": "Systems Engineer - Armament Control System",
-   "location": "Munich",
-   "url": "https://helsing.ai/jobs/4995351101?gh_jid=4995351101",
-   "posted": "2026-11-30T04:14:59-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
-   "company": "Helsing",
-   "id": "4902679101",
-   "title": "Systems Engineer (Avionics)",
-   "location": "Munich",
-   "url": "https://helsing.ai/jobs/4902679101?gh_jid=4902679101",
-   "posted": "2026-11-30T04:14:59-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
-   "company": "Helsing",
-   "id": "4876328101",
-   "title": "Stress & Dynamics Engineer",
-   "location": "Munich",
-   "url": "https://helsing.ai/jobs/4876328101?gh_jid=4876328101",
-   "posted": "2026-11-30T04:14:59-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
-   "company": "Helsing",
-   "id": "4778869101",
-   "title": "Staff AI Research Engineer - ML Engineering",
-   "location": "Berlin; London; Munich",
-   "url": "https://helsing.ai/jobs/4778869101?gh_jid=4778869101",
-   "posted": "2026-11-30T04:14:59-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
-   "company": "Helsing",
-   "id": "4347030101",
-   "title": "Site Reliability Engineer",
-   "location": "Berlin; London; Munich; Paris",
-   "url": "https://helsing.ai/jobs/4347030101?gh_jid=4347030101",
-   "posted": "2026-11-30T04:14:59-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
-   "company": "Helsing",
-   "id": "4972255101",
-   "title": "Simulation Engineer - Space",
-   "location": "Munich - Berlin",
-   "url": "https://helsing.ai/jobs/4972255101?gh_jid=4972255101",
-   "posted": "2026-11-30T04:14:59-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
-   "company": "Helsing",
-   "id": "4972086101",
-   "title": "Simulation Engineer",
-   "location": "Munich",
-   "url": "https://helsing.ai/jobs/4972086101?gh_jid=4972086101",
-   "posted": "2026-11-30T04:14:59-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
-   "company": "Helsing",
-   "id": "4924427101",
-   "title": "Senior Systems Engineer – EA Antenna & Payload Design",
-   "location": "Munich",
-   "url": "https://helsing.ai/jobs/4924427101?gh_jid=4924427101",
-   "posted": "2026-11-30T04:14:59-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
-   "company": "Helsing",
-   "id": "4972249101",
-   "title": "Senior Systems Engineer – Combat Aircraft (Security)",
-   "location": "Munich",
-   "url": "https://helsing.ai/jobs/4972249101?gh_jid=4972249101",
-   "posted": "2026-11-30T04:14:59-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
-   "company": "Helsing",
-   "id": "4924407101",
-   "title": "Senior Systems Engineer ESM / ELS",
-   "location": "Munich",
-   "url": "https://helsing.ai/jobs/4924407101?gh_jid=4924407101",
-   "posted": "2026-11-30T04:14:59-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
-   "company": "Helsing",
-   "id": "4823231101",
-   "title": "Schichtleiter in der Produktion",
-   "location": "Munich",
-   "url": "https://helsing.ai/jobs/4823231101?gh_jid=4823231101",
-   "posted": "2026-11-30T04:14:59-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
-   "company": "Helsing",
-   "id": "4862586101",
-   "title": "Quality Inspector - Production Quality",
-   "location": "Munich",
-   "url": "https://helsing.ai/jobs/4862586101?gh_jid=4862586101",
-   "posted": "2026-11-30T04:14:59-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
-   "company": "Helsing",
-   "id": "4947489101",
-   "title": "Optical Sensing Test Engineer",
-   "location": "Munich",
-   "url": "https://helsing.ai/jobs/4947489101?gh_jid=4947489101",
-   "posted": "2026-11-30T04:14:59-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
-   "company": "Helsing",
-   "id": "4938743101",
-   "title": "Multimodal Sensing and Fusion Engineer",
-   "location": "Berlin; London; Munich",
-   "url": "https://helsing.ai/jobs/4938743101?gh_jid=4938743101",
-   "posted": "2026-11-30T04:14:59-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
-   "company": "Helsing",
-   "id": "4924405101",
-   "title": "Lead Systems Engineer – Military Communications",
-   "location": "Munich",
-   "url": "https://helsing.ai/jobs/4924405101?gh_jid=4924405101",
-   "posted": "2026-11-30T04:14:59-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
-   "company": "Helsing",
-   "id": "4888238101",
-   "title": "Lead Systems Engineer - Passive RF Sensing",
-   "location": "Munich",
-   "url": "https://helsing.ai/jobs/4888238101?gh_jid=4888238101",
-   "posted": "2026-11-30T04:14:59-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
-   "company": "Helsing",
-   "id": "4844205101",
-   "title": "Lead Systems Engineer - Low Observability Shaping & Materials",
-   "location": "Munich",
-   "url": "https://helsing.ai/jobs/4844205101?gh_jid=4844205101",
-   "posted": "2026-11-30T04:14:59-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
-   "company": "Helsing",
-   "id": "4782354101",
-   "title": "Lead Systems Engineer - LO Emission Control & RF Interoperability",
-   "location": "Munich",
-   "url": "https://helsing.ai/jobs/4782354101?gh_jid=4782354101",
-   "posted": "2026-11-30T04:14:59-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
-   "company": "Helsing",
-   "id": "4998692101",
-   "title": "Lead Systems Engineer - LO Calculations & Supplier Parts",
-   "location": "Munich",
-   "url": "https://helsing.ai/jobs/4998692101?gh_jid=4998692101",
-   "posted": "2026-11-30T04:14:59-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
-   "company": "Helsing",
-   "id": "4782393101",
-   "title": "Lead Systems Engineer - EO/IR Sensing",
-   "location": "Munich",
-   "url": "https://helsing.ai/jobs/4782393101?gh_jid=4782393101",
-   "posted": "2026-11-30T04:14:59-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
-   "company": "Helsing",
-   "id": "4900888101",
-   "title": "Lead Systems Engineer - Active RF Sensing",
-   "location": "Munich",
-   "url": "https://helsing.ai/jobs/4900888101?gh_jid=4900888101",
-   "posted": "2026-11-30T04:14:59-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
-   "company": "Helsing",
-   "id": "4948287101",
-   "title": "LSA Engineer",
-   "location": "Munich - Berlin",
-   "url": "https://helsing.ai/jobs/4948287101?gh_jid=4948287101",
-   "posted": "2026-11-30T04:14:59-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
-   "company": "Helsing",
-   "id": "4861198101",
-   "title": "Incoming Inspector - Production Quality",
-   "location": "Munich",
-   "url": "https://helsing.ai/jobs/4861198101?gh_jid=4861198101",
-   "posted": "2026-11-30T04:14:59-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
-   "company": "Helsing",
-   "id": "4972083101",
-   "title": "Guidance, Navigation, & Control Engineer",
-   "location": "Munich",
-   "url": "https://helsing.ai/jobs/4972083101?gh_jid=4972083101",
-   "posted": "2026-11-30T04:14:59-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
-   "company": "Helsing",
-   "id": "4743310101",
-   "title": "Flight Control Systems Engineer",
-   "location": "Munich",
-   "url": "https://helsing.ai/jobs/4743310101?gh_jid=4743310101",
-   "posted": "2026-11-30T04:14:59-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
-   "company": "Helsing",
-   "id": "4871604101",
-   "title": "Finance Data Engineer",
-   "location": "Munich",
-   "url": "https://helsing.ai/jobs/4871604101?gh_jid=4871604101",
-   "posted": "2026-11-30T04:14:59-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
-   "company": "Helsing",
-   "id": "4972108101",
-   "title": "Deployed Hardware Engineer",
-   "location": "Munich",
-   "url": "https://helsing.ai/jobs/4972108101?gh_jid=4972108101",
-   "posted": "2026-11-30T04:14:59-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
-   "company": "Helsing",
-   "id": "4516967101",
-   "title": "Deployed AI Engineer",
-   "location": "Berlin; London; Munich; Paris",
-   "url": "https://helsing.ai/jobs/4516967101?gh_jid=4516967101",
-   "posted": "2026-11-30T04:14:59-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
-   "company": "Helsing",
-   "id": "4953387101",
-   "title": "AI Research Engineer - GPU Simulation",
-   "location": "Munich - Berlin - London - Paris",
-   "url": "https://helsing.ai/jobs/4953387101?gh_jid=4953387101",
-   "posted": "2026-11-30T04:14:59-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
   },
   {
    "company": "Hensoldt",
@@ -96834,8 +96288,7 @@
    "first_seen": "2026-10-08T15:38:14+00:00",
    "seed": true,
    "src": "agency",
-   "employer": "Jenoptik AG",
-   "closed_at": "2026-12-07T08:25:13+00:00"
+   "employer": "Jenoptik AG"
   },
   {
    "company": "Atlas Elektronik",
@@ -96874,8 +96327,7 @@
    "first_seen": "2026-10-08T15:38:14+00:00",
    "seed": true,
    "src": "agency",
-   "employer": "Jenoptik AG",
-   "closed_at": "2026-12-07T08:25:13+00:00"
+   "employer": "Jenoptik AG"
   },
   {
    "company": "Jenoptik",
@@ -96888,8 +96340,7 @@
    "first_seen": "2026-10-08T15:38:14+00:00",
    "seed": true,
    "src": "agency",
-   "employer": "Jenoptik AG",
-   "closed_at": "2026-12-07T08:25:13+00:00"
+   "employer": "Jenoptik AG"
   },
   {
    "company": "Airbus Defence and Space",
@@ -96916,8 +96367,7 @@
    "first_seen": "2026-10-08T15:38:14+00:00",
    "seed": true,
    "src": "agency",
-   "employer": "Jenoptik AG",
-   "closed_at": "2026-12-07T08:25:13+00:00"
+   "employer": "Jenoptik AG"
   },
   {
    "company": "General Dynamics",
@@ -96956,8 +96406,7 @@
    "first_seen": "2026-10-08T15:38:14+00:00",
    "seed": true,
    "src": "agency",
-   "employer": "Jenoptik AG",
-   "closed_at": "2026-12-07T08:25:13+00:00"
+   "employer": "Jenoptik AG"
   },
   {
    "company": "Vincorion",
@@ -97074,8 +96523,7 @@
    "first_seen": "2026-10-08T15:38:14+00:00",
    "seed": true,
    "src": "agency",
-   "employer": "Jenoptik AG",
-   "closed_at": "2026-12-07T08:25:13+00:00"
+   "employer": "Jenoptik AG"
   },
   {
    "company": "Lürssen",
@@ -97275,20 +96723,6 @@
   },
   {
    "company": "Northrop Grumman",
-   "id": "10001-1003728128-S",
-   "title": "Produktionsmitarbeiter (m/w/d) Reinraum in Wechselschicht Ref.-Nr.: 2026-0474",
-   "location": "Freiburg im Breisgau, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003728128-S",
-   "posted": "2026-09-18",
-   "match": 1,
-   "first_seen": "2026-10-08T15:38:14+00:00",
-   "seed": true,
-   "src": "agency",
-   "employer": "Northrop Grumman LITEF GmbH",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
-   "company": "Northrop Grumman",
    "id": "10001-1003726987-S",
    "title": "Produktionsmitarbeiter (m/w/d) Elektronikfertigung  in Wechselschicht Ref.-Nr.: 2026-0559",
    "location": "Freiburg im Breisgau, Baden Wuerttemberg",
@@ -97469,8 +96903,7 @@
    "first_seen": "2026-10-08T15:38:14+00:00",
    "seed": true,
    "src": "agency",
-   "employer": "Jenoptik AG",
-   "closed_at": "2026-12-07T08:25:13+00:00"
+   "employer": "Jenoptik AG"
   },
   {
    "company": "Airbus Defence and Space",
@@ -97496,8 +96929,7 @@
    "first_seen": "2026-10-08T15:38:14+00:00",
    "seed": true,
    "src": "agency",
-   "employer": "Jenoptik AG",
-   "closed_at": "2026-12-07T08:25:13+00:00"
+   "employer": "Jenoptik AG"
   },
   {
    "company": "Moog",
@@ -97588,8 +97020,7 @@
    "first_seen": "2026-10-08T15:38:14+00:00",
    "seed": true,
    "src": "agency",
-   "employer": "Jenoptik AG",
-   "closed_at": "2026-12-07T08:25:13+00:00"
+   "employer": "Jenoptik AG"
   },
   {
    "company": "Airbus Defence and Space",
@@ -97746,8 +97177,7 @@
    "first_seen": "2026-10-08T15:38:14+00:00",
    "seed": true,
    "src": "agency",
-   "employer": "Airbus Defence and Space GmbH",
-   "closed_at": "2026-12-07T04:30:15+00:00"
+   "employer": "Airbus Defence and Space GmbH"
   },
   {
    "company": "Airbus Defence and Space",
@@ -97890,8 +97320,7 @@
    "first_seen": "2026-10-08T15:38:14+00:00",
    "seed": true,
    "src": "agency",
-   "employer": "Jenoptik AG",
-   "closed_at": "2026-12-07T08:25:13+00:00"
+   "employer": "Jenoptik AG"
   },
   {
    "company": "Airbus Defence and Space",
@@ -98061,8 +97490,7 @@
    "first_seen": "2026-10-08T15:38:14+00:00",
    "seed": true,
    "src": "agency",
-   "employer": "Jenoptik AG",
-   "closed_at": "2026-12-07T08:25:13+00:00"
+   "employer": "Jenoptik AG"
   },
   {
    "company": "Jenoptik",
@@ -98142,20 +97570,6 @@
    "seed": true,
    "src": "agency",
    "employer": "Dynamit Nobel Defence GmbH"
-  },
-  {
-   "company": "Vincorion",
-   "id": "20367-94qs084r2r-S",
-   "title": "Ingenieur / Techniker Radar- und Hochfrequenzsysteme /RF Test ...",
-   "location": "Wedel, Schleswig Holstein",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20367-94qs084r2r-S",
-   "posted": "2026-05-22",
-   "match": 1,
-   "first_seen": "2026-10-08T15:38:14+00:00",
-   "seed": true,
-   "src": "agency",
-   "employer": "VINCORION Advanced Systems GmbHWedel",
-   "closed_at": "2026-11-23T14:26:24+00:00"
   },
   {
    "company": "Airbus Defence and Space",
@@ -100336,20 +99750,6 @@
    "closed_at": "2026-11-26T08:29:55+00:00"
   },
   {
-   "company": "TKMS",
-   "id": "16604-971569-008-S",
-   "title": "Bau-Ingenieur (m/w/d)",
-   "location": "Kiel, Schleswig Holstein",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-971569-008-S",
-   "posted": "2026-09-22",
-   "match": 1,
-   "first_seen": "2026-10-08T13:38:18+00:00",
-   "seed": true,
-   "src": "agency",
-   "employer": "TKMS GmbH",
-   "closed_at": "2026-11-23T14:26:24+00:00"
-  },
-  {
    "company": "Roche",
    "id": "13106-485465741-S",
    "title": "Scientist (m/w/d) Core Lab Research & Early Development in R&D Diagnostics",
@@ -100374,20 +99774,6 @@
    "seed": true,
    "src": "agency",
    "employer": "Roche Diagnostics GmbH"
-  },
-  {
-   "company": "TKMS",
-   "id": "16604-971522-008-S",
-   "title": "Rohrschweißer für die Rohrvorfertigung / Konstruktionsmechaniker SchweißtechniK (m/w/d)",
-   "location": "Kiel, Schleswig Holstein",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-971522-008-S",
-   "posted": "2026-09-21",
-   "match": 2,
-   "first_seen": "2026-10-08T13:38:18+00:00",
-   "seed": true,
-   "src": "agency",
-   "employer": "TKMS GmbH",
-   "closed_at": "2026-11-23T14:26:24+00:00"
   },
   {
    "company": "SchwörerHaus",
@@ -106276,7 +105662,8 @@
    "first_seen": "2026-10-08T13:38:18+00:00",
    "seed": true,
    "src": "agency",
-   "employer": "Heckler & Koch GmbH"
+   "employer": "Heckler & Koch GmbH",
+   "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
    "company": "Müller",
@@ -106682,6 +106069,19 @@
    "employer": "Varta Aktiengesellschaft"
   },
   {
+   "company": "Telegärtner Karl Gärtner",
+   "id": "10000-1205751782-S",
+   "title": "Produktionsmitarbeiter (m/w/d)",
+   "location": "Steinenbronn, Württemberg, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1205751782-S",
+   "posted": "2026-03-06",
+   "match": 1,
+   "first_seen": "2026-10-08T13:38:18+00:00",
+   "seed": true,
+   "src": "agency",
+   "employer": "Telegärtner Karl Gärtner GmbH Fernmeldetechnik"
+  },
+  {
    "company": "Leonardo",
    "id": "10001-1002419245-S",
    "title": "Produktionsmitarbeiter (m/w/d)",
@@ -106706,19 +106106,6 @@
    "seed": true,
    "src": "agency",
    "employer": "Leonardo PersonalKonzept GmbH"
-  },
-  {
-   "company": "Telegärtner Karl Gärtner",
-   "id": "10000-1205751782-S",
-   "title": "Produktionsmitarbeiter (m/w/d)",
-   "location": "Steinenbronn, Württemberg, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1205751782-S",
-   "posted": "2026-03-06",
-   "match": 1,
-   "first_seen": "2026-10-08T13:38:18+00:00",
-   "seed": true,
-   "src": "agency",
-   "employer": "Telegärtner Karl Gärtner GmbH Fernmeldetechnik"
   },
   {
    "company": "SH",
@@ -109189,5 +108576,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-07T08:25:13+00:00"
+ "updated": "2026-12-07T16:09:14+00:00"
 }
