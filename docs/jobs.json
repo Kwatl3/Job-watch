@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": true,
-   "count": 0,
-   "raw": 3
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "count": 0
   },
   "IONOS": {
    "ok": true,
@@ -4292,7 +4292,7 @@
   "Nebius": {
    "ok": true,
    "count": 14,
-   "raw": 333
+   "raw": 332
   },
   "Together AI": {
    "ok": true,
@@ -4312,7 +4312,7 @@
   "Crusoe": {
    "ok": true,
    "count": 0,
-   "raw": 264
+   "raw": 262
   },
   "Etched": {
    "ok": true,
@@ -4322,7 +4322,7 @@
   "Fluidstack": {
    "ok": true,
    "count": 0,
-   "raw": 213
+   "raw": 214
   },
   "Saronic": {
    "ok": true,
@@ -4572,7 +4572,7 @@
   "Astera Labs": {
    "ok": true,
    "count": 0,
-   "raw": 177
+   "raw": 179
   },
   "Black Semiconductor": {
    "ok": true,
@@ -4612,12 +4612,12 @@
   "Runpod": {
    "ok": true,
    "count": 0,
-   "raw": 19
+   "raw": 18
   },
   "Pure Storage": {
    "ok": true,
    "count": 3,
-   "raw": 450
+   "raw": 449
   },
   "EdgeConnex": {
    "ok": true,
@@ -4786,8 +4786,8 @@
   },
   "n8n": {
    "ok": true,
-   "count": 3,
-   "raw": 81
+   "count": 2,
+   "raw": 80
   },
   "Photoroom": {
    "ok": true,
@@ -4852,7 +4852,7 @@
   "OpenAI": {
    "ok": true,
    "count": 0,
-   "raw": 905
+   "raw": 903
   },
   "ClickHouse": {
    "ok": true,
@@ -4867,7 +4867,7 @@
   "Celonis": {
    "ok": true,
    "count": 10,
-   "raw": 249
+   "raw": 250
   },
   "Dataiku": {
    "ok": true,
@@ -4892,7 +4892,7 @@
   "Anthropic": {
    "ok": true,
    "count": 0,
-   "raw": 718
+   "raw": 717
   },
   "Vectara": {
    "ok": true,
@@ -4902,7 +4902,7 @@
   "Peak AI": {
    "ok": true,
    "count": 0,
-   "raw": 56
+   "raw": 55
   },
   "Elastic": {
    "ok": true,
@@ -86953,7 +86953,8 @@
    "match": 2,
    "src": "site",
    "first_seen": "2026-10-10T17:40:28+00:00",
-   "seed": true
+   "seed": true,
+   "closed_at": "2026-12-14T18:16:35+00:00"
   },
   {
    "company": "Astera Labs",
@@ -109744,5 +109745,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-14T17:38:16+00:00"
+ "updated": "2026-12-14T18:16:35+00:00"
 }
