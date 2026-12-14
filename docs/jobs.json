@@ -1436,7 +1436,7 @@
   },
   "Akkodis": {
    "ok": true,
-   "count": 153,
+   "count": 154,
    "raw": 300
   },
   "ALB Fils Klinikum": {
@@ -3931,7 +3931,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
+   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
    "count": 6
   },
   "Cerebras": {
@@ -4312,7 +4312,7 @@
   "Crusoe": {
    "ok": true,
    "count": 0,
-   "raw": 261
+   "raw": 257
   },
   "Etched": {
    "ok": true,
@@ -4892,7 +4892,7 @@
   "Anthropic": {
    "ok": true,
    "count": 0,
-   "raw": 717
+   "raw": 716
   },
   "Vectara": {
    "ok": true,
@@ -4907,7 +4907,7 @@
   "Elastic": {
    "ok": true,
    "count": 0,
-   "raw": 333
+   "raw": 334
   },
   "Merantix": {
    "ok": true,
@@ -30495,8 +30495,7 @@
    "posted": "2026-12-02",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-02T11:13:44+00:00",
-   "closed_at": "2026-12-14T17:10:56+00:00"
+   "first_seen": "2026-12-02T11:13:44+00:00"
   },
   {
    "company": "TKMS",
@@ -110232,5 +110231,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-14T18:42:45+00:00"
+ "updated": "2026-12-14T19:12:35+00:00"
 }
