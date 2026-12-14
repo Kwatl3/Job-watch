@@ -3947,7 +3947,7 @@
   "CoreWeave": {
    "ok": true,
    "count": 0,
-   "raw": 327
+   "raw": 328
   },
   "Infineon Technologies": {
    "ok": true,
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": true,
-   "count": 0,
-   "raw": 3
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "count": 0
   },
   "IONOS": {
    "ok": true,
@@ -4887,12 +4887,12 @@
   "Databricks": {
    "ok": true,
    "count": 3,
-   "raw": 789
+   "raw": 792
   },
   "Anthropic": {
    "ok": true,
    "count": 0,
-   "raw": 717
+   "raw": 716
   },
   "Vectara": {
    "ok": true,
@@ -110231,5 +110231,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-14T22:13:26+00:00"
+ "updated": "2026-12-14T22:38:05+00:00"
 }
