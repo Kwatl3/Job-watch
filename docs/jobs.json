@@ -981,8 +981,8 @@
  "companies": {
   "CERN": {
    "ok": true,
-   "count": 25,
-   "raw": 78
+   "count": 26,
+   "raw": 79
   },
   "Thales (Workday, Germany)": {
    "ok": false,
@@ -3886,8 +3886,8 @@
   },
   "Airbus Defence and Space": {
    "ok": true,
-   "count": 60,
-   "raw": 123
+   "count": 59,
+   "raw": 122
   },
   "Dornier": {
    "ok": true,
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": true,
-   "count": 0,
-   "raw": 3
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "count": 0
   },
   "IONOS": {
    "ok": true,
@@ -4571,8 +4571,8 @@
   },
   "Astera Labs": {
    "ok": true,
-   "count": 0,
-   "raw": 180
+   "count": 1,
+   "raw": 183
   },
   "Black Semiconductor": {
    "ok": true,
@@ -4787,7 +4787,7 @@
   "n8n": {
    "ok": true,
    "count": 2,
-   "raw": 81
+   "raw": 80
   },
   "Photoroom": {
    "ok": true,
@@ -4877,7 +4877,7 @@
   "Graphcore": {
    "ok": true,
    "count": 0,
-   "raw": 131
+   "raw": 128
   },
   "Scale AI": {
    "ok": true,
@@ -5671,8 +5671,8 @@
   },
   "Airbus (Hamburg)": {
    "ok": true,
-   "count": 17,
-   "raw": 33
+   "count": 18,
+   "raw": 34
   },
   "Airbus (Bremen)": {
    "ok": true,
@@ -5681,8 +5681,8 @@
   },
   "Airbus (Stade/Buxtehude)": {
    "ok": true,
-   "count": 1,
-   "raw": 3
+   "count": 2,
+   "raw": 4
   },
   "Airbus Defence and Space (Bremen)": {
    "ok": true,
@@ -5691,8 +5691,8 @@
   },
   "Airbus Defence and Space (Munich/Ottobrunn)": {
    "ok": true,
-   "count": 5,
-   "raw": 14
+   "count": 4,
+   "raw": 13
   },
   "Airbus Helicopters (Donauwörth)": {
    "ok": true,
@@ -5862,6 +5862,41 @@
  },
  "jobs": [
   {
+   "company": "CERN",
+   "id": "744000167126479",
+   "title": "RF Engineer (SY-RF-MKS-2026-196-GRAP)",
+   "location": "Geneva, CH",
+   "url": "https://jobs.smartrecruiters.com/CERN/744000167126479",
+   "posted": "2026-12-15",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-15T10:39:27+00:00"
+  },
+  {
+   "company": "Airbus (Hamburg)",
+   "id": "16947-990184589-S",
+   "title": "Ausrüstungselektriker (d/m/w) für die Ausrüstungsmontage in Hamburg",
+   "employer": "Airbus Aerostructures GmbH",
+   "location": "Hamburg, Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-990184589-S",
+   "posted": "2026-12-15",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-15T10:39:27+00:00"
+  },
+  {
+   "company": "Airbus (Stade/Buxtehude)",
+   "id": "16947-990184589-S",
+   "title": "Ausrüstungselektriker (d/m/w) für die Ausrüstungsmontage in Hamburg",
+   "employer": "Airbus Aerostructures GmbH",
+   "location": "Hamburg, Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-990184589-S",
+   "posted": "2026-12-15",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-15T10:39:27+00:00"
+  },
+  {
    "company": "Isar Aerospace",
    "id": "5059039101",
    "title": "( Junior) AIT Engineer, Spectrum AIT (m/f/d)",
@@ -5875,7 +5910,7 @@
   {
    "company": "OHB",
    "id": "8765",
-   "title": "AIT Ingenieur:in (m/w/d)",
+   "title": "Satellite Test Engineer (m/f/d)",
    "location": "Bremen, DE",
    "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8765?c=career-ohb",
    "posted": "2026-12-15",
@@ -17988,6 +18023,17 @@
    "closed_at": "2026-12-10T03:14:41+00:00"
   },
   {
+   "company": "Astera Labs",
+   "id": "4761672005",
+   "title": "Process Engineer - Cable Assembly",
+   "location": "Aachen, North Rhine-Westphalia, Germany",
+   "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4761672005",
+   "posted": "2026-12-15T05:23:59-05:00",
+   "match": 2,
+   "src": "site",
+   "first_seen": "2026-12-08T17:04:25+00:00"
+  },
+  {
    "company": "Celonis",
    "id": "8228356003",
    "title": "Senior Digital Transformation & Process Optimisation Consultant - Public Sector",
@@ -17997,18 +18043,6 @@
    "match": 2,
    "src": "site",
    "first_seen": "2026-12-08T17:04:25+00:00"
-  },
-  {
-   "company": "Astera Labs",
-   "id": "4761672005",
-   "title": "Process Engineer - Cable Assembly",
-   "location": "Aachen, North Rhine-Westphalia, Germany",
-   "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4761672005",
-   "posted": "2026-12-10T04:14:40-05:00",
-   "match": 2,
-   "src": "site",
-   "first_seen": "2026-12-08T17:04:25+00:00",
-   "closed_at": "2026-12-14T17:10:56+00:00"
   },
   {
    "company": "Astera Labs",
@@ -42379,7 +42413,8 @@
    "posted": "2026-11-27",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-27T20:13:53+00:00"
+   "first_seen": "2026-11-27T20:13:53+00:00",
+   "closed_at": "2026-12-15T10:39:27+00:00"
   },
   {
    "company": "Airbus Defence and Space (Munich/Ottobrunn)",
@@ -42391,7 +42426,8 @@
    "posted": "2026-11-27",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-27T20:13:53+00:00"
+   "first_seen": "2026-11-27T20:13:53+00:00",
+   "closed_at": "2026-12-15T10:39:27+00:00"
   },
   {
    "company": "Akkodis",
@@ -75513,6 +75549,17 @@
    "closed_at": "2026-12-03T13:46:12+00:00"
   },
   {
+   "company": "OHB",
+   "id": "8991",
+   "title": "Technischer Produktsicherheits-/Informationssicherheits-Ingenieur:in (m/w/d)",
+   "location": "Gilching, DE",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8991?c=career-ohb",
+   "posted": "2026-12-15",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-11-04T20:55:03+00:00"
+  },
+  {
    "company": "Helsing",
    "id": "5026473101",
    "title": "Test Engineer - Ground",
@@ -75546,17 +75593,6 @@
    "first_seen": "2026-11-04T20:55:03+00:00",
    "employer": "Liebherr-Aerospace Lindenberg GmbH",
    "closed_at": "2026-12-03T13:46:12+00:00"
-  },
-  {
-   "company": "OHB",
-   "id": "8991",
-   "title": "Technischer Produktsicherheits-/Informationssicherheits-Ingenieur:in (m/w/d)",
-   "location": "Gilching, DE",
-   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8991?c=career-ohb",
-   "posted": "2026-11-04",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-11-04T20:55:03+00:00"
   },
   {
    "company": "The Exploration Company",
@@ -107375,5 +107411,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-15T10:15:11+00:00"
+ "updated": "2026-12-15T10:39:27+00:00"
 }
