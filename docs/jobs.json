@@ -985,9 +985,9 @@
    "raw": 81
   },
   "Thales (Workday, Germany)": {
-   "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='thales.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/thales/Careers/jobs (Caused by ResponseError('too many 429 error responses'))",
-   "count": 28
+   "ok": true,
+   "count": 30,
+   "raw": 129
   },
   "ESA": {
    "ok": true,
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
-   "count": 0
+   "ok": true,
+   "count": 0,
+   "raw": 3
   },
   "IONOS": {
    "ok": true,
@@ -4882,12 +4882,12 @@
   "Scale AI": {
    "ok": true,
    "count": 0,
-   "raw": 163
+   "raw": 165
   },
   "Databricks": {
    "ok": true,
    "count": 3,
-   "raw": 791
+   "raw": 794
   },
   "Anthropic": {
    "ok": true,
@@ -4907,7 +4907,7 @@
   "Elastic": {
    "ok": true,
    "count": 0,
-   "raw": 335
+   "raw": 334
   },
   "Merantix": {
    "ok": true,
@@ -5861,6 +5861,39 @@
   }
  },
  "jobs": [
+  {
+   "company": "Thales (Workday, Germany)",
+   "id": "/job/DITZINGEN-SRA-OME/Engineering-Processes--Methods---Digitalization-Manager--m-f-d-_R0351656",
+   "title": "Engineering Processes, Methods & Digitalization Manager (m/f/d)",
+   "location": "DITZINGEN SRA OME",
+   "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/DITZINGEN-SRA-OME/Engineering-Processes--Methods---Digitalization-Manager--m-f-d-_R0351656",
+   "posted": "Posted Today",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-15T02:44:05+00:00"
+  },
+  {
+   "company": "Thales (Workday, Germany)",
+   "id": "/job/DITZINGEN-SRA-OME/Engineering-Operations---Performance-Manager--m-f-d-_R0351643",
+   "title": "Engineering Operations & Performance Manager (m/f/d)",
+   "location": "DITZINGEN SRA OME",
+   "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/DITZINGEN-SRA-OME/Engineering-Operations---Performance-Manager--m-f-d-_R0351643",
+   "posted": "Posted Today",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-15T02:44:05+00:00"
+  },
+  {
+   "company": "Thales (Workday, Germany)",
+   "id": "/job/DITZINGEN-SRA-OME/Engineering-Cyber-Security---AI-Deployment-Manager--m-f-d-_R0351636",
+   "title": "Engineering Cyber Security & AI Deployment Manager (m/f/d)",
+   "location": "DITZINGEN SRA OME",
+   "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/DITZINGEN-SRA-OME/Engineering-Cyber-Security---AI-Deployment-Manager--m-f-d-_R0351636",
+   "posted": "Posted Today",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-15T02:44:05+00:00"
+  },
   {
    "company": "Bechtle",
    "id": "15086-44632118-1214-S",
@@ -8208,7 +8241,7 @@
    "title": "Systems Engineer (m/w/d)",
    "location": "Wedel",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Wedel/Systems-Engineer--m-w-d-_R0348769",
-   "posted": "Posted 5 Days Ago",
+   "posted": "Posted 6 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-13T09:57:20+00:00"
@@ -8219,7 +8252,7 @@
    "title": "Lagerfachkraft (m/w/d)  Produktionslager & Transporte",
    "location": "Ulm",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Ulm/Lagerfachkraft--m-w-d---Produktionslager---Transporte_R0350024-1",
-   "posted": "Posted 5 Days Ago",
+   "posted": "Posted 6 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-13T09:57:20+00:00"
@@ -8230,7 +8263,7 @@
    "title": "Analogue and Digital Circuit Technology Engineer (w/m/d)",
    "location": "DITZINGEN SRA OME",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/DITZINGEN-SRA-OME/Analogue-and-Digital-Circuit-Technology-Engineer--w-m-d-_R0349499",
-   "posted": "Posted 4 Days Ago",
+   "posted": "Posted 5 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-13T09:57:20+00:00"
@@ -8241,7 +8274,7 @@
    "title": "Technical Consultant & Project Manager",
    "location": "Stuttgart",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Stuttgart/Technical-Consultant---Project-Manager_R0350257-1",
-   "posted": "Posted 2 Days Ago",
+   "posted": "Posted 3 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-13T09:57:20+00:00"
@@ -27298,7 +27331,7 @@
    "title": "UMS GmbH Ulm - Prozessingenieur (m/w/d)",
    "location": "Ulm-UMS",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Ulm-UMS/UMS-GmbH-Ulm---Prozessingenieur--m-w-d-_R0349016",
-   "posted": "Posted 23 Days Ago",
+   "posted": "Posted 24 Days Ago",
    "match": 2,
    "src": "site",
    "first_seen": "2026-12-03T13:46:12+00:00"
@@ -27309,7 +27342,7 @@
    "title": "Zerspanungsmechaniker (m/w/d) CNC-Drehen",
    "location": "Ulm",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Ulm/Zerspanungsmechaniker--m-w-d--CNC-Drehen_R0348345",
-   "posted": "Posted 19 Days Ago",
+   "posted": "Posted 20 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-03T13:46:12+00:00"
@@ -27320,7 +27353,7 @@
    "title": "Principal Project Manager (w/m/d)",
    "location": "Kiel",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Kiel/Principal-Project-Manager--w-m-d-_R0349404",
-   "posted": "Posted 19 Days Ago",
+   "posted": "Posted 20 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-03T13:46:12+00:00"
@@ -27331,7 +27364,7 @@
    "title": "Technical Publication Engineer (m/w/d)",
    "location": "DITZINGEN SRA OME",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/DITZINGEN-SRA-OME/Technical-Publication-Engineer--m-w-d-_R0349712",
-   "posted": "Posted 16 Days Ago",
+   "posted": "Posted 17 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-03T13:46:12+00:00"
@@ -27342,7 +27375,7 @@
    "title": "System Radar Engineer (m/f/d)",
    "location": "DITZINGEN SRA OME",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/DITZINGEN-SRA-OME/System-Radar-Engineer_R0349119",
-   "posted": "Posted 16 Days Ago",
+   "posted": "Posted 17 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-03T13:46:12+00:00"
@@ -27353,7 +27386,7 @@
    "title": "Prozessingenieur (m/w/d) Hardware",
    "location": "Ulm",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Ulm/Prozessingenieur--m-w-d--Hardware_R0348907",
-   "posted": "Posted 12 Days Ago",
+   "posted": "Posted 13 Days Ago",
    "match": 2,
    "src": "site",
    "first_seen": "2026-12-03T13:46:12+00:00"
@@ -70343,7 +70376,7 @@
    "title": "Prüfmittelentwickler (m/w/d) LabView / Production Testbench Engineer",
    "location": "DITZINGEN SRA OME",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/DITZINGEN-SRA-OME/Prfmittelentwickler--m-w-d--LabView_R0313728",
-   "posted": "Posted 27 Days Ago",
+   "posted": "Posted 28 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-11-16T18:18:22+00:00"
@@ -71632,7 +71665,7 @@
    "title": "Senior Industrial Systems Engineer (m/w/d)",
    "location": "Stuttgart",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Stuttgart/Senior-Industrial-Systems-Engineer--m-w-d-_R0336125",
-   "posted": "Posted 30 Days Ago",
+   "posted": "Posted 30+ Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-11-13T17:06:47+00:00"
@@ -71646,7 +71679,8 @@
    "posted": "Posted 30 Days Ago",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-11-13T17:06:47+00:00"
+   "first_seen": "2026-11-13T17:06:47+00:00",
+   "closed_at": "2026-12-15T02:44:05+00:00"
   },
   {
    "company": "Airbus (Workday, Germany)",
@@ -83845,10 +83879,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892971002",
+   "id": "8892965002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Remote - Germany",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
+   "location": "Amsterdam, Netherlands",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
    "posted": "2026-12-04T04:21:30-05:00",
    "match": 2,
    "src": "site",
@@ -83856,10 +83890,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892965002",
+   "id": "8892971002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Amsterdam, Netherlands",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
+   "location": "Remote - Germany",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
    "posted": "2026-12-04T04:21:30-05:00",
    "match": 2,
    "src": "site",
@@ -109163,5 +109197,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-15T02:20:41+00:00"
+ "updated": "2026-12-15T02:44:05+00:00"
 }
