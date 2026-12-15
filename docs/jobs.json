@@ -982,7 +982,7 @@
   "CERN": {
    "ok": true,
    "count": 27,
-   "raw": 81
+   "raw": 82
   },
   "Thales (Workday, Germany)": {
    "ok": false,
@@ -1107,7 +1107,7 @@
   "Hensoldt": {
    "ok": true,
    "count": 190,
-   "raw": 518
+   "raw": 519
   },
   "TKMS": {
    "ok": true,
@@ -1121,8 +1121,8 @@
   },
   "OHB": {
    "ok": true,
-   "count": 129,
-   "raw": 260
+   "count": 130,
+   "raw": 262
   },
   "Heckler & Koch": {
    "ok": true,
@@ -1132,7 +1132,7 @@
   "Quantum Systems": {
    "ok": true,
    "count": 10,
-   "raw": 210
+   "raw": 209
   },
   "Terma": {
    "ok": true,
@@ -1437,7 +1437,7 @@
   "Akkodis": {
    "ok": true,
    "count": 147,
-   "raw": 300
+   "raw": 299
   },
   "ALB Fils Klinikum": {
    "ok": true,
@@ -1531,8 +1531,8 @@
   },
   "Bertrandt": {
    "ok": true,
-   "count": 68,
-   "raw": 173
+   "count": 125,
+   "raw": 283
   },
   "Beurer": {
    "ok": true,
@@ -3626,8 +3626,8 @@
   },
   "Liebherr-Aerospace": {
    "ok": true,
-   "count": 20,
-   "raw": 31
+   "count": 28,
+   "raw": 41
   },
   "Collins Aerospace": {
    "ok": true,
@@ -3871,8 +3871,8 @@
   },
   "The Exploration Company": {
    "ok": true,
-   "count": 72,
-   "raw": 122
+   "count": 71,
+   "raw": 121
   },
   "Autoflug": {
    "ok": true,
@@ -3892,7 +3892,7 @@
   "Dornier": {
    "ok": true,
    "count": 1,
-   "raw": 9
+   "raw": 10
   },
   "Diamond Aircraft": {
    "ok": true,
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": true,
-   "count": 0,
-   "raw": 3
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "count": 0
   },
   "IONOS": {
    "ok": true,
@@ -4292,7 +4292,7 @@
   "Nebius": {
    "ok": true,
    "count": 14,
-   "raw": 333
+   "raw": 334
   },
   "Together AI": {
    "ok": true,
@@ -4617,7 +4617,7 @@
   "Pure Storage": {
    "ok": true,
    "count": 3,
-   "raw": 447
+   "raw": 448
   },
   "EdgeConnex": {
    "ok": true,
@@ -4787,7 +4787,7 @@
   "n8n": {
    "ok": true,
    "count": 2,
-   "raw": 80
+   "raw": 79
   },
   "Photoroom": {
    "ok": true,
@@ -4907,7 +4907,7 @@
   "Elastic": {
    "ok": true,
    "count": 0,
-   "raw": 318
+   "raw": 312
   },
   "Merantix": {
    "ok": true,
@@ -4937,7 +4937,7 @@
   "Agile Robots": {
    "ok": true,
    "count": 2,
-   "raw": 71
+   "raw": 72
   },
   "Mercedes-Benz (Stuttgart region)": {
    "ok": true,
@@ -5677,7 +5677,7 @@
   "Airbus (Bremen)": {
    "ok": true,
    "count": 3,
-   "raw": 14
+   "raw": 13
   },
   "Airbus (Stade/Buxtehude)": {
    "ok": true,
@@ -5861,6 +5861,833 @@
   }
  },
  "jobs": [
+  {
+   "company": "Liebherr-Aerospace",
+   "id": "12288-5021817185-S",
+   "title": "Verzahnungsschleifer in der Zahnradfertigung (m/w/d) *",
+   "employer": "Liebherr-Aerospace Lindenberg GmbH",
+   "location": "Friedrichshafen, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021817185-S",
+   "posted": "2026-12-15",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5021875583-S",
+   "title": "Technischer Produktdesigner TGA / Rohrleitungsplanung (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "Dresden, Sachsen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021875583-S",
+   "posted": "2026-12-15",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-647268-7878-4609-S",
+   "title": "Technischer Produktdesigner Maschinenbau (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Kahl am Main, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647268-7878-4609-S",
+   "posted": "2026-12-15",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5022066442-S",
+   "title": "Technischer Produktdesigner (m/w/d) Elektro- und Hydraulikplanung",
+   "employer": "Bertrandt AG",
+   "location": "Düsseldorf, Nordrhein Westfalen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022066442-S",
+   "posted": "2026-12-15",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5022117043-S",
+   "title": "Techniker (m/w/d) Fachrichtung Elektronik oder Mechatronik",
+   "employer": "Bertrandt AG",
+   "location": "Dresden, Sachsen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022117043-S",
+   "posted": "2026-12-15",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5021885449-S",
+   "title": "Systemtestingenieur Elektronenmikroskopie (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "Oberkochen, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021885449-S",
+   "posted": "2026-12-15",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "OHB",
+   "id": "9191",
+   "title": "Systems Engineer - Instrument Performance & Calibration (m/f/d) - copy",
+   "location": "Weßling bei München, DE",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9191?c=career-ohb",
+   "posted": "2026-12-15",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5021899003-S",
+   "title": "Supplier Quality Engineer (m/w/d) - Elektrotechnik / Komponentenfertigung",
+   "employer": "Bertrandt Services GmbH",
+   "location": "Erlangen, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021899003-S",
+   "posted": "2026-12-15",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5021869853-S",
+   "title": "Sicherheitsingenieur / Fachkraft für Arbeitssicherheit (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "Oberkochen, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021869853-S",
+   "posted": "2026-12-15",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5022101305-S",
+   "title": "Servicetechniker / KFZ-Mechatroniker (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "Berlin, Berlin",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022101305-S",
+   "posted": "2026-12-15",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5022015498-S",
+   "title": "Senior-Einkäufer (m/w/d) - Serienproduktion Automotive",
+   "employer": "Bertrandt AG",
+   "location": "Linsengericht, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022015498-S",
+   "posted": "2026-12-15",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5021780015-S",
+   "title": "Senior Konstruktionsexperte Stahlbau und Schweißtechnik (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "Neuenstein, Württemberg, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021780015-S",
+   "posted": "2026-12-15",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5021839579-S",
+   "title": "Senior Entwicklungsingenieur Verbindungstechnologien (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "Oberkochen, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021839579-S",
+   "posted": "2026-12-15",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5022072945-S",
+   "title": "Senior Engineer HiL-Testsysteme und Validierung (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "Neuenstein, Württemberg, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022072945-S",
+   "posted": "2026-12-15",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Liebherr-Aerospace",
+   "id": "12288-5021827668-S",
+   "title": "Senior Application Manager PLM/ CAD im Bereich Solution Management (m/w/d)",
+   "employer": "Liebherr-Aerospace Lindenberg GmbH",
+   "location": "Lindenberg im Allgäu, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021827668-S",
+   "posted": "2026-12-15",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5022114600-S",
+   "title": "Safety PLC Engineer (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "Oberkochen, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022114600-S",
+   "posted": "2026-12-15",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5021795080-S",
+   "title": "Sachbearbeiter Produktionsplanung & Materialdisposition (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "Schwarzheide, Brandenburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021795080-S",
+   "posted": "2026-12-15",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5021784975-S",
+   "title": "Qualitätsprüfer (m/w/d) Messtechnik",
+   "employer": "Bertrandt AG",
+   "location": "Berlin, Berlin",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021784975-S",
+   "posted": "2026-12-15",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5021936928-S",
+   "title": "Prüfingenieur Elektronik (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "Dresden, Sachsen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021936928-S",
+   "posted": "2026-12-15",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5021993201-S",
+   "title": "Prozessingenieur Fertigung & Produktionssteuerung (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "Alzenau in Unterfranken, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021993201-S",
+   "posted": "2026-12-15",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5022111351-S",
+   "title": "Prozessingenieur (m/w/d) Produktion & Fertigungssteuerung",
+   "employer": "Bertrandt Services GmbH",
+   "location": "Karlstein am Main, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022111351-S",
+   "posted": "2026-12-15",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5021927270-S",
+   "title": "Projektleiter SAP ECTR / PLM-Systeme (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "Stutensee, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021927270-S",
+   "posted": "2026-12-15",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5021946420-S",
+   "title": "Projektingenieur Elektrotechnik TGA-E (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "Erlangen, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021946420-S",
+   "posted": "2026-12-15",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5021994071-S",
+   "title": "Projektingenieur Elektrotechnik (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "Markranstädt, Sachsen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021994071-S",
+   "posted": "2026-12-15",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5021994244-S",
+   "title": "Produktionsmitarbeiter (m/w/d) Montage 1",
+   "employer": "Bertrandt AG",
+   "location": "Bremen, Bremen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021994244-S",
+   "posted": "2026-12-15",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5021989734-S",
+   "title": "Produktionsmitarbeiter (m/w/d) Montage & Optik",
+   "employer": "Bertrandt AG",
+   "location": "Berlin, Berlin",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021989734-S",
+   "posted": "2026-12-15",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5021771376-S",
+   "title": "Produktions- und Materialplaner Elektronikfertigung (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "Hornberg, Schwarzwaldbahn, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021771376-S",
+   "posted": "2026-12-15",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5022101223-S",
+   "title": "Monteur (m/w/d) Turbolader-Montage",
+   "employer": "Bertrandt Services GmbH",
+   "location": "Augsburg, Bayern, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022101223-S",
+   "posted": "2026-12-15",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5021863192-S",
+   "title": "Mitarbeiter Qualitätssicherung (m/w/d) Elektronische Geräte und Systeme",
+   "employer": "Bertrandt AG",
+   "location": "Norderstedt, Schleswig Holstein",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021863192-S",
+   "posted": "2026-12-15",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5021882995-S",
+   "title": "Mitarbeiter Qualitätskontrolle (m/w/d) pharmazeutischer Produkte bei Roche",
+   "employer": "Bertrandt AG",
+   "location": "Mannheim, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021882995-S",
+   "posted": "2026-12-15",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5022007805-S",
+   "title": "Medientechnologe Druck (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "Dortmund, Nordrhein Westfalen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022007805-S",
+   "posted": "2026-12-15",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5021844690-S",
+   "title": "Mechatroniker / Elektroniker (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "Leonberg, Württemberg, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021844690-S",
+   "posted": "2026-12-15",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5021998049-S",
+   "title": "Mechatroniker (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "Leipzig, Sachsen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021998049-S",
+   "posted": "2026-12-15",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5021942548-S",
+   "title": "Manufacturing Engineer Hochvolt-Batteriesysteme (w/m/x)",
+   "employer": "Bertrandt AG",
+   "location": "Stockdorf, Gemeinde Gauting, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021942548-S",
+   "posted": "2026-12-15",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5022030919-S",
+   "title": "Manufacturing Engineer Automation & PLC Design (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "Stockdorf, Gemeinde Gauting, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022030919-S",
+   "posted": "2026-12-15",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5021864799-S",
+   "title": "Leiter Prüftechnik / Qualitätssicherung (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "Dresden, Sachsen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021864799-S",
+   "posted": "2026-12-15",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5021932658-S",
+   "title": "Lean Manager (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "Leipzig, Sachsen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021932658-S",
+   "posted": "2026-12-15",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5021825149-S",
+   "title": "Konstruktionsmechaniker (m/w/d) Maschinen- und Anlagenbau",
+   "employer": "Bertrandt AG",
+   "location": "Bremen, Bremen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021825149-S",
+   "posted": "2026-12-15",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5021978800-S",
+   "title": "Konstrukteur / Technischer Zeichner (m/w/d) für Rohrleitungssysteme",
+   "employer": "Bertrandt AG",
+   "location": "Dresden, Sachsen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021978800-S",
+   "posted": "2026-12-15",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Liebherr-Aerospace",
+   "id": "12288-5021812982-S",
+   "title": "Kegelradschleifer und Messmaschinenprogrammierer im Bereich Zahnradfertigung (m/w/d)*",
+   "employer": "Liebherr-Aerospace Lindenberg GmbH",
+   "location": "Friedrichshafen, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021812982-S",
+   "posted": "2026-12-15",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5022089166-S",
+   "title": "Ingenieur Sekundärtechnik (m/w/d) - 100% remote",
+   "employer": "Bertrandt AG",
+   "location": "Stuttgart, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022089166-S",
+   "posted": "2026-12-15",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5022019108-S",
+   "title": "Ingenieur Prozessentwicklung Metallätzen (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "Dresden, Sachsen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022019108-S",
+   "posted": "2026-12-15",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Liebherr-Aerospace",
+   "id": "12288-5021847788-S",
+   "title": "In-Service-Engineer Fahrwerk (m/w/d)",
+   "employer": "Liebherr-Aerospace Lindenberg GmbH",
+   "location": "Lindenberg im Allgäu, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021847788-S",
+   "posted": "2026-12-15",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Liebherr-Aerospace",
+   "id": "12288-5021914725-S",
+   "title": "Gruppenleiter System Safety & Reliability Aerospace (m/w/d)",
+   "employer": "Liebherr-Aerospace Lindenberg GmbH",
+   "location": "Lindenberg im Allgäu, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021914725-S",
+   "posted": "2026-12-15",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Liebherr-Aerospace",
+   "id": "12288-5021897642-S",
+   "title": "Gruppenleiter System Design & Integration Aerospace (m/w/d)",
+   "employer": "Liebherr-Aerospace Lindenberg GmbH",
+   "location": "Lindenberg im Allgäu, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021897642-S",
+   "posted": "2026-12-15",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Liebherr-Aerospace",
+   "id": "12288-5021950504-S",
+   "title": "Gruppenleiter PPL & Technical Leads Aerospace (m/w/d)",
+   "employer": "Liebherr-Aerospace Lindenberg GmbH",
+   "location": "Lindenberg im Allgäu, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021950504-S",
+   "posted": "2026-12-15",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Liebherr-Aerospace",
+   "id": "12288-5021884674-S",
+   "title": "Gruppenleiter FPGA Verifikation Aerospace (m/w/d)",
+   "employer": "Liebherr-Aerospace Lindenberg GmbH",
+   "location": "Lindenberg im Allgäu, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021884674-S",
+   "posted": "2026-12-15",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5022047294-S",
+   "title": "Fertigungsleiter (m/w/d) Metallbau",
+   "employer": "Bertrandt AG",
+   "location": "Oberursel (Taunus), Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022047294-S",
+   "posted": "2026-12-15",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5021937071-S",
+   "title": "Fachkraft (m/w/d) Fermentation & Prozessautomatisierung bei Roche",
+   "employer": "Bertrandt AG",
+   "location": "Penzberg, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021937071-S",
+   "posted": "2026-12-15",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5021787398-S",
+   "title": "FEM Berechnungsingenieur (m/w/d) Werkzeuge und Handhabungssysteme",
+   "employer": "Bertrandt AG",
+   "location": "Mülheim an der Ruhr, Nordrhein Westfalen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021787398-S",
+   "posted": "2026-12-15",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-648295-7878-1081-S",
+   "title": "Equipment-Ingenieur:in für Halbleiter-Fertigungsanlagen im Bereich Nasschemie (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Stuttgart, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-648295-7878-1081-S",
+   "posted": "2026-12-15",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5022042251-S",
+   "title": "Entwicklungsingenieur Medienversorgung & Infrastruktur (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "Oberkochen, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022042251-S",
+   "posted": "2026-12-15",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5021934080-S",
+   "title": "Entwicklungsingenieur Elektrotechnik & Elektrische Systeme (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "München, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021934080-S",
+   "posted": "2026-12-15",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5021870070-S",
+   "title": "Entwickler / Applikateur bzw. Ingenieur (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "Linsengericht, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021870070-S",
+   "posted": "2026-12-15",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5022054242-S",
+   "title": "Elektroniker / Mechatroniker (m/w/d) im Außendienst",
+   "employer": "Bertrandt AG",
+   "location": "Hamburg, Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022054242-S",
+   "posted": "2026-12-15",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-647266-7878-5587-S",
+   "title": "Elektrokonstrukteur Eplan (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Roßdorf bei Darmstadt, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647266-7878-5587-S",
+   "posted": "2026-12-15",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5022012430-S",
+   "title": "Elektrokonstrukteur ELCAD (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "Witten, Nordrhein Westfalen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022012430-S",
+   "posted": "2026-12-15",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5021779278-S",
+   "title": "Elektrokonstrukteur / Elektroingenieur (w/m/d)",
+   "employer": "Bertrandt AG",
+   "location": "Wedel, Schleswig Holstein",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021779278-S",
+   "posted": "2026-12-15",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5022067554-S",
+   "title": "Elektrokonstrukteur (m/w/d) Maschinen- und Anlagenbau",
+   "employer": "Bertrandt AG",
+   "location": "Laupheim, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022067554-S",
+   "posted": "2026-12-15",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5021881711-S",
+   "title": "Elektroingenieur / Techniker Elektrotechnik (m/w/d) Schaltanlagen & Energieversorgung",
+   "employer": "Bertrandt AG",
+   "location": "Erlangen, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021881711-S",
+   "posted": "2026-12-15",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5021916905-S",
+   "title": "Elektroingenieur (m/w/d) Revit",
+   "employer": "Bertrandt AG",
+   "location": "Berlin, Berlin",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021916905-S",
+   "posted": "2026-12-15",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5021865170-S",
+   "title": "Elektroingenieur (m/w/d) Hardwareentwicklung",
+   "employer": "Bertrandt AG",
+   "location": "Berlin, Berlin",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021865170-S",
+   "posted": "2026-12-15",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5022000384-S",
+   "title": "Elektroingenieur (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "Hamburg, Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022000384-S",
+   "posted": "2026-12-15",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5021777737-S",
+   "title": "Digital Project Manager - SAP Rollout (m/f/d)",
+   "employer": "Bertrandt Services GmbH",
+   "location": "Erlangen, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021777737-S",
+   "posted": "2026-12-15",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5022115342-S",
+   "title": "Digital Process Manager (m/w/d) Materials & Samples bei Roche",
+   "employer": "Bertrandt AG",
+   "location": "Penzberg, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022115342-S",
+   "posted": "2026-12-15",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5021830413-S",
+   "title": "Detailkonstrukteur (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "Rastede, Niedersachsen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021830413-S",
+   "posted": "2026-12-15",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5021884366-S",
+   "title": "Betriebsmittelkonstrukteur (m/w/d) Automatisierungstechnik",
+   "employer": "Bertrandt AG",
+   "location": "Bruchsal, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021884366-S",
+   "posted": "2026-12-15",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5021820962-S",
+   "title": "BIM / Revit Engineer (m/w/d) Bau- & Genehmigungsplanung",
+   "employer": "Bertrandt Services GmbH",
+   "location": "Erlangen, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021820962-S",
+   "posted": "2026-12-15",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5022113756-S",
+   "title": "Arbeitsvorbereiter (m/w/d) | Defence & Aerospace",
+   "employer": "Bertrandt AG",
+   "location": "Kiel, Schleswig Holstein",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022113756-S",
+   "posted": "2026-12-15",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-15T13:15:32+00:00"
+  },
   {
    "company": "Schwäbisch Hall",
    "id": "11119-5021639965-S",
@@ -13964,7 +14791,8 @@
    "posted": "2026-12-10",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-10T23:23:49+00:00"
+   "first_seen": "2026-12-10T23:23:49+00:00",
+   "closed_at": "2026-12-15T13:15:32+00:00"
   },
   {
    "company": "Akkodis",
@@ -20119,7 +20947,8 @@
    "posted": "2026-12-08",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-08T17:04:25+00:00"
+   "first_seen": "2026-12-08T17:04:25+00:00",
+   "closed_at": "2026-12-15T13:15:32+00:00"
   },
   {
    "company": "Akkodis",
@@ -24053,8 +24882,7 @@
    "posted": "2026-11-27",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-12-06T23:11:24+00:00",
-   "closed_at": "2026-12-10T23:23:49+00:00"
+   "first_seen": "2026-12-06T23:11:24+00:00"
   },
   {
    "company": "SYNERGIE Personal",
@@ -26494,7 +27322,8 @@
    "posted": "2026-12-04",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-04T13:59:00+00:00"
+   "first_seen": "2026-12-04T13:59:00+00:00",
+   "closed_at": "2026-12-15T13:15:32+00:00"
   },
   {
    "company": "Impact",
@@ -83704,10 +84533,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892971002",
+   "id": "8892965002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Remote - Germany",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
+   "location": "Amsterdam, Netherlands",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
    "posted": "2026-12-04T04:21:30-05:00",
    "match": 2,
    "src": "site",
@@ -83715,10 +84544,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892965002",
+   "id": "8892971002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Amsterdam, Netherlands",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
+   "location": "Remote - Germany",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
    "posted": "2026-12-04T04:21:30-05:00",
    "match": 2,
    "src": "site",
@@ -94201,7 +95030,8 @@
    "posted": "2026-12-03",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
+   "first_seen": "2026-10-09T06:06:52+00:00",
+   "closed_at": "2026-12-15T13:15:32+00:00"
   },
   {
    "company": "Hensoldt",
@@ -96518,7 +97348,8 @@
    "posted": "2026-05-04",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
+   "first_seen": "2026-10-09T06:06:52+00:00",
+   "closed_at": "2026-12-15T13:15:32+00:00"
   },
   {
    "company": "Diehl",
@@ -108833,5 +109664,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-15T12:46:27+00:00"
+ "updated": "2026-12-15T13:15:32+00:00"
 }
