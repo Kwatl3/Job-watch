@@ -1107,7 +1107,7 @@
   "Hensoldt": {
    "ok": true,
    "count": 192,
-   "raw": 522
+   "raw": 520
   },
   "TKMS": {
    "ok": true,
@@ -1531,8 +1531,8 @@
   },
   "Bertrandt": {
    "ok": true,
-   "count": 33,
-   "raw": 71
+   "count": 34,
+   "raw": 74
   },
   "Beurer": {
    "ok": true,
@@ -3886,8 +3886,8 @@
   },
   "Airbus Defence and Space": {
    "ok": true,
-   "count": 59,
-   "raw": 123
+   "count": 60,
+   "raw": 124
   },
   "Dornier": {
    "ok": true,
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": true,
-   "count": 0,
-   "raw": 3
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "count": 0
   },
   "IONOS": {
    "ok": true,
@@ -4767,7 +4767,7 @@
   "Black Forest Labs": {
    "ok": true,
    "count": 0,
-   "raw": 16
+   "raw": 15
   },
   "Knowunity": {
    "ok": true,
@@ -4867,7 +4867,7 @@
   "Celonis": {
    "ok": true,
    "count": 10,
-   "raw": 250
+   "raw": 249
   },
   "Dataiku": {
    "ok": true,
@@ -5861,6 +5861,30 @@
   }
  },
  "jobs": [
+  {
+   "company": "Airbus Defence and Space",
+   "id": "16947-990156693-S",
+   "title": "Operations Performance & Continuous Improvement (PCI) Leader (f/m/d)",
+   "employer": "Airbus Defence and Space GmbH",
+   "location": "Donauwörth, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-990156693-S",
+   "posted": "2026-12-15",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-15T07:41:45+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "10001-1004157792-S",
+   "title": "Bauingenieur (m/w/d) chemische Anlagen",
+   "employer": "Bertrandt Services GmbH",
+   "location": "Leuna, Sachsen Anhalt",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004157792-S",
+   "posted": "2026-12-15",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-15T07:41:45+00:00"
+  },
   {
    "company": "Bertrandt",
    "id": "10001-1004157734-S",
@@ -23167,7 +23191,7 @@
   {
    "company": "HyImpulse",
    "id": "2917147",
-   "title": "Manufacturing Systems & Digital Thread Specialist (m/w/d)",
+   "title": "Manufacturing Systems & Digital Thread Specialist (m/f/d)",
    "location": "Neuenstadt am Kocher",
    "url": "https://hyimpulse-technologies-gmbh.jobs.personio.com/job/2917147",
    "posted": "2026-12-02",
@@ -45494,6 +45518,17 @@
    "closed_at": "2026-12-14T18:31:04+00:00"
   },
   {
+   "company": "OHB",
+   "id": "9006",
+   "title": "Senior Engineer Power and Analog Electronics (m/f/d)",
+   "location": "Weßling bei München, DE",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9006?c=career-ohb",
+   "posted": "2026-12-15",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-11-25T15:58:31+00:00"
+  },
+  {
    "company": "TKMS",
    "id": "16604-977639-008-S",
    "title": "Verfahrensingenieur (m/w/d)",
@@ -46147,17 +46182,6 @@
    "src": "agency",
    "first_seen": "2026-11-25T15:58:31+00:00",
    "closed_at": "2026-12-02T11:13:44+00:00"
-  },
-  {
-   "company": "OHB",
-   "id": "9006",
-   "title": "Senior Engineer Power and Analog Electronics (m/f/d)",
-   "location": "Weßling bei München, DE",
-   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9006?c=career-ohb",
-   "posted": "2026-11-24",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-11-25T15:58:31+00:00"
   },
   {
    "company": "Hensoldt",
@@ -81845,10 +81869,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892971002",
+   "id": "8892965002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Remote - Germany",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
+   "location": "Amsterdam, Netherlands",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
    "posted": "2026-12-04T04:21:30-05:00",
    "match": 2,
    "src": "site",
@@ -81856,10 +81880,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892965002",
+   "id": "8892971002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Amsterdam, Netherlands",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
+   "location": "Remote - Germany",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
    "posted": "2026-12-04T04:21:30-05:00",
    "match": 2,
    "src": "site",
@@ -91541,6 +91565,17 @@
    "closed_at": "2026-12-14T14:21:02+00:00"
   },
   {
+   "company": "Isar Aerospace",
+   "id": "4974682101",
+   "title": "Propulsion Development Engineer (m/f/d)",
+   "location": "Parsdorf, Bavaria, Germany",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4974682101",
+   "posted": "2026-12-15T02:33:51-05:00",
+   "match": 2,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
    "company": "Hensoldt",
    "id": "https://jobs.hensoldt.net/job/Ulm-HF-Entwicklungsingenieur-f%C3%BCr-aktive-Antennen-Systeme-%28wmd%29-89077/1361891655/",
    "title": "HF-Entwicklungsingenieur für aktive Antennen-Systeme (w/m/d)",
@@ -93191,17 +93226,6 @@
    "title": "Controls & Automation Engineer (m/f/d)",
    "location": "Kiruna, Norrbotten, Sweden",
    "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4587242101",
-   "posted": "2026-11-03T06:32:40-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
-   "company": "Isar Aerospace",
-   "id": "4974682101",
-   "title": "Combustion Equipment Engineer (m/f/d)",
-   "location": "Parsdorf, Bavaria, Germany",
-   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4974682101",
    "posted": "2026-11-03T06:32:40-05:00",
    "match": 1,
    "src": "site",
@@ -107013,5 +107037,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-15T07:17:14+00:00"
+ "updated": "2026-12-15T07:41:45+00:00"
 }
