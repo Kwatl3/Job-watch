@@ -1101,8 +1101,8 @@
   },
   "Rohde & Schwarz": {
    "ok": true,
-   "count": 45,
-   "raw": 102
+   "count": 47,
+   "raw": 104
   },
   "Hensoldt": {
    "ok": true,
@@ -1436,8 +1436,8 @@
   },
   "Akkodis": {
    "ok": true,
-   "count": 147,
-   "raw": 300
+   "count": 146,
+   "raw": 299
   },
   "ALB Fils Klinikum": {
    "ok": true,
@@ -1531,7 +1531,7 @@
   },
   "Bertrandt": {
    "ok": true,
-   "count": 130,
+   "count": 137,
    "raw": 300
   },
   "Beurer": {
@@ -3626,8 +3626,8 @@
   },
   "Liebherr-Aerospace": {
    "ok": true,
-   "count": 34,
-   "raw": 57
+   "count": 39,
+   "raw": 63
   },
   "Collins Aerospace": {
    "ok": true,
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": true,
-   "count": 0,
-   "raw": 3
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "count": 0
   },
   "IONOS": {
    "ok": true,
@@ -4617,7 +4617,7 @@
   "Pure Storage": {
    "ok": true,
    "count": 3,
-   "raw": 459
+   "raw": 456
   },
   "EdgeConnex": {
    "ok": true,
@@ -4857,7 +4857,7 @@
   "ClickHouse": {
    "ok": true,
    "count": 4,
-   "raw": 204
+   "raw": 205
   },
   "Parloa": {
    "ok": false,
@@ -5861,6 +5861,234 @@
   }
  },
  "jobs": [
+  {
+   "company": "Bertrandt",
+   "id": "12288-5030586258-S",
+   "title": "Techniker Produktionsplanung (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "Erfurt, Thueringen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5030586258-S",
+   "posted": "2026-12-16",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-16T06:18:31+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5030455411-S",
+   "title": "Supplier Quality Engineer / Lieferantenqualitätsingenieur (m/w/d) - Serienbetreuung",
+   "employer": "Bertrandt AG",
+   "location": "München, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5030455411-S",
+   "posted": "2026-12-16",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-16T06:18:31+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5030590341-S",
+   "title": "Stahlbaukonstrukteur (m/w/d) chemische Anlagen",
+   "employer": "Bertrandt AG",
+   "location": "Halle (Saale), Sachsen Anhalt",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5030590341-S",
+   "posted": "2026-12-16",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-16T06:18:31+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5030597738-S",
+   "title": "Sourcing Project Manager (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "Oberkochen, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5030597738-S",
+   "posted": "2026-12-16",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-16T06:18:31+00:00"
+  },
+  {
+   "company": "Liebherr-Aerospace",
+   "id": "12288-5030593613-S",
+   "title": "QS-Fachkraft zerstörungsfreie Prüfung in der Zahnradfertigung (m/w/d)",
+   "employer": "Liebherr-Aerospace Lindenberg GmbH",
+   "location": "Friedrichshafen, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5030593613-S",
+   "posted": "2026-12-16",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-16T06:18:31+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5030489573-S",
+   "title": "Projektleiter (m/w/d) Strategische Beschaffung & Betriebsmittel",
+   "employer": "Bertrandt AG",
+   "location": "Oberkochen, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5030489573-S",
+   "posted": "2026-12-16",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-16T06:18:31+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5030601140-S",
+   "title": "Projektingenieur Anlagenbau (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "Leuna, Sachsen Anhalt",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5030601140-S",
+   "posted": "2026-12-16",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-16T06:18:31+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5030539828-S",
+   "title": "Mitarbeiter (m/w/d) Gerätefertigung und Feinmontage bei Roche",
+   "employer": "Bertrandt AG",
+   "location": "Mannheim, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5030539828-S",
+   "posted": "2026-12-16",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-16T06:18:31+00:00"
+  },
+  {
+   "company": "Liebherr-Aerospace",
+   "id": "12288-5030581529-S",
+   "title": "Meister im Bereich Fertigung im Einsatzort Bad Schussenried (m/w/d/o)",
+   "employer": "Liebherr-Aerospace Lindenberg GmbH",
+   "location": "Bad Schussenried, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5030581529-S",
+   "posted": "2026-12-16",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-16T06:18:31+00:00"
+  },
+  {
+   "company": "Liebherr-Aerospace",
+   "id": "12288-5030591166-S",
+   "title": "Lieferantenentwickler im Bereich Einkauf - Prozesse (m/w/d)",
+   "employer": "Liebherr-Aerospace Lindenberg GmbH",
+   "location": "Lindenberg im Allgäu, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5030591166-S",
+   "posted": "2026-12-16",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-16T06:18:31+00:00"
+  },
+  {
+   "company": "Liebherr-Aerospace",
+   "id": "12288-5030579650-S",
+   "title": "Lieferantenentwickler für den Bereich Einkauf Supplier Development - Make to Print (m/w/d)",
+   "employer": "Liebherr-Aerospace Lindenberg GmbH",
+   "location": "Lindenberg im Allgäu, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5030579650-S",
+   "posted": "2026-12-16",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-16T06:18:31+00:00"
+  },
+  {
+   "company": "Rohde & Schwarz",
+   "id": "12951-87a7591f-489a-4b30--S",
+   "title": "Lean Spezialist (m/w/d)",
+   "employer": "Rohde & Schwarz Messgerätebau GmbH",
+   "location": "Memmingen, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-87a7591f-489a-4b30--S",
+   "posted": "2026-12-16",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-16T06:18:31+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5030512559-S",
+   "title": "Ingenieur Sekundärtechnik Umspannwerke (m/w/d) FULL REMOTE",
+   "employer": "Bertrandt AG",
+   "location": "Karlsruhe, Baden, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5030512559-S",
+   "posted": "2026-12-16",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-16T06:18:31+00:00"
+  },
+  {
+   "company": "Rohde & Schwarz",
+   "id": "12951-51dcbc53-4735-4057--S",
+   "title": "Ingenieur Antennenmesstechnik / HF-Messtechnik (m/w/d) 1",
+   "employer": "Rohde & Schwarz Messgerätebau GmbH",
+   "location": "Memmingen, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-51dcbc53-4735-4057--S",
+   "posted": "2026-12-16",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-16T06:18:31+00:00"
+  },
+  {
+   "company": "Liebherr-Aerospace",
+   "id": "12288-5030572304-S",
+   "title": "Information Security Engineer (m/w/d)",
+   "employer": "Liebherr-Aerospace Lindenberg GmbH",
+   "location": "Lindenberg im Allgäu, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5030572304-S",
+   "posted": "2026-12-16",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-16T06:18:31+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5030592261-S",
+   "title": "Hochfrequenz-Entwicklungsingenieur (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "Stutensee, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5030592261-S",
+   "posted": "2026-12-16",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-16T06:18:31+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5030577104-S",
+   "title": "Feinmechaniker (m/w/d) Montage & Justage",
+   "employer": "Bertrandt AG",
+   "location": "Berlin, Berlin",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5030577104-S",
+   "posted": "2026-12-16",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-16T06:18:31+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5030538647-S",
+   "title": "Entwicklungsingenieur (m/w/d) Konstruktion Optomechanik",
+   "employer": "Bertrandt AG",
+   "location": "Ditzingen, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5030538647-S",
+   "posted": "2026-12-16",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-16T06:18:31+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5030557938-S",
+   "title": "Bauingenieur für Statik und Konstruktion (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "Leipzig, Sachsen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5030557938-S",
+   "posted": "2026-12-16",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-16T06:18:31+00:00"
+  },
   {
    "company": "ZF Friedrichshafen",
    "id": "15062-44634056-1215-S",
@@ -9243,7 +9471,8 @@
    "posted": "2026-12-15",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-15T13:15:32+00:00"
+   "first_seen": "2026-12-15T13:15:32+00:00",
+   "closed_at": "2026-12-16T06:18:31+00:00"
   },
   {
    "company": "Bertrandt",
@@ -9367,7 +9596,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T13:15:32+00:00"
+   "first_seen": "2026-12-15T13:15:32+00:00",
+   "closed_at": "2026-12-16T06:18:31+00:00"
   },
   {
    "company": "Liebherr-Aerospace",
@@ -9581,7 +9811,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T13:15:32+00:00"
+   "first_seen": "2026-12-15T13:15:32+00:00",
+   "closed_at": "2026-12-16T06:18:31+00:00"
   },
   {
    "company": "Bertrandt",
@@ -9903,7 +10134,8 @@
    "posted": "2026-12-15",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-15T13:15:32+00:00"
+   "first_seen": "2026-12-15T13:15:32+00:00",
+   "closed_at": "2026-12-16T06:18:31+00:00"
   },
   {
    "company": "Bertrandt",
@@ -9928,7 +10160,8 @@
    "posted": "2026-12-15",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-15T13:15:32+00:00"
+   "first_seen": "2026-12-15T13:15:32+00:00",
+   "closed_at": "2026-12-16T06:18:31+00:00"
   },
   {
    "company": "Bertrandt",
@@ -12218,7 +12451,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T08:19:39+00:00"
+   "first_seen": "2026-12-15T08:19:39+00:00",
+   "closed_at": "2026-12-16T06:18:31+00:00"
   },
   {
    "company": "Akkodis",
@@ -15789,7 +16023,8 @@
    "posted": "2026-12-11",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-12T06:06:11+00:00"
+   "first_seen": "2026-12-12T06:06:11+00:00",
+   "closed_at": "2026-12-16T06:18:31+00:00"
   },
   {
    "company": "Akkodis",
@@ -37585,8 +37820,7 @@
    "posted": "2026-12-02",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-02T11:13:44+00:00",
-   "closed_at": "2026-12-15T17:12:03+00:00"
+   "first_seen": "2026-12-02T11:13:44+00:00"
   },
   {
    "company": "Akkodis",
@@ -113167,5 +113401,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-16T05:37:15+00:00"
+ "updated": "2026-12-16T06:18:31+00:00"
 }
