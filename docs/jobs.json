@@ -1011,8 +1011,8 @@
   },
   "KNDS": {
    "ok": true,
-   "count": 44,
-   "raw": 119
+   "count": 46,
+   "raw": 122
   },
   "John Cockerill": {
    "ok": true,
@@ -3842,7 +3842,7 @@
   "Helsing": {
    "ok": true,
    "count": 54,
-   "raw": 159
+   "raw": 158
   },
   "Stark Defence": {
    "ok": false,
@@ -3931,7 +3931,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
    "count": 6
   },
   "Cerebras": {
@@ -4822,7 +4822,7 @@
   "ElevenLabs": {
    "ok": true,
    "count": 0,
-   "raw": 92
+   "raw": 93
   },
   "Krea": {
    "ok": true,
@@ -4887,12 +4887,12 @@
   "Databricks": {
    "ok": true,
    "count": 3,
-   "raw": 781
+   "raw": 780
   },
   "Anthropic": {
    "ok": true,
    "count": 0,
-   "raw": 720
+   "raw": 719
   },
   "Vectara": {
    "ok": true,
@@ -5861,6 +5861,30 @@
   }
  },
  "jobs": [
+  {
+   "company": "KNDS",
+   "id": "10000-1207783292-S",
+   "title": "Arbeitsvorbereitung Schweißtechnik (m/w/d)",
+   "employer": "KNDS Deutschland Maintenance GmbH",
+   "location": "Freisen, Saarland",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1207783292-S",
+   "posted": "2026-09-04",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-16T09:36:46+00:00"
+  },
+  {
+   "company": "KNDS",
+   "id": "10000-1207277265-S",
+   "title": "Kfz-Mechatroniker (m/w/d)",
+   "employer": "KNDS Deutschland Maintenance GmbH",
+   "location": "Freisen, Saarland",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1207277265-S",
+   "posted": "2026-07-22",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-16T09:36:46+00:00"
+  },
   {
    "company": "Black Semiconductor",
    "id": "3dd1c6f8-63e4-42e4-91f5-af00fc0e808b",
@@ -85262,10 +85286,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892965002",
+   "id": "8892971002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Amsterdam, Netherlands",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
+   "location": "Remote - Germany",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
    "posted": "2026-12-15T19:05:11-05:00",
    "match": 2,
    "src": "site",
@@ -85273,10 +85297,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892971002",
+   "id": "8892965002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Remote - Germany",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
+   "location": "Amsterdam, Netherlands",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
    "posted": "2026-12-15T19:05:11-05:00",
    "match": 2,
    "src": "site",
@@ -110211,5 +110235,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-16T09:13:05+00:00"
+ "updated": "2026-12-16T09:36:46+00:00"
 }
