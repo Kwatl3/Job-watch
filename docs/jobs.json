@@ -3931,7 +3931,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
+   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
    "count": 6
   },
   "Cerebras": {
@@ -4292,7 +4292,7 @@
   "Nebius": {
    "ok": true,
    "count": 14,
-   "raw": 325
+   "raw": 324
   },
   "Together AI": {
    "ok": true,
@@ -4327,7 +4327,7 @@
   "Saronic": {
    "ok": true,
    "count": 0,
-   "raw": 317
+   "raw": 316
   },
   "Siemens Energy": {
    "ok": true,
@@ -4572,7 +4572,7 @@
   "Astera Labs": {
    "ok": true,
    "count": 1,
-   "raw": 185
+   "raw": 186
   },
   "Black Semiconductor": {
    "ok": true,
@@ -4617,7 +4617,7 @@
   "Pure Storage": {
    "ok": true,
    "count": 3,
-   "raw": 458
+   "raw": 459
   },
   "EdgeConnex": {
    "ok": true,
@@ -4822,7 +4822,7 @@
   "ElevenLabs": {
    "ok": true,
    "count": 0,
-   "raw": 92
+   "raw": 91
   },
   "Krea": {
    "ok": true,
@@ -4872,7 +4872,7 @@
   "Dataiku": {
    "ok": true,
    "count": 0,
-   "raw": 32
+   "raw": 33
   },
   "Graphcore": {
    "ok": true,
@@ -4887,7 +4887,7 @@
   "Databricks": {
    "ok": true,
    "count": 3,
-   "raw": 779
+   "raw": 780
   },
   "Anthropic": {
    "ok": true,
@@ -4907,7 +4907,7 @@
   "Elastic": {
    "ok": true,
    "count": 0,
-   "raw": 311
+   "raw": 312
   },
   "Merantix": {
    "ok": true,
@@ -111074,5 +111074,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-16T19:37:45+00:00"
+ "updated": "2026-12-16T20:11:49+00:00"
 }
