@@ -1092,7 +1092,7 @@
   "MTU Aero Engines": {
    "ok": true,
    "count": 2,
-   "raw": 72
+   "raw": 71
   },
   "Diehl": {
    "ok": false,
@@ -1107,7 +1107,7 @@
   "Hensoldt": {
    "ok": true,
    "count": 190,
-   "raw": 523
+   "raw": 522
   },
   "TKMS": {
    "ok": true,
@@ -1436,7 +1436,7 @@
   },
   "Akkodis": {
    "ok": true,
-   "count": 149,
+   "count": 148,
    "raw": 300
   },
   "ALB Fils Klinikum": {
@@ -3656,8 +3656,8 @@
   },
   "Northrop Grumman": {
    "ok": true,
-   "count": 18,
-   "raw": 42
+   "count": 19,
+   "raw": 43
   },
   "Lockheed Martin": {
    "ok": true,
@@ -3931,7 +3931,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
+   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
    "count": 6
   },
   "Cerebras": {
@@ -4617,7 +4617,7 @@
   "Pure Storage": {
    "ok": true,
    "count": 3,
-   "raw": 456
+   "raw": 455
   },
   "EdgeConnex": {
    "ok": true,
@@ -4847,12 +4847,12 @@
   "Wayve": {
    "ok": true,
    "count": 0,
-   "raw": 140
+   "raw": 138
   },
   "OpenAI": {
    "ok": true,
    "count": 0,
-   "raw": 899
+   "raw": 900
   },
   "ClickHouse": {
    "ok": true,
@@ -4892,7 +4892,7 @@
   "Anthropic": {
    "ok": true,
    "count": 0,
-   "raw": 719
+   "raw": 716
   },
   "Vectara": {
    "ok": true,
@@ -4932,12 +4932,12 @@
   "Neura Robotics": {
    "ok": true,
    "count": 7,
-   "raw": 215
+   "raw": 216
   },
   "Agile Robots": {
    "ok": true,
    "count": 2,
-   "raw": 73
+   "raw": 72
   },
   "Mercedes-Benz (Stuttgart region)": {
    "ok": true,
@@ -5861,6 +5861,66 @@
   }
  },
  "jobs": [
+  {
+   "company": "Northrop Grumman",
+   "id": "10001-1004166475-S",
+   "title": "Projektassistent (m/w/d) Production Engineering Ref.Nr.: 2026-0678",
+   "employer": "Northrop Grumman LITEF GmbH",
+   "location": "Freiburg im Breisgau, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004166475-S",
+   "posted": "2026-12-16",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-16T10:11:39+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-644376-7878-4232-S",
+   "title": "Product Cybersecurity Engineer (m/w/d) Defence",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Kassel, Hessen, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-644376-7878-4232-S",
+   "posted": "2026-12-16",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-16T10:11:39+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-644376-7878-3547-S",
+   "title": "Product Cybersecurity Engineer (m/w/d) Defence",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Kassel, Hessen, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-644376-7878-3547-S",
+   "posted": "2026-12-16",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-16T10:11:39+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-648320-7878-3496-S",
+   "title": "Elektrokonstrukteur (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Dornstadt, Württemberg, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-648320-7878-3496-S",
+   "posted": "2026-12-16",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-16T10:11:39+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-647349-7878-3914-S",
+   "title": "CAD Konstrukteur Creo (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Roßdorf bei Darmstadt, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647349-7878-3914-S",
+   "posted": "2026-12-16",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-16T10:11:39+00:00"
+  },
   {
    "company": "KNDS",
    "id": "10000-1207783292-S",
@@ -29854,7 +29914,8 @@
    "posted": "2026-12-04",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-04T17:51:52+00:00"
+   "first_seen": "2026-12-04T17:51:52+00:00",
+   "closed_at": "2026-12-16T10:11:39+00:00"
   },
   {
    "company": "LiveEO",
@@ -30173,7 +30234,8 @@
    "posted": "2026-12-04",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-04T17:51:52+00:00"
+   "first_seen": "2026-12-04T17:51:52+00:00",
+   "closed_at": "2026-12-16T10:11:39+00:00"
   },
   {
    "company": "Bertrandt",
@@ -32587,7 +32649,8 @@
    "posted": "2026-12-03",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-04T08:31:21+00:00"
+   "first_seen": "2026-12-04T08:31:21+00:00",
+   "closed_at": "2026-12-16T10:11:39+00:00"
   },
   {
    "company": "Bertrandt",
@@ -35013,7 +35076,8 @@
    "posted": "2026-12-02",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-03T13:46:12+00:00"
+   "first_seen": "2026-12-03T13:46:12+00:00",
+   "closed_at": "2026-12-16T10:11:39+00:00"
   },
   {
    "company": "Akkodis",
@@ -35253,7 +35317,8 @@
    "posted": "2026-12-02",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-03T13:46:12+00:00"
+   "first_seen": "2026-12-03T13:46:12+00:00",
+   "closed_at": "2026-12-16T10:11:39+00:00"
   },
   {
    "company": "Bertrandt",
@@ -110235,5 +110300,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-16T09:36:46+00:00"
+ "updated": "2026-12-16T10:11:39+00:00"
 }
