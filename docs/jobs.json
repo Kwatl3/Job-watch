@@ -985,9 +985,9 @@
    "raw": 84
   },
   "Thales (Workday, Germany)": {
-   "ok": true,
-   "count": 30,
-   "raw": 125
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='thales.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/thales/Careers/jobs (Caused by ResponseError('too many 429 error responses'))",
+   "count": 30
   },
   "ESA": {
    "ok": true,
@@ -1106,8 +1106,8 @@
   },
   "Hensoldt": {
    "ok": true,
-   "count": 191,
-   "raw": 517
+   "count": 200,
+   "raw": 532
   },
   "TKMS": {
    "ok": true,
@@ -1127,7 +1127,7 @@
   "Heckler & Koch": {
    "ok": true,
    "count": 20,
-   "raw": 56
+   "raw": 54
   },
   "Quantum Systems": {
    "ok": true,
@@ -3612,7 +3612,7 @@
   "Lufthansa Technik": {
    "ok": true,
    "count": 6,
-   "raw": 15
+   "raw": 14
   },
   "Premium Aerotec": {
    "ok": true,
@@ -3626,8 +3626,8 @@
   },
   "Liebherr-Aerospace": {
    "ok": true,
-   "count": 39,
-   "raw": 63
+   "count": 37,
+   "raw": 61
   },
   "Collins Aerospace": {
    "ok": true,
@@ -4312,7 +4312,7 @@
   "Crusoe": {
    "ok": true,
    "count": 0,
-   "raw": 248
+   "raw": 247
   },
   "Etched": {
    "ok": true,
@@ -5702,7 +5702,7 @@
   "Lufthansa Technik (Hamburg)": {
    "ok": true,
    "count": 5,
-   "raw": 14
+   "raw": 13
   },
   "Premium Aerotec (Varel/Bremen)": {
    "ok": true,
@@ -5861,6 +5861,105 @@
   }
  },
  "jobs": [
+  {
+   "company": "Hensoldt",
+   "id": "https://jobs.hensoldt.net/job/Taufkirchen-System-Engineer-Tactical-Data-Link-%28wmd%29-82024/1381248955/",
+   "title": "System Engineer Tactical Data Link (w/m/d)",
+   "location": "Taufkirchen, DE, 82024",
+   "url": "https://jobs.hensoldt.net/job/Taufkirchen-System-Engineer-Tactical-Data-Link-%28wmd%29-82024/1381248955/",
+   "posted": "2026-12-16",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-16T23:35:58+00:00"
+  },
+  {
+   "company": "Hensoldt",
+   "id": "https://jobs.hensoldt.net/job/Ulm-Technischer-Projektmanager-HPC-Architektur%2C-Mixed-Signal-&-Prozessoren-%28wmd%29-89077/1380483455/",
+   "title": "Technischer Projektmanager HPC-Architektur, Mixed Signal & Prozessoren (w/m/d)",
+   "location": "Ulm, DE, 89077",
+   "url": "https://jobs.hensoldt.net/job/Ulm-Technischer-Projektmanager-HPC-Architektur%2C-Mixed-Signal-&-Prozessoren-%28wmd%29-89077/1380483455/",
+   "posted": "2026-12-10",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-16T23:35:58+00:00"
+  },
+  {
+   "company": "Hensoldt",
+   "id": "https://jobs.hensoldt.net/job/Ulm-Technischer-Projektleiter-Test-Equipment-Development-%28wmd%29-89077/1380483655/",
+   "title": "Technischer Projektleiter Test Equipment Development (w/m/d)",
+   "location": "Ulm, DE, 89077",
+   "url": "https://jobs.hensoldt.net/job/Ulm-Technischer-Projektleiter-Test-Equipment-Development-%28wmd%29-89077/1380483655/",
+   "posted": "2026-12-10",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-16T23:35:58+00:00"
+  },
+  {
+   "company": "Hensoldt",
+   "id": "https://jobs.hensoldt.net/job/F%C3%BCrstenfeldbruck-Systemingenieur-Luftfahrtzulassungen-%28mwd%29-82256/1380452455/",
+   "title": "Systemingenieur Luftfahrtzulassungen (mw/d)",
+   "location": "Fürstenfeldbruck, DE, 82256",
+   "url": "https://jobs.hensoldt.net/job/F%C3%BCrstenfeldbruck-Systemingenieur-Luftfahrtzulassungen-%28mwd%29-82256/1380452455/",
+   "posted": "2026-12-10",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-16T23:35:58+00:00"
+  },
+  {
+   "company": "Hensoldt",
+   "id": "https://jobs.hensoldt.net/job/F%C3%BCrstenfeldbruck-Systemingenieur-K%C3%A4ltetechnik-%28wmd%29-82256/1380437755/",
+   "title": "Systemingenieur Kältetechnik (w/m/d)",
+   "location": "Fürstenfeldbruck, DE, 82256",
+   "url": "https://jobs.hensoldt.net/job/F%C3%BCrstenfeldbruck-Systemingenieur-K%C3%A4ltetechnik-%28wmd%29-82256/1380437755/",
+   "posted": "2026-12-10",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-16T23:35:58+00:00"
+  },
+  {
+   "company": "Hensoldt",
+   "id": "https://jobs.hensoldt.net/job/Ulm-Engineering-Testing-Development-Engineer-%28wmd%29-89077/1380484155/",
+   "title": "Engineering Testing Development Engineer (w/m/d)",
+   "location": "Ulm, DE, 89077",
+   "url": "https://jobs.hensoldt.net/job/Ulm-Engineering-Testing-Development-Engineer-%28wmd%29-89077/1380484155/",
+   "posted": "2026-12-10",
+   "match": 2,
+   "src": "site",
+   "first_seen": "2026-12-16T23:35:58+00:00"
+  },
+  {
+   "company": "Hensoldt",
+   "id": "https://jobs.hensoldt.net/job/Ulm-Supplier-Quality-Manager-Mechanische-Elektromechanische-Komponenten-und-Oberfl%C3%A4chentechnik-%28wmd%29-89077/1380299155/",
+   "title": "Supplier Quality Manager Mechanische-/Elektromechanische Komponenten und Oberflächentechnik (w/m/d)",
+   "location": "Ulm, DE, 89077",
+   "url": "https://jobs.hensoldt.net/job/Ulm-Supplier-Quality-Manager-Mechanische-Elektromechanische-Komponenten-und-Oberfl%C3%A4chentechnik-%28wmd%29-89077/1380299155/",
+   "posted": "2026-12-09",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-16T23:35:58+00:00"
+  },
+  {
+   "company": "Hensoldt",
+   "id": "https://jobs.hensoldt.net/job/Ulm-Production-Quality-Manager-%28wmd%29-89077/1380297055/",
+   "title": "Production Quality Manager (w/m/d)",
+   "location": "Ulm, DE, 89077",
+   "url": "https://jobs.hensoldt.net/job/Ulm-Production-Quality-Manager-%28wmd%29-89077/1380297055/",
+   "posted": "2026-12-09",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-16T23:35:58+00:00"
+  },
+  {
+   "company": "Hensoldt",
+   "id": "https://jobs.hensoldt.net/job/Taufkirchen-Development-Project-Manager-%28wmd%29-82024/1380270855/",
+   "title": "Development Project Manager (w/m/d)",
+   "location": "Taufkirchen, DE, 82024",
+   "url": "https://jobs.hensoldt.net/job/Taufkirchen-Development-Project-Manager-%28wmd%29-82024/1380270855/",
+   "posted": "2026-12-09",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-16T23:35:58+00:00"
+  },
   {
    "company": "Thales (Workday, Germany)",
    "id": "/job/Ulm/Fachkraft-fr-mechanische-Fertigung---CNC-Bearbeitung--m-w-d-_R0351840",
@@ -73096,7 +73195,8 @@
    "posted": "2026-11-17",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-17T19:45:00+00:00"
+   "first_seen": "2026-11-17T19:45:00+00:00",
+   "closed_at": "2026-12-16T23:35:58+00:00"
   },
   {
    "company": "Liebherr-Aerospace",
@@ -74593,7 +74693,8 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-16T18:18:22+00:00",
-   "employer": "Liebherr-Aerospace Lindenberg GmbH"
+   "employer": "Liebherr-Aerospace Lindenberg GmbH",
+   "closed_at": "2026-12-16T23:35:58+00:00"
   },
   {
    "company": "CERN",
@@ -111087,5 +111188,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-16T23:09:15+00:00"
+ "updated": "2026-12-16T23:35:58+00:00"
 }
