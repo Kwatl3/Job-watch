@@ -981,8 +981,8 @@
  "companies": {
   "CERN": {
    "ok": true,
-   "count": 27,
-   "raw": 82
+   "count": 28,
+   "raw": 83
   },
   "Thales (Workday, Germany)": {
    "ok": false,
@@ -1107,7 +1107,7 @@
   "Hensoldt": {
    "ok": true,
    "count": 190,
-   "raw": 521
+   "raw": 522
   },
   "TKMS": {
    "ok": true,
@@ -1132,7 +1132,7 @@
   "Quantum Systems": {
    "ok": true,
    "count": 10,
-   "raw": 208
+   "raw": 209
   },
   "Terma": {
    "ok": true,
@@ -1436,7 +1436,7 @@
   },
   "Akkodis": {
    "ok": true,
-   "count": 147,
+   "count": 148,
    "raw": 300
   },
   "ALB Fils Klinikum": {
@@ -3657,7 +3657,7 @@
   "Northrop Grumman": {
    "ok": true,
    "count": 18,
-   "raw": 38
+   "raw": 39
   },
   "Lockheed Martin": {
    "ok": true,
@@ -4287,7 +4287,7 @@
   "Tenstorrent": {
    "ok": true,
    "count": 3,
-   "raw": 140
+   "raw": 141
   },
   "Nebius": {
    "ok": true,
@@ -4617,7 +4617,7 @@
   "Pure Storage": {
    "ok": true,
    "count": 3,
-   "raw": 456
+   "raw": 455
   },
   "EdgeConnex": {
    "ok": true,
@@ -4852,7 +4852,7 @@
   "OpenAI": {
    "ok": true,
    "count": 0,
-   "raw": 902
+   "raw": 899
   },
   "ClickHouse": {
    "ok": true,
@@ -4887,7 +4887,7 @@
   "Databricks": {
    "ok": true,
    "count": 3,
-   "raw": 783
+   "raw": 782
   },
   "Anthropic": {
    "ok": true,
@@ -5861,6 +5861,77 @@
   }
  },
  "jobs": [
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-644421-7878-2491-S",
+   "title": "System Engineer (m/w/d) - Mission Management Systeme",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Donauwörth, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-644421-7878-2491-S",
+   "posted": "2026-12-16",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-16T08:17:43+00:00"
+  },
+  {
+   "company": "CERN",
+   "id": "744000167370349",
+   "title": "RF Power Control Engineer (SY-RF-CS-2026-280-GRAE)",
+   "location": "Geneva, CH",
+   "url": "https://jobs.smartrecruiters.com/CERN/744000167370349",
+   "posted": "2026-12-16",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-16T08:17:43+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-648317-7878-2348-S",
+   "title": "Planungsingenieur (m/w/d) Elektrotechnik",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Augsburg, Bayern, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-648317-7878-2348-S",
+   "posted": "2026-12-16",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-16T08:17:43+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-643450-7878-5168-S",
+   "title": "Local Delivery Manager (m/w/d) IT, OT & R&D",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Kaufering, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-643450-7878-5168-S",
+   "posted": "2026-12-16",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-16T08:17:43+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-645577-7878-3146-S",
+   "title": "Konfigurationsmanager (m/w/d) Militär",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Schrobenhausen, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-645577-7878-3146-S",
+   "posted": "2026-12-16",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-16T08:17:43+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-645335-7878-6909-S",
+   "title": "IT Application & Project Manager (m/w/d) Luftfahrt",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Donauwörth, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-645335-7878-6909-S",
+   "posted": "2026-12-16",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-16T08:17:43+00:00"
+  },
   {
    "company": "Northrop Grumman",
    "id": "10001-1004164409-S",
@@ -21268,7 +21339,8 @@
    "posted": "2026-12-09",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-09T16:19:00+00:00"
+   "first_seen": "2026-12-09T16:19:00+00:00",
+   "closed_at": "2026-12-16T08:17:43+00:00"
   },
   {
    "company": "Akkodis",
@@ -29890,7 +29962,8 @@
    "posted": "2026-12-04",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-04T17:51:52+00:00"
+   "first_seen": "2026-12-04T17:51:52+00:00",
+   "closed_at": "2026-12-16T08:17:43+00:00"
   },
   {
    "company": "Bertrandt",
@@ -32332,7 +32405,8 @@
    "posted": "2026-12-04",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-04T08:31:21+00:00"
+   "first_seen": "2026-12-04T08:31:21+00:00",
+   "closed_at": "2026-12-16T08:17:43+00:00"
   },
   {
    "company": "Akkodis",
@@ -34623,6 +34697,17 @@
    "first_seen": "2026-12-03T13:46:12+00:00"
   },
   {
+   "company": "Isar Aerospace",
+   "id": "5022215101",
+   "title": "Manufacturing Engineer (m/f/d)",
+   "location": "Parsdorf, Bavaria, Germany",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5022215101",
+   "posted": "2026-12-16T03:03:46-05:00",
+   "match": 2,
+   "src": "site",
+   "first_seen": "2026-12-03T13:46:12+00:00"
+  },
+  {
    "company": "Helsing",
    "id": "4872445101",
    "title": "Quality Assurance Engineer - Development",
@@ -34630,17 +34715,6 @@
    "url": "https://helsing.ai/jobs/4872445101?gh_jid=4872445101",
    "posted": "2026-12-11T03:45:47-05:00",
    "match": 1,
-   "src": "site",
-   "first_seen": "2026-12-03T13:46:12+00:00"
-  },
-  {
-   "company": "Isar Aerospace",
-   "id": "5022215101",
-   "title": "Manufacturing Engineer (m/f/d)",
-   "location": "Parsdorf, Bavaria, Germany",
-   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5022215101",
-   "posted": "2026-12-03T07:05:15-05:00",
-   "match": 2,
    "src": "site",
    "first_seen": "2026-12-03T13:46:12+00:00"
   },
@@ -38029,7 +38103,8 @@
    "posted": "2026-12-02",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-02T11:13:44+00:00"
+   "first_seen": "2026-12-02T11:13:44+00:00",
+   "closed_at": "2026-12-16T08:17:43+00:00"
   },
   {
    "company": "Akkodis",
@@ -110076,5 +110151,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-16T07:36:39+00:00"
+ "updated": "2026-12-16T08:17:43+00:00"
 }
