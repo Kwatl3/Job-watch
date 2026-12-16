@@ -981,18 +981,18 @@
  "companies": {
   "CERN": {
    "ok": true,
-   "count": 28,
-   "raw": 85
+   "count": 27,
+   "raw": 84
   },
   "Thales (Workday, Germany)": {
-   "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='thales.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/thales/Careers/jobs (Caused by ResponseError('too many 429 error responses'))",
-   "count": 30
+   "ok": true,
+   "count": 30,
+   "raw": 125
   },
   "ESA": {
    "ok": true,
-   "count": 23,
-   "raw": 33
+   "count": 22,
+   "raw": 32
   },
   "EUMETSAT": {
    "ok": true,
@@ -3942,12 +3942,12 @@
   "Lambda": {
    "ok": true,
    "count": 0,
-   "raw": 112
+   "raw": 113
   },
   "CoreWeave": {
    "ok": true,
    "count": 0,
-   "raw": 331
+   "raw": 330
   },
   "Infineon Technologies": {
    "ok": true,
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": true,
-   "count": 0,
-   "raw": 3
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "count": 0
   },
   "IONOS": {
    "ok": true,
@@ -4302,7 +4302,7 @@
   "Rocket Lab": {
    "ok": true,
    "count": 0,
-   "raw": 566
+   "raw": 567
   },
   "Lightmatter": {
    "ok": true,
@@ -4317,7 +4317,7 @@
   "Etched": {
    "ok": true,
    "count": 0,
-   "raw": 127
+   "raw": 129
   },
   "Fluidstack": {
    "ok": true,
@@ -4327,7 +4327,7 @@
   "Saronic": {
    "ok": true,
    "count": 0,
-   "raw": 316
+   "raw": 317
   },
   "Siemens Energy": {
    "ok": true,
@@ -4852,12 +4852,12 @@
   "OpenAI": {
    "ok": true,
    "count": 0,
-   "raw": 904
+   "raw": 905
   },
   "ClickHouse": {
    "ok": true,
    "count": 4,
-   "raw": 207
+   "raw": 208
   },
   "Parloa": {
    "ok": false,
@@ -4887,7 +4887,7 @@
   "Databricks": {
    "ok": true,
    "count": 3,
-   "raw": 778
+   "raw": 777
   },
   "Anthropic": {
    "ok": true,
@@ -5861,6 +5861,17 @@
   }
  },
  "jobs": [
+  {
+   "company": "Thales (Workday, Germany)",
+   "id": "/job/Ulm/Fachkraft-fr-mechanische-Fertigung---CNC-Bearbeitung--m-w-d-_R0351840",
+   "title": "Fachkraft für mechanische Fertigung / CNC-Bearbeitung (m/w/d)",
+   "location": "Ulm",
+   "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Ulm/Fachkraft-fr-mechanische-Fertigung---CNC-Bearbeitung--m-w-d-_R0351840",
+   "posted": "Posted Yesterday",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-16T23:09:15+00:00"
+  },
   {
    "company": "Siltronic",
    "id": "14225-c89683572fa4ead6-S",
@@ -14853,7 +14864,7 @@
    "title": "Engineering Processes, Methods & Digitalization Manager (m/f/d)",
    "location": "DITZINGEN SRA OME",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/DITZINGEN-SRA-OME/Engineering-Processes--Methods---Digitalization-Manager--m-f-d-_R0351656",
-   "posted": "Posted Today",
+   "posted": "Posted 2 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-15T02:44:05+00:00"
@@ -14864,7 +14875,7 @@
    "title": "Engineering Operations & Performance Manager (m/f/d)",
    "location": "DITZINGEN SRA OME",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/DITZINGEN-SRA-OME/Engineering-Operations---Performance-Manager--m-f-d-_R0351643",
-   "posted": "Posted Today",
+   "posted": "Posted 2 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-15T02:44:05+00:00"
@@ -14875,7 +14886,7 @@
    "title": "Engineering Cyber Security & AI Deployment Manager (m/f/d)",
    "location": "DITZINGEN SRA OME",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/DITZINGEN-SRA-OME/Engineering-Cyber-Security---AI-Deployment-Manager--m-f-d-_R0351636",
-   "posted": "Posted Today",
+   "posted": "Posted 2 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-15T02:44:05+00:00"
@@ -17235,7 +17246,7 @@
    "title": "Systems Engineer (m/w/d)",
    "location": "Wedel",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Wedel/Systems-Engineer--m-w-d-_R0348769",
-   "posted": "Posted 6 Days Ago",
+   "posted": "Posted 8 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-13T09:57:20+00:00"
@@ -17246,7 +17257,7 @@
    "title": "Lagerfachkraft (m/w/d)  Produktionslager & Transporte",
    "location": "Ulm",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Ulm/Lagerfachkraft--m-w-d---Produktionslager---Transporte_R0350024-1",
-   "posted": "Posted 6 Days Ago",
+   "posted": "Posted 8 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-13T09:57:20+00:00"
@@ -17257,7 +17268,7 @@
    "title": "Analogue and Digital Circuit Technology Engineer (w/m/d)",
    "location": "DITZINGEN SRA OME",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/DITZINGEN-SRA-OME/Analogue-and-Digital-Circuit-Technology-Engineer--w-m-d-_R0349499",
-   "posted": "Posted 5 Days Ago",
+   "posted": "Posted 7 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-13T09:57:20+00:00"
@@ -17268,7 +17279,7 @@
    "title": "Technical Consultant & Project Manager",
    "location": "Stuttgart",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Stuttgart/Technical-Consultant---Project-Manager_R0350257-1",
-   "posted": "Posted 3 Days Ago",
+   "posted": "Posted 5 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-13T09:57:20+00:00"
@@ -30691,7 +30702,8 @@
    "posted": "2026-12-05",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-12-05T17:53:00+00:00"
+   "first_seen": "2026-12-05T17:53:00+00:00",
+   "closed_at": "2026-12-16T23:09:15+00:00"
   },
   {
    "company": "The Exploration Company",
@@ -31985,10 +31997,10 @@
   },
   {
    "company": "ESA",
-   "id": "https://jobs.esa.int/job/Noordwijk-Optoelectronics-Engineer/1463524233/",
+   "id": "https://jobs.esa.int/job/Noordwijk-Optoelectronics-Engineer/1463522333/",
    "title": "Optoelectronics Engineer",
    "location": "Noordwijk, NL",
-   "url": "https://jobs.esa.int/job/Noordwijk-Optoelectronics-Engineer/1463524233/",
+   "url": "https://jobs.esa.int/job/Noordwijk-Optoelectronics-Engineer/1463522333/",
    "posted": "",
    "match": 1,
    "src": "site",
@@ -31996,10 +32008,10 @@
   },
   {
    "company": "ESA",
-   "id": "https://jobs.esa.int/job/Noordwijk-Optoelectronics-Engineer/1463522333/",
+   "id": "https://jobs.esa.int/job/Noordwijk-Optoelectronics-Engineer/1463524233/",
    "title": "Optoelectronics Engineer",
    "location": "Noordwijk, NL",
-   "url": "https://jobs.esa.int/job/Noordwijk-Optoelectronics-Engineer/1463522333/",
+   "url": "https://jobs.esa.int/job/Noordwijk-Optoelectronics-Engineer/1463524233/",
    "posted": "",
    "match": 1,
    "src": "site",
@@ -36436,7 +36448,7 @@
    "title": "UMS GmbH Ulm - Prozessingenieur (m/w/d)",
    "location": "Ulm-UMS",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Ulm-UMS/UMS-GmbH-Ulm---Prozessingenieur--m-w-d-_R0349016",
-   "posted": "Posted 24 Days Ago",
+   "posted": "Posted 26 Days Ago",
    "match": 2,
    "src": "site",
    "first_seen": "2026-12-03T13:46:12+00:00"
@@ -36447,7 +36459,7 @@
    "title": "Zerspanungsmechaniker (m/w/d) CNC-Drehen",
    "location": "Ulm",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Ulm/Zerspanungsmechaniker--m-w-d--CNC-Drehen_R0348345",
-   "posted": "Posted 20 Days Ago",
+   "posted": "Posted 22 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-03T13:46:12+00:00"
@@ -36458,7 +36470,7 @@
    "title": "Principal Project Manager (w/m/d)",
    "location": "Kiel",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Kiel/Principal-Project-Manager--w-m-d-_R0349404",
-   "posted": "Posted 20 Days Ago",
+   "posted": "Posted 22 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-03T13:46:12+00:00"
@@ -36469,7 +36481,7 @@
    "title": "Technical Publication Engineer (m/w/d)",
    "location": "DITZINGEN SRA OME",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/DITZINGEN-SRA-OME/Technical-Publication-Engineer--m-w-d-_R0349712",
-   "posted": "Posted 17 Days Ago",
+   "posted": "Posted 19 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-03T13:46:12+00:00"
@@ -36480,7 +36492,7 @@
    "title": "System Radar Engineer (m/f/d)",
    "location": "DITZINGEN SRA OME",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/DITZINGEN-SRA-OME/System-Radar-Engineer_R0349119",
-   "posted": "Posted 17 Days Ago",
+   "posted": "Posted 19 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-03T13:46:12+00:00"
@@ -36491,7 +36503,7 @@
    "title": "Prozessingenieur (m/w/d) Hardware",
    "location": "Ulm",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Ulm/Prozessingenieur--m-w-d--Hardware_R0348907",
-   "posted": "Posted 13 Days Ago",
+   "posted": "Posted 15 Days Ago",
    "match": 2,
    "src": "site",
    "first_seen": "2026-12-03T13:46:12+00:00"
@@ -53364,7 +53376,8 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-11-25T15:58:31+00:00"
+   "first_seen": "2026-11-25T15:58:31+00:00",
+   "closed_at": "2026-12-16T23:09:15+00:00"
   },
   {
    "company": "Neura Robotics",
@@ -74312,7 +74325,7 @@
    "title": "Prüfmittelentwickler (m/w/d) LabView / Production Testbench Engineer",
    "location": "DITZINGEN SRA OME",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/DITZINGEN-SRA-OME/Prfmittelentwickler--m-w-d--LabView_R0313728",
-   "posted": "Posted 28 Days Ago",
+   "posted": "Posted 30 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-11-16T18:18:22+00:00"
@@ -111046,7 +111059,8 @@
    "match": 1,
    "first_seen": "2026-10-08T13:32:28+00:00",
    "seed": true,
-   "src": "site"
+   "src": "site",
+   "closed_at": "2026-12-16T23:09:15+00:00"
   },
   {
    "company": "Thales (Workday, Germany)",
@@ -111073,5 +111087,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-16T22:36:06+00:00"
+ "updated": "2026-12-16T23:09:15+00:00"
 }
