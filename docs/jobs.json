@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
-   "count": 0
+   "ok": true,
+   "count": 0,
+   "raw": 3
   },
   "IONOS": {
    "ok": true,
@@ -4287,7 +4287,7 @@
   "Tenstorrent": {
    "ok": true,
    "count": 3,
-   "raw": 143
+   "raw": 144
   },
   "Nebius": {
    "ok": true,
@@ -4302,7 +4302,7 @@
   "Rocket Lab": {
    "ok": true,
    "count": 0,
-   "raw": 561
+   "raw": 560
   },
   "Lightmatter": {
    "ok": true,
@@ -4322,7 +4322,7 @@
   "Fluidstack": {
    "ok": true,
    "count": 0,
-   "raw": 212
+   "raw": 211
   },
   "Saronic": {
    "ok": true,
@@ -4571,8 +4571,8 @@
   },
   "Astera Labs": {
    "ok": true,
-   "count": 1,
-   "raw": 186
+   "count": 2,
+   "raw": 187
   },
   "Black Semiconductor": {
    "ok": true,
@@ -4822,7 +4822,7 @@
   "ElevenLabs": {
    "ok": true,
    "count": 0,
-   "raw": 91
+   "raw": 90
   },
   "Krea": {
    "ok": true,
@@ -4892,7 +4892,7 @@
   "Anthropic": {
    "ok": true,
    "count": 0,
-   "raw": 719
+   "raw": 720
   },
   "Vectara": {
    "ok": true,
@@ -4907,7 +4907,7 @@
   "Elastic": {
    "ok": true,
    "count": 0,
-   "raw": 312
+   "raw": 314
   },
   "Merantix": {
    "ok": true,
@@ -26436,6 +26436,17 @@
    "closed_at": "2026-12-10T03:14:41+00:00"
   },
   {
+   "company": "Astera Labs",
+   "id": "4761671005",
+   "title": "Process Engineer – Laser Technology & Traceability",
+   "location": "Aachen, North Rhine-Westphalia, Germany",
+   "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4761671005",
+   "posted": "2026-12-16T15:18:39-05:00",
+   "match": 2,
+   "src": "site",
+   "first_seen": "2026-12-08T17:04:25+00:00"
+  },
+  {
    "company": "Isar Aerospace",
    "id": "5060140101",
    "title": "(Senior) Systems Engineer, Spectrum Engineering (m/f/d)",
@@ -26467,18 +26478,6 @@
    "match": 2,
    "src": "site",
    "first_seen": "2026-12-08T17:04:25+00:00"
-  },
-  {
-   "company": "Astera Labs",
-   "id": "4761671005",
-   "title": "Process Engineer – Laser Technology & Traceability",
-   "location": "Aachen, North Rhine-Westphalia, Germany",
-   "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4761671005",
-   "posted": "2026-12-09T06:44:31-05:00",
-   "match": 2,
-   "src": "site",
-   "first_seen": "2026-12-08T17:04:25+00:00",
-   "closed_at": "2026-12-14T17:10:56+00:00"
   },
   {
    "company": "Isar Aerospace",
@@ -111074,5 +111073,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-16T20:11:49+00:00"
+ "updated": "2026-12-16T20:36:26+00:00"
 }
