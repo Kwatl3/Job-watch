@@ -982,7 +982,7 @@
   "CERN": {
    "ok": true,
    "count": 28,
-   "raw": 84
+   "raw": 85
   },
   "Thales (Workday, Germany)": {
    "ok": false,
@@ -1107,7 +1107,7 @@
   "Hensoldt": {
    "ok": true,
    "count": 190,
-   "raw": 523
+   "raw": 521
   },
   "TKMS": {
    "ok": true,
@@ -1121,8 +1121,8 @@
   },
   "OHB": {
    "ok": true,
-   "count": 131,
-   "raw": 263
+   "count": 130,
+   "raw": 262
   },
   "Heckler & Koch": {
    "ok": true,
@@ -1272,7 +1272,7 @@
   "Leonardo": {
    "ok": true,
    "count": 11,
-   "raw": 90
+   "raw": 89
   },
   "Fincantieri": {
    "ok": true,
@@ -2596,8 +2596,8 @@
   },
   "Rud. Otto Meyer Technik": {
    "ok": true,
-   "count": 20,
-   "raw": 90
+   "count": 21,
+   "raw": 91
   },
   "Rutronik Elektronische Bauelemente": {
    "ok": true,
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
-   "count": 0
+   "ok": true,
+   "count": 0,
+   "raw": 3
   },
   "IONOS": {
    "ok": true,
@@ -4292,7 +4292,7 @@
   "Nebius": {
    "ok": true,
    "count": 14,
-   "raw": 328
+   "raw": 327
   },
   "Together AI": {
    "ok": true,
@@ -4617,7 +4617,7 @@
   "Pure Storage": {
    "ok": true,
    "count": 3,
-   "raw": 454
+   "raw": 455
   },
   "EdgeConnex": {
    "ok": true,
@@ -4852,7 +4852,7 @@
   "OpenAI": {
    "ok": true,
    "count": 0,
-   "raw": 903
+   "raw": 904
   },
   "ClickHouse": {
    "ok": true,
@@ -4867,7 +4867,7 @@
   "Celonis": {
    "ok": true,
    "count": 10,
-   "raw": 247
+   "raw": 248
   },
   "Dataiku": {
    "ok": true,
@@ -5861,6 +5861,42 @@
   }
  },
  "jobs": [
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-648341-7878-2809-S",
+   "title": "Qualitätsmanager/in Montage (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "München, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-648341-7878-2809-S",
+   "posted": "2026-12-16",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-16T13:11:04+00:00"
+  },
+  {
+   "company": "Rud. Otto Meyer Technik",
+   "id": "18041-0069440558-S",
+   "title": "Projektleiter SHK (Heizung, Sanitär) im Service (w/m/d)",
+   "employer": "Rud. Otto Meyer Technik GmbH & Co. KG, Service & FM NL Bremen/ Hannover",
+   "location": "Leipzig, Sachsen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18041-0069440558-S",
+   "posted": "2026-12-16",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-16T13:11:04+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-648339-7878-8743-S",
+   "title": "Cloud & Infrastructure Engineer (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Nürnberg, Mittelfranken, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-648339-7878-8743-S",
+   "posted": "2026-12-16",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-16T13:11:04+00:00"
+  },
   {
    "company": "RENK",
    "id": "18121-0069438063-S",
@@ -25732,6 +25768,17 @@
    "closed_at": "2026-12-10T03:14:41+00:00"
   },
   {
+   "company": "Isar Aerospace",
+   "id": "5060140101",
+   "title": "(Senior) Systems Engineer, Spectrum Engineering (m/f/d)",
+   "location": "Parsdorf, Bavaria, Germany",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5060140101",
+   "posted": "2026-12-16T08:00:53-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-08T17:04:25+00:00"
+  },
+  {
    "company": "Celonis",
    "id": "8228356003",
    "title": "Senior Digital Transformation & Process Optimisation Consultant - Public Sector",
@@ -25764,17 +25811,6 @@
    "src": "site",
    "first_seen": "2026-12-08T17:04:25+00:00",
    "closed_at": "2026-12-14T17:10:56+00:00"
-  },
-  {
-   "company": "Isar Aerospace",
-   "id": "5060140101",
-   "title": "(Senior) Systems Engineer, Spectrum Engineering (m/f/d)",
-   "location": "Parsdorf, Bavaria, Germany",
-   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5060140101",
-   "posted": "2026-12-08T10:55:06-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-12-08T17:04:25+00:00"
   },
   {
    "company": "Isar Aerospace",
@@ -32233,7 +32269,8 @@
    "posted": "2026-12-04",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-04T13:59:00+00:00"
+   "first_seen": "2026-12-04T13:59:00+00:00",
+   "closed_at": "2026-12-16T13:11:04+00:00"
   },
   {
    "company": "Vincorion",
@@ -36031,7 +36068,8 @@
    "posted": "2026-12-02",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-03T13:46:12+00:00"
+   "first_seen": "2026-12-03T13:46:12+00:00",
+   "closed_at": "2026-12-16T13:11:04+00:00"
   },
   {
    "company": "Akkodis",
@@ -91647,7 +91685,8 @@
    "posted": "2026-10-06",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-10-09T13:07:35+00:00"
+   "first_seen": "2026-10-09T13:07:35+00:00",
+   "closed_at": "2026-12-16T13:11:04+00:00"
   },
   {
    "company": "OHB",
@@ -95052,6 +95091,17 @@
    "closed_at": "2026-12-14T14:21:02+00:00"
   },
   {
+   "company": "Isar Aerospace",
+   "id": "4974646101",
+   "title": "Senior Propulsion Design Engineer - Thrust Chamber Assembly",
+   "location": "Parsdorf, Bavaria, Germany",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4974646101",
+   "posted": "2026-12-16T07:43:13-05:00",
+   "match": 2,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
    "company": "Hensoldt",
    "id": "https://jobs.hensoldt.net/job/F%C3%BCrstenfeldbruck-Systemingenieur-Elektronik-Helicopter-Crew-Solutions-%28wmd%29-82256/1356612255/",
    "title": "Systemingenieur - Elektronik Helicopter Crew Solutions (w/m/d)",
@@ -96407,17 +96457,6 @@
    "location": "Ottobrunn, Bavaria, Germany",
    "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4940749101",
    "posted": "2026-11-06T02:03:44-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
-   "company": "Isar Aerospace",
-   "id": "4974646101",
-   "title": "Thrust Chamber Assembly Engineer (m/f/d)",
-   "location": "Parsdorf, Bavaria, Germany",
-   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4974646101",
-   "posted": "2026-11-03T06:32:40-05:00",
    "match": 1,
    "src": "site",
    "first_seen": "2026-10-09T06:06:52+00:00"
@@ -110326,5 +110365,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-16T12:37:06+00:00"
+ "updated": "2026-12-16T13:11:04+00:00"
 }
