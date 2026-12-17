@@ -990,9 +990,9 @@
    "count": 30
   },
   "ESA": {
-   "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.esa.int', port=443): Max retries exceeded with url: /search/?q=&startrow=0&sortColumn=referencedate&sortDirection=desc (Caused by ConnectTimeoutError(<HT",
-   "count": 22
+   "ok": true,
+   "count": 22,
+   "raw": 32
   },
   "EUMETSAT": {
    "ok": true,
@@ -4852,7 +4852,7 @@
   "OpenAI": {
    "ok": true,
    "count": 0,
-   "raw": 899
+   "raw": 898
   },
   "ClickHouse": {
    "ok": true,
@@ -4887,7 +4887,7 @@
   "Databricks": {
    "ok": true,
    "count": 3,
-   "raw": 775
+   "raw": 773
   },
   "Anthropic": {
    "ok": true,
@@ -86478,10 +86478,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892971002",
+   "id": "8892965002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Remote - Germany",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
+   "location": "Amsterdam, Netherlands",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
    "posted": "2026-12-15T19:05:11-05:00",
    "match": 2,
    "src": "site",
@@ -86489,10 +86489,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892965002",
+   "id": "8892971002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Amsterdam, Netherlands",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
+   "location": "Remote - Germany",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
    "posted": "2026-12-15T19:05:11-05:00",
    "match": 2,
    "src": "site",
@@ -111289,5 +111289,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-17T05:13:22+00:00"
+ "updated": "2026-12-17T05:36:35+00:00"
 }
