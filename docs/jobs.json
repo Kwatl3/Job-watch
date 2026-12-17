@@ -990,9 +990,9 @@
    "count": 30
   },
   "ESA": {
-   "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.esa.int', port=443): Max retries exceeded with url: /search/?q=&startrow=0&sortColumn=referencedate&sortDirection=desc (Caused by ConnectTimeoutError(<HT",
-   "count": 22
+   "ok": true,
+   "count": 22,
+   "raw": 33
   },
   "EUMETSAT": {
    "ok": true,
@@ -1092,7 +1092,7 @@
   "MTU Aero Engines": {
    "ok": true,
    "count": 2,
-   "raw": 71
+   "raw": 72
   },
   "Diehl": {
    "ok": false,
@@ -1101,8 +1101,8 @@
   },
   "Rohde & Schwarz": {
    "ok": true,
-   "count": 46,
-   "raw": 103
+   "count": 47,
+   "raw": 104
   },
   "Hensoldt": {
    "ok": true,
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": true,
-   "count": 0,
-   "raw": 3
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "count": 0
   },
   "IONOS": {
    "ok": true,
@@ -4162,7 +4162,7 @@
   "Formlabs": {
    "ok": true,
    "count": 2,
-   "raw": 278
+   "raw": 275
   },
   "Carbon": {
    "ok": false,
@@ -4327,7 +4327,7 @@
   "Saronic": {
    "ok": true,
    "count": 0,
-   "raw": 318
+   "raw": 319
   },
   "Siemens Energy": {
    "ok": true,
@@ -4857,7 +4857,7 @@
   "ClickHouse": {
    "ok": true,
    "count": 4,
-   "raw": 207
+   "raw": 208
   },
   "Parloa": {
    "ok": false,
@@ -4892,7 +4892,7 @@
   "Anthropic": {
    "ok": true,
    "count": 0,
-   "raw": 719
+   "raw": 720
   },
   "Vectara": {
    "ok": true,
@@ -5861,6 +5861,29 @@
   }
  },
  "jobs": [
+  {
+   "company": "Rohde & Schwarz",
+   "id": "10001-1004176355-S",
+   "title": "Fertigungstechnologe Elektronikfertigung (m/w/d)",
+   "employer": "Rohde & Schwarz Messgerätebau GmbH",
+   "location": "Memmingen, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004176355-S",
+   "posted": "2026-12-17",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-17T14:36:58+00:00"
+  },
+  {
+   "company": "CERN",
+   "id": "744000167687871",
+   "title": "Cooling System Research Engineer (EP-DT-DC-2026-272-GRAE)",
+   "location": "Geneva, CH",
+   "url": "https://jobs.smartrecruiters.com/CERN/744000167687871",
+   "posted": "2026-12-17",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-17T14:36:58+00:00"
+  },
   {
    "company": "Akkodis",
    "id": "12634-BB-648401-7878-3230-S",
@@ -23864,10 +23887,10 @@
   },
   {
    "company": "Hensoldt",
-   "id": "https://jobs.hensoldt.net/job/Ulm-Systemingenieur-Radar-%28wmd%29-89077/1379386855/",
+   "id": "https://jobs.hensoldt.net/job/Ulm-Systemingenieur-Radar-%28wmd%29-89077/1379383055/",
    "title": "Systemingenieur Radar (w/m/d)",
    "location": "Ulm, DE, 89077",
-   "url": "https://jobs.hensoldt.net/job/Ulm-Systemingenieur-Radar-%28wmd%29-89077/1379386855/",
+   "url": "https://jobs.hensoldt.net/job/Ulm-Systemingenieur-Radar-%28wmd%29-89077/1379383055/",
    "posted": "2026-12-02",
    "match": 1,
    "src": "site",
@@ -23875,10 +23898,10 @@
   },
   {
    "company": "Hensoldt",
-   "id": "https://jobs.hensoldt.net/job/Ulm-Systemingenieur-Radar-%28wmd%29-89077/1379383055/",
+   "id": "https://jobs.hensoldt.net/job/Ulm-Systemingenieur-Radar-%28wmd%29-89077/1379386855/",
    "title": "Systemingenieur Radar (w/m/d)",
    "location": "Ulm, DE, 89077",
-   "url": "https://jobs.hensoldt.net/job/Ulm-Systemingenieur-Radar-%28wmd%29-89077/1379383055/",
+   "url": "https://jobs.hensoldt.net/job/Ulm-Systemingenieur-Radar-%28wmd%29-89077/1379386855/",
    "posted": "2026-12-02",
    "match": 1,
    "src": "site",
@@ -33580,7 +33603,8 @@
    "posted": "2026-12-04",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-12-04T17:51:52+00:00"
+   "first_seen": "2026-12-04T17:51:52+00:00",
+   "closed_at": "2026-12-17T14:36:58+00:00"
   },
   {
    "company": "Akkodis",
@@ -77061,18 +77085,6 @@
    "first_seen": "2026-11-11T16:02:43+00:00"
   },
   {
-   "company": "ESA",
-   "id": "https://jobs.esa.int/job/Noordwijk-System-Security-Engineer-%28multiple-positions%29/1415676433/",
-   "title": "System Security Engineer (multiple positions)",
-   "location": "Noordwijk, NL",
-   "url": "https://jobs.esa.int/job/Noordwijk-System-Security-Engineer-%28multiple-positions%29/1415676433/",
-   "posted": "",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-11-11T16:02:43+00:00",
-   "closed_at": "2026-12-03T13:46:12+00:00"
-  },
-  {
    "company": "Nikon SLM Solutions",
    "id": "https://hr.slm-solutions.com/System-Engineer-mfd-eng-j1769.html",
    "title": "System Engineer (m/f/d)",
@@ -77082,18 +77094,6 @@
    "match": 1,
    "src": "site",
    "first_seen": "2026-11-11T16:02:43+00:00"
-  },
-  {
-   "company": "ESA",
-   "id": "https://jobs.esa.int/job/Noordwijk-Electric-Propulsion-Engineer/1456370933/",
-   "title": "Electric Propulsion Engineer",
-   "location": "Noordwijk, NL",
-   "url": "https://jobs.esa.int/job/Noordwijk-Electric-Propulsion-Engineer/1456370933/",
-   "posted": "",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-11-11T16:02:43+00:00",
-   "closed_at": "2026-12-03T13:46:12+00:00"
   },
   {
    "company": "RENK",
@@ -85687,10 +85687,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892971002",
+   "id": "8892965002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Remote - Germany",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
+   "location": "Amsterdam, Netherlands",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
    "posted": "2026-12-15T19:05:11-05:00",
    "match": 2,
    "src": "site",
@@ -85698,10 +85698,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892965002",
+   "id": "8892971002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Amsterdam, Netherlands",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
+   "location": "Remote - Germany",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
    "posted": "2026-12-15T19:05:11-05:00",
    "match": 2,
    "src": "site",
@@ -95155,22 +95155,22 @@
   },
   {
    "company": "Helsing",
-   "id": "4972255101",
-   "title": "Simulation Engineer - Space",
+   "id": "4972262101",
+   "title": "Systems Engineer - Space",
    "location": "Munich - Berlin",
-   "url": "https://helsing.ai/jobs/4972255101?gh_jid=4972255101",
-   "posted": "2026-12-17T09:01:04-05:00",
+   "url": "https://helsing.ai/jobs/4972262101?gh_jid=4972262101",
+   "posted": "2026-12-17T09:12:21-05:00",
    "match": 1,
    "src": "site",
    "first_seen": "2026-10-09T06:06:52+00:00"
   },
   {
    "company": "Helsing",
-   "id": "4972262101",
-   "title": "Systems Engineer - Space",
+   "id": "4972255101",
+   "title": "Simulation Engineer - Space",
    "location": "Munich - Berlin",
-   "url": "https://helsing.ai/jobs/4972262101?gh_jid=4972262101",
-   "posted": "2026-12-17T08:56:15-05:00",
+   "url": "https://helsing.ai/jobs/4972255101?gh_jid=4972255101",
+   "posted": "2026-12-17T09:01:04-05:00",
    "match": 1,
    "src": "site",
    "first_seen": "2026-10-09T06:06:52+00:00"
@@ -110145,5 +110145,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-17T14:12:54+00:00"
+ "updated": "2026-12-17T14:36:58+00:00"
 }
