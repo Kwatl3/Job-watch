@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": true,
-   "count": 0,
-   "raw": 3
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "count": 0
   },
   "IONOS": {
    "ok": true,
@@ -4302,7 +4302,7 @@
   "Rocket Lab": {
    "ok": true,
    "count": 0,
-   "raw": 567
+   "raw": 566
   },
   "Lightmatter": {
    "ok": true,
@@ -4617,7 +4617,7 @@
   "Pure Storage": {
    "ok": true,
    "count": 3,
-   "raw": 470
+   "raw": 469
   },
   "EdgeConnex": {
    "ok": true,
@@ -4822,7 +4822,7 @@
   "ElevenLabs": {
    "ok": true,
    "count": 0,
-   "raw": 90
+   "raw": 91
   },
   "Krea": {
    "ok": true,
@@ -4847,7 +4847,7 @@
   "Wayve": {
    "ok": true,
    "count": 0,
-   "raw": 139
+   "raw": 138
   },
   "OpenAI": {
    "ok": true,
@@ -4882,7 +4882,7 @@
   "Scale AI": {
    "ok": true,
    "count": 0,
-   "raw": 160
+   "raw": 161
   },
   "Databricks": {
    "ok": true,
@@ -110389,5 +110389,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-17T17:36:17+00:00"
+ "updated": "2026-12-17T18:12:17+00:00"
 }
