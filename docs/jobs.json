@@ -1107,7 +1107,7 @@
   "Hensoldt": {
    "ok": true,
    "count": 199,
-   "raw": 525
+   "raw": 524
   },
   "TKMS": {
    "ok": true,
@@ -1117,7 +1117,7 @@
   "RENK": {
    "ok": true,
    "count": 27,
-   "raw": 55
+   "raw": 54
   },
   "OHB": {
    "ok": true,
@@ -1272,7 +1272,7 @@
   "Leonardo": {
    "ok": true,
    "count": 11,
-   "raw": 87
+   "raw": 86
   },
   "Fincantieri": {
    "ok": true,
@@ -1436,7 +1436,7 @@
   },
   "Akkodis": {
    "ok": true,
-   "count": 143,
+   "count": 144,
    "raw": 300
   },
   "ALB Fils Klinikum": {
@@ -3611,8 +3611,8 @@
   },
   "Lufthansa Technik": {
    "ok": true,
-   "count": 6,
-   "raw": 14
+   "count": 8,
+   "raw": 16
   },
   "Premium Aerotec": {
    "ok": true,
@@ -3842,7 +3842,7 @@
   "Helsing": {
    "ok": true,
    "count": 54,
-   "raw": 157
+   "raw": 156
   },
   "Stark Defence": {
    "ok": false,
@@ -3931,7 +3931,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
+   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
    "count": 6
   },
   "Cerebras": {
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": true,
-   "count": 0,
-   "raw": 3
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "count": 0
   },
   "IONOS": {
    "ok": true,
@@ -4292,7 +4292,7 @@
   "Nebius": {
    "ok": true,
    "count": 14,
-   "raw": 328
+   "raw": 324
   },
   "Together AI": {
    "ok": true,
@@ -4817,7 +4817,7 @@
   "Synthesia": {
    "ok": true,
    "count": 0,
-   "raw": 16
+   "raw": 15
   },
   "ElevenLabs": {
    "ok": true,
@@ -4852,7 +4852,7 @@
   "OpenAI": {
    "ok": true,
    "count": 0,
-   "raw": 898
+   "raw": 897
   },
   "ClickHouse": {
    "ok": true,
@@ -4882,7 +4882,7 @@
   "Scale AI": {
    "ok": true,
    "count": 0,
-   "raw": 162
+   "raw": 161
   },
   "Databricks": {
    "ok": true,
@@ -4892,7 +4892,7 @@
   "Anthropic": {
    "ok": true,
    "count": 0,
-   "raw": 719
+   "raw": 718
   },
   "Vectara": {
    "ok": true,
@@ -5701,8 +5701,8 @@
   },
   "Lufthansa Technik (Hamburg)": {
    "ok": true,
-   "count": 5,
-   "raw": 13
+   "count": 7,
+   "raw": 15
   },
   "Premium Aerotec (Varel/Bremen)": {
    "ok": true,
@@ -5861,6 +5861,78 @@
   }
  },
  "jobs": [
+  {
+   "company": "Lufthansa Technik",
+   "id": "10001-1004174458-S",
+   "title": "Zerspanungsmechaniker/in",
+   "employer": "Lufthansa Technik Intercoat GmbH",
+   "location": "Kaltenkirchen, Holstein, Schleswig Holstein",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004174458-S",
+   "posted": "2026-12-17",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-17T12:14:32+00:00"
+  },
+  {
+   "company": "Lufthansa Technik (Hamburg)",
+   "id": "10001-1004174458-S",
+   "title": "Zerspanungsmechaniker/in",
+   "employer": "Lufthansa Technik Intercoat GmbH",
+   "location": "Kaltenkirchen, Holstein, Schleswig Holstein",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004174458-S",
+   "posted": "2026-12-17",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-17T12:14:32+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-648393-7878-9514-S",
+   "title": "Systemintegratjons-, Applikations & Valdierungsingenieur:in für ADAS-Systeme (m/d/w)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Stuttgart, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-648393-7878-9514-S",
+   "posted": "2026-12-17",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-17T12:14:32+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-648395-7878-3300-S",
+   "title": "Senior Konstrukteur im Sondermaschinenbau (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Jena, Thueringen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-648395-7878-3300-S",
+   "posted": "2026-12-17",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-17T12:14:32+00:00"
+  },
+  {
+   "company": "Lufthansa Technik",
+   "id": "10001-1004174598-S",
+   "title": "Quality Control & Certifying Staff (m/w/d)",
+   "employer": "Lufthansa Technik Intercoat GmbH",
+   "location": "Kaltenkirchen, Holstein, Schleswig Holstein",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004174598-S",
+   "posted": "2026-12-17",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-17T12:14:32+00:00"
+  },
+  {
+   "company": "Lufthansa Technik (Hamburg)",
+   "id": "10001-1004174598-S",
+   "title": "Quality Control & Certifying Staff (m/w/d)",
+   "employer": "Lufthansa Technik Intercoat GmbH",
+   "location": "Kaltenkirchen, Holstein, Schleswig Holstein",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004174598-S",
+   "posted": "2026-12-17",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-17T12:14:32+00:00"
+  },
   {
    "company": "OHB",
    "id": "9172",
@@ -27598,7 +27670,8 @@
    "posted": "2026-12-08",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-08T17:04:25+00:00"
+   "first_seen": "2026-12-08T17:04:25+00:00",
+   "closed_at": "2026-12-17T12:14:32+00:00"
   },
   {
    "company": "Akkodis",
@@ -33651,7 +33724,7 @@
   {
    "company": "Vincorion",
    "id": "20367-nx6t6dl90h-S",
-   "title": "Konstrukteur / Konstruktionsingenieur (all genders) – Maschine...",
+   "title": "Konstrukteur:in / Konstruktionsingenieur (all genders) – Masch...",
    "employer": "VINCORION Advanced Systems GmbHWedel",
    "location": "Essen, Ruhr, Nordrhein Westfalen",
    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20367-nx6t6dl90h-S",
@@ -112013,5 +112086,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-17T11:36:43+00:00"
+ "updated": "2026-12-17T12:14:32+00:00"
 }
