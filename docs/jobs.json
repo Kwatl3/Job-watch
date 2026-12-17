@@ -992,7 +992,7 @@
   "ESA": {
    "ok": true,
    "count": 22,
-   "raw": 33
+   "raw": 34
   },
   "EUMETSAT": {
    "ok": true,
@@ -1121,7 +1121,7 @@
   },
   "OHB": {
    "ok": true,
-   "count": 131,
+   "count": 132,
    "raw": 258
   },
   "Heckler & Koch": {
@@ -3697,7 +3697,7 @@
   "Daher": {
    "ok": true,
    "count": 0,
-   "raw": 30
+   "raw": 29
   },
   "Latecoere": {
    "ok": true,
@@ -3931,7 +3931,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
+   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
    "count": 6
   },
   "Cerebras": {
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": true,
-   "count": 0,
-   "raw": 3
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "count": 0
   },
   "IONOS": {
    "ok": true,
@@ -4292,7 +4292,7 @@
   "Nebius": {
    "ok": true,
    "count": 14,
-   "raw": 323
+   "raw": 321
   },
   "Together AI": {
    "ok": true,
@@ -4597,7 +4597,7 @@
   "Vast Data": {
    "ok": true,
    "count": 0,
-   "raw": 205
+   "raw": 204
   },
   "Vantage Data Centers": {
    "ok": true,
@@ -4802,7 +4802,7 @@
   "Axelera AI": {
    "ok": true,
    "count": 2,
-   "raw": 27
+   "raw": 26
   },
   "Lumai": {
    "ok": true,
@@ -4822,7 +4822,7 @@
   "ElevenLabs": {
    "ok": true,
    "count": 0,
-   "raw": 89
+   "raw": 90
   },
   "Krea": {
    "ok": true,
@@ -4857,7 +4857,7 @@
   "ClickHouse": {
    "ok": true,
    "count": 4,
-   "raw": 208
+   "raw": 209
   },
   "Parloa": {
    "ok": false,
@@ -4867,7 +4867,7 @@
   "Celonis": {
    "ok": true,
    "count": 10,
-   "raw": 251
+   "raw": 252
   },
   "Dataiku": {
    "ok": true,
@@ -4887,7 +4887,7 @@
   "Databricks": {
    "ok": true,
    "count": 3,
-   "raw": 778
+   "raw": 773
   },
   "Anthropic": {
    "ok": true,
@@ -4907,7 +4907,7 @@
   "Elastic": {
    "ok": true,
    "count": 0,
-   "raw": 310
+   "raw": 311
   },
   "Merantix": {
    "ok": true,
@@ -4922,7 +4922,7 @@
   "Alice & Bob": {
    "ok": true,
    "count": 0,
-   "raw": 37
+   "raw": 36
   },
   "Scaleway": {
    "ok": true,
@@ -5746,8 +5746,8 @@
   },
   "OHB (Bremen)": {
    "ok": true,
-   "count": 50,
-   "raw": 95
+   "count": 51,
+   "raw": 96
   },
   "ArianeGroup (Bremen/Ottobrunn)": {
    "ok": true,
@@ -5861,6 +5861,29 @@
   }
  },
  "jobs": [
+  {
+   "company": "OHB",
+   "id": "9225",
+   "title": "Systemingenieur:in (m/w/d) RF Space to Ground für Satellitenkommunikationssysteme",
+   "location": "Bremen, DE",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9225?c=career-ohb",
+   "posted": "2026-12-17",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-17T16:12:40+00:00"
+  },
+  {
+   "company": "OHB (Bremen)",
+   "id": "18777-990657818-S",
+   "title": "Systemingenieur:in (m/w/d) FDIR für Satellitenkommunikationssysteme",
+   "employer": "OHB-System AG",
+   "location": "Bremen, Bremen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18777-990657818-S",
+   "posted": "2026-12-17",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-17T16:12:40+00:00"
+  },
   {
    "company": "OHB (Bremen)",
    "id": "18777-990653469-S",
@@ -110193,5 +110216,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-17T15:37:09+00:00"
+ "updated": "2026-12-17T16:12:40+00:00"
 }
