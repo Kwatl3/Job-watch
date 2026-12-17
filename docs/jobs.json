@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": true,
-   "count": 0,
-   "raw": 3
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "count": 0
   },
   "IONOS": {
    "ok": true,
@@ -4887,7 +4887,7 @@
   "Databricks": {
    "ok": true,
    "count": 3,
-   "raw": 778
+   "raw": 777
   },
   "Anthropic": {
    "ok": true,
@@ -111289,5 +111289,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-17T03:37:11+00:00"
+ "updated": "2026-12-17T04:13:22+00:00"
 }
