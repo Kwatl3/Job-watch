@@ -1101,13 +1101,13 @@
   },
   "Rohde & Schwarz": {
    "ok": true,
-   "count": 45,
-   "raw": 99
+   "count": 46,
+   "raw": 100
   },
   "Hensoldt": {
    "ok": true,
-   "count": 197,
-   "raw": 521
+   "count": 198,
+   "raw": 522
   },
   "TKMS": {
    "ok": true,
@@ -1121,8 +1121,8 @@
   },
   "OHB": {
    "ok": true,
-   "count": 131,
-   "raw": 260
+   "count": 132,
+   "raw": 261
   },
   "Heckler & Koch": {
    "ok": true,
@@ -3627,7 +3627,7 @@
   "Liebherr-Aerospace": {
    "ok": true,
    "count": 38,
-   "raw": 63
+   "raw": 64
   },
   "Collins Aerospace": {
    "ok": true,
@@ -3842,7 +3842,7 @@
   "Helsing": {
    "ok": true,
    "count": 54,
-   "raw": 156
+   "raw": 155
   },
   "Stark Defence": {
    "ok": false,
@@ -3872,7 +3872,7 @@
   "The Exploration Company": {
    "ok": true,
    "count": 70,
-   "raw": 123
+   "raw": 122
   },
   "Autoflug": {
    "ok": true,
@@ -3891,8 +3891,8 @@
   },
   "Dornier": {
    "ok": true,
-   "count": 1,
-   "raw": 10
+   "count": 2,
+   "raw": 13
   },
   "Diamond Aircraft": {
    "ok": true,
@@ -3931,7 +3931,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
+   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
    "count": 6
   },
   "Cerebras": {
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": true,
-   "count": 0,
-   "raw": 3
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "count": 0
   },
   "IONOS": {
    "ok": true,
@@ -4877,7 +4877,7 @@
   "Graphcore": {
    "ok": true,
    "count": 0,
-   "raw": 130
+   "raw": 131
   },
   "Scale AI": {
    "ok": true,
@@ -5861,6 +5861,41 @@
   }
  },
  "jobs": [
+  {
+   "company": "OHB",
+   "id": "8841",
+   "title": "Systems Engineer für Simulation & Szenengenerierung (m/w/d)",
+   "location": "Bremen, DE",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8841?c=career-ohb",
+   "posted": "2026-12-17",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-17T13:36:12+00:00"
+  },
+  {
+   "company": "Rohde & Schwarz",
+   "id": "10001-1004175650-S",
+   "title": "Mitarbeiter Qualitätsmanagement Baugruppenfertigung - Luftfahrt (m/w/d)",
+   "employer": "Rohde & Schwarz Messgerätebau GmbH",
+   "location": "Memmingen, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004175650-S",
+   "posted": "2026-12-17",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-17T13:36:12+00:00"
+  },
+  {
+   "company": "Dornier",
+   "id": "13635-7d37f749_JB5324858-S",
+   "title": "Airworthiness Engineer (m/f/d) (m/w/d)",
+   "employer": "Dornier Seawings GmbH",
+   "location": "Weßling, Oberbayern, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-7d37f749_JB5324858-S",
+   "posted": "2026-12-17",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-17T13:36:12+00:00"
+  },
   {
    "company": "Dekra",
    "id": "11119-5031354627-S",
@@ -54443,8 +54478,7 @@
    "posted": "2026-12-16",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-11-25T05:21:32+00:00",
-   "closed_at": "2026-12-17T13:12:51+00:00"
+   "first_seen": "2026-11-25T05:21:32+00:00"
   },
   {
    "company": "Jenoptik",
@@ -57454,6 +57488,17 @@
    "title": "Projektleiter Integrationsmanagement (w/m/d)",
    "location": "Oberkochen, DE, 73447 • Ulm, DE, 89077",
    "url": "https://jobs.hensoldt.net/job/Ulm-Projektleiter-Integrationsmanagement-%28wmd%29-89077/1373484955/",
+   "posted": "2026-12-17",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-11-22T19:38:54+00:00"
+  },
+  {
+   "company": "OHB",
+   "id": "7454",
+   "title": "(Lead) Systemarchitekt:in Satellite Missions (m/w/d)",
+   "location": "Bremen, DE, Salem",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/7454?c=career-ohb",
    "posted": "2026-12-17",
    "match": 1,
    "src": "site",
@@ -63486,17 +63531,6 @@
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00",
    "seed": true
-  },
-  {
-   "company": "OHB",
-   "id": "7454",
-   "title": "(Lead) Systemarchitekt:in Satellite Missions (m/w/d)",
-   "location": "Bremen, DE, Salem",
-   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/7454?c=career-ohb",
-   "posted": "2026-10-09",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
    "company": "Airbus Defence and Space Friedrichshafen",
@@ -86306,10 +86340,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892965002",
+   "id": "8892971002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Amsterdam, Netherlands",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
+   "location": "Remote - Germany",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
    "posted": "2026-12-15T19:05:11-05:00",
    "match": 2,
    "src": "site",
@@ -86317,10 +86351,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892971002",
+   "id": "8892965002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Remote - Germany",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
+   "location": "Amsterdam, Netherlands",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
    "posted": "2026-12-15T19:05:11-05:00",
    "match": 2,
    "src": "site",
@@ -86628,7 +86662,7 @@
    "title": "Systems Engineer für System-of-Systems-Simulation (m/w/d)",
    "location": "Bremen, DE",
    "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8843?c=career-ohb",
-   "posted": "2026-11-17",
+   "posted": "2026-12-17",
    "match": 1,
    "src": "site",
    "first_seen": "2026-10-15T10:15:42+00:00"
@@ -110830,5 +110864,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-17T13:12:51+00:00"
+ "updated": "2026-12-17T13:36:12+00:00"
 }
