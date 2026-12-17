@@ -1122,7 +1122,7 @@
   "OHB": {
    "ok": true,
    "count": 131,
-   "raw": 259
+   "raw": 258
   },
   "Heckler & Koch": {
    "ok": true,
@@ -3931,7 +3931,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
    "count": 6
   },
   "Cerebras": {
@@ -3947,7 +3947,7 @@
   "CoreWeave": {
    "ok": true,
    "count": 0,
-   "raw": 329
+   "raw": 330
   },
   "Infineon Technologies": {
    "ok": true,
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
-   "count": 0
+   "ok": true,
+   "count": 0,
+   "raw": 3
   },
   "IONOS": {
    "ok": true,
@@ -4302,7 +4302,7 @@
   "Rocket Lab": {
    "ok": true,
    "count": 0,
-   "raw": 567
+   "raw": 569
   },
   "Lightmatter": {
    "ok": true,
@@ -4822,7 +4822,7 @@
   "ElevenLabs": {
    "ok": true,
    "count": 0,
-   "raw": 90
+   "raw": 89
   },
   "Krea": {
    "ok": true,
@@ -4852,7 +4852,7 @@
   "OpenAI": {
    "ok": true,
    "count": 0,
-   "raw": 895
+   "raw": 894
   },
   "ClickHouse": {
    "ok": true,
@@ -4907,7 +4907,7 @@
   "Elastic": {
    "ok": true,
    "count": 0,
-   "raw": 309
+   "raw": 310
   },
   "Merantix": {
    "ok": true,
@@ -4937,7 +4937,7 @@
   "Agile Robots": {
    "ok": true,
    "count": 2,
-   "raw": 72
+   "raw": 71
   },
   "Mercedes-Benz (Stuttgart region)": {
    "ok": true,
@@ -110193,5 +110193,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-17T15:11:16+00:00"
+ "updated": "2026-12-17T15:37:09+00:00"
 }
