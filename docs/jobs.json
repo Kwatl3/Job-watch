@@ -981,8 +981,8 @@
  "companies": {
   "CERN": {
    "ok": true,
-   "count": 30,
-   "raw": 89
+   "count": 31,
+   "raw": 90
   },
   "Thales (Workday, Germany)": {
    "ok": false,
@@ -1101,13 +1101,13 @@
   },
   "Rohde & Schwarz": {
    "ok": true,
-   "count": 47,
-   "raw": 104
+   "count": 48,
+   "raw": 105
   },
   "Hensoldt": {
    "ok": true,
-   "count": 198,
-   "raw": 522
+   "count": 197,
+   "raw": 521
   },
   "TKMS": {
    "ok": true,
@@ -1122,7 +1122,7 @@
   "OHB": {
    "ok": true,
    "count": 131,
-   "raw": 260
+   "raw": 259
   },
   "Heckler & Koch": {
    "ok": true,
@@ -1436,7 +1436,7 @@
   },
   "Akkodis": {
    "ok": true,
-   "count": 141,
+   "count": 142,
    "raw": 300
   },
   "ALB Fils Klinikum": {
@@ -3862,7 +3862,7 @@
   "Isar Aerospace": {
    "ok": true,
    "count": 70,
-   "raw": 155
+   "raw": 157
   },
   "Rocket Factory Augsburg": {
    "ok": true,
@@ -4292,7 +4292,7 @@
   "Nebius": {
    "ok": true,
    "count": 14,
-   "raw": 324
+   "raw": 323
   },
   "Together AI": {
    "ok": true,
@@ -4327,7 +4327,7 @@
   "Saronic": {
    "ok": true,
    "count": 0,
-   "raw": 319
+   "raw": 321
   },
   "Siemens Energy": {
    "ok": true,
@@ -4617,7 +4617,7 @@
   "Pure Storage": {
    "ok": true,
    "count": 3,
-   "raw": 470
+   "raw": 471
   },
   "EdgeConnex": {
    "ok": true,
@@ -4812,7 +4812,7 @@
   "Twenty": {
    "ok": true,
    "count": 0,
-   "raw": 39
+   "raw": 37
   },
   "Synthesia": {
    "ok": true,
@@ -4867,7 +4867,7 @@
   "Celonis": {
    "ok": true,
    "count": 10,
-   "raw": 253
+   "raw": 251
   },
   "Dataiku": {
    "ok": true,
@@ -4887,7 +4887,7 @@
   "Databricks": {
    "ok": true,
    "count": 3,
-   "raw": 776
+   "raw": 778
   },
   "Anthropic": {
    "ok": true,
@@ -4932,12 +4932,12 @@
   "Neura Robotics": {
    "ok": true,
    "count": 7,
-   "raw": 216
+   "raw": 217
   },
   "Agile Robots": {
    "ok": true,
    "count": 2,
-   "raw": 71
+   "raw": 72
   },
   "Mercedes-Benz (Stuttgart region)": {
    "ok": true,
@@ -5746,8 +5746,8 @@
   },
   "OHB (Bremen)": {
    "ok": true,
-   "count": 49,
-   "raw": 94
+   "count": 50,
+   "raw": 95
   },
   "ArianeGroup (Bremen/Ottobrunn)": {
    "ok": true,
@@ -5861,6 +5861,53 @@
   }
  },
  "jobs": [
+  {
+   "company": "OHB (Bremen)",
+   "id": "18777-990653469-S",
+   "title": "Systemingenieur:in (m/w/d) Con-Ops für Satellitenkommunikationssysteme",
+   "employer": "OHB-System AG",
+   "location": "Bremen, Bremen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18777-990653469-S",
+   "posted": "2026-12-17",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-17T15:11:16+00:00"
+  },
+  {
+   "company": "Rohde & Schwarz",
+   "id": "10001-1004176425-S",
+   "title": "Produktionsleiter Endfertigung - Operational Excellence & Transformation (m/w/d)",
+   "employer": "Rohde & Schwarz Messgerätebau GmbH",
+   "location": "Memmingen, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004176425-S",
+   "posted": "2026-12-17",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-17T15:11:16+00:00"
+  },
+  {
+   "company": "CERN",
+   "id": "744000167688736",
+   "title": "Junior Automation & Controls Engineer (SY-EPC-CCS-2026-285-GRAE)",
+   "location": "Geneva, CH",
+   "url": "https://jobs.smartrecruiters.com/CERN/744000167688736",
+   "posted": "2026-12-17",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-17T15:11:16+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-648404-7878-5117-S",
+   "title": "AIT Operator / Mechaniker (m/w/d) - Raumfahrt",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "München, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-648404-7878-5117-S",
+   "posted": "2026-12-17",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-17T15:11:16+00:00"
+  },
   {
    "company": "Rohde & Schwarz",
    "id": "10001-1004176355-S",
@@ -95907,7 +95954,8 @@
    "posted": "2026-12-06",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
+   "first_seen": "2026-10-09T06:06:52+00:00",
+   "closed_at": "2026-12-17T15:11:16+00:00"
   },
   {
    "company": "Hensoldt",
@@ -110145,5 +110193,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-17T14:36:58+00:00"
+ "updated": "2026-12-17T15:11:16+00:00"
 }
