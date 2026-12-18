@@ -990,9 +990,9 @@
    "count": 30
   },
   "ESA": {
-   "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.esa.int', port=443): Max retries exceeded with url: /search/?q=&startrow=0&sortColumn=referencedate&sortDirection=desc (Caused by ConnectTimeoutError(<HT",
-   "count": 22
+   "ok": true,
+   "count": 24,
+   "raw": 36
   },
   "EUMETSAT": {
    "ok": true,
@@ -3777,7 +3777,7 @@
   "Lürssen": {
    "ok": true,
    "count": 21,
-   "raw": 51
+   "raw": 52
   },
   "Rheinmetall Landsysteme": {
    "ok": true,
@@ -4292,7 +4292,7 @@
   "Nebius": {
    "ok": true,
    "count": 14,
-   "raw": 318
+   "raw": 317
   },
   "Together AI": {
    "ok": true,
@@ -4767,7 +4767,7 @@
   "Black Forest Labs": {
    "ok": true,
    "count": 0,
-   "raw": 14
+   "raw": 15
   },
   "Knowunity": {
    "ok": true,
@@ -4892,7 +4892,7 @@
   "Anthropic": {
    "ok": true,
    "count": 0,
-   "raw": 720
+   "raw": 719
   },
   "Vectara": {
    "ok": true,
@@ -5671,8 +5671,8 @@
   },
   "Airbus (Hamburg)": {
    "ok": true,
-   "count": 21,
-   "raw": 39
+   "count": 20,
+   "raw": 37
   },
   "Airbus (Bremen)": {
    "ok": true,
@@ -5861,6 +5861,28 @@
   }
  },
  "jobs": [
+  {
+   "company": "ESA",
+   "id": "https://jobs.esa.int/job/Noordwijk-Electric-Propulsion-Engineer/1456370933/",
+   "title": "Electric Propulsion Engineer",
+   "location": "Noordwijk, NL",
+   "url": "https://jobs.esa.int/job/Noordwijk-Electric-Propulsion-Engineer/1456370933/",
+   "posted": "",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-18T10:36:17+00:00"
+  },
+  {
+   "company": "ESA",
+   "id": "https://jobs.esa.int/job/Noordwijk-ERS-EO-IODIOV-Project-Manager/1467627933/",
+   "title": "ERS-EO IOD/IOV Project Manager",
+   "location": "Noordwijk, NL",
+   "url": "https://jobs.esa.int/job/Noordwijk-ERS-EO-IODIOV-Project-Manager/1467627933/",
+   "posted": "",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-18T10:36:17+00:00"
+  },
   {
    "company": "Akkodis",
    "id": "12634-BB-643488-7878-6607-S",
@@ -36009,10 +36031,10 @@
   },
   {
    "company": "ESA",
-   "id": "https://jobs.esa.int/job/Noordwijk-Optoelectronics-Engineer/1463524233/",
+   "id": "https://jobs.esa.int/job/Noordwijk-Optoelectronics-Engineer/1463522333/",
    "title": "Optoelectronics Engineer",
    "location": "Noordwijk, NL",
-   "url": "https://jobs.esa.int/job/Noordwijk-Optoelectronics-Engineer/1463524233/",
+   "url": "https://jobs.esa.int/job/Noordwijk-Optoelectronics-Engineer/1463522333/",
    "posted": "",
    "match": 1,
    "src": "site",
@@ -36020,10 +36042,10 @@
   },
   {
    "company": "ESA",
-   "id": "https://jobs.esa.int/job/Noordwijk-Optoelectronics-Engineer/1463522333/",
+   "id": "https://jobs.esa.int/job/Noordwijk-Optoelectronics-Engineer/1463524233/",
    "title": "Optoelectronics Engineer",
    "location": "Noordwijk, NL",
-   "url": "https://jobs.esa.int/job/Noordwijk-Optoelectronics-Engineer/1463522333/",
+   "url": "https://jobs.esa.int/job/Noordwijk-Optoelectronics-Engineer/1463524233/",
    "posted": "",
    "match": 1,
    "src": "site",
@@ -60595,7 +60617,8 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true
+   "seed": true,
+   "closed_at": "2026-12-18T10:36:17+00:00"
   },
   {
    "company": "MTU Aero Engines (Munich)",
@@ -87385,10 +87408,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892965002",
+   "id": "8892971002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Amsterdam, Netherlands",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
+   "location": "Remote - Germany",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
    "posted": "2026-12-15T19:05:11-05:00",
    "match": 2,
    "src": "site",
@@ -87396,10 +87419,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892971002",
+   "id": "8892965002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Remote - Germany",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
+   "location": "Amsterdam, Netherlands",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
    "posted": "2026-12-15T19:05:11-05:00",
    "match": 2,
    "src": "site",
@@ -111861,5 +111884,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-18T10:12:57+00:00"
+ "updated": "2026-12-18T10:36:17+00:00"
 }
