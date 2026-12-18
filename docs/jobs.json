@@ -991,8 +991,8 @@
   },
   "ESA": {
    "ok": true,
-   "count": 24,
-   "raw": 38
+   "count": 25,
+   "raw": 39
   },
   "EUMETSAT": {
    "ok": true,
@@ -1121,8 +1121,8 @@
   },
   "OHB": {
    "ok": true,
-   "count": 130,
-   "raw": 259
+   "count": 133,
+   "raw": 262
   },
   "Heckler & Koch": {
    "ok": true,
@@ -3931,7 +3931,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
+   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
    "count": 6
   },
   "Cerebras": {
@@ -4162,7 +4162,7 @@
   "Formlabs": {
    "ok": true,
    "count": 5,
-   "raw": 279
+   "raw": 282
   },
   "Carbon": {
    "ok": false,
@@ -4292,7 +4292,7 @@
   "Nebius": {
    "ok": true,
    "count": 14,
-   "raw": 317
+   "raw": 318
   },
   "Together AI": {
    "ok": true,
@@ -4817,7 +4817,7 @@
   "Synthesia": {
    "ok": true,
    "count": 0,
-   "raw": 12
+   "raw": 11
   },
   "ElevenLabs": {
    "ok": true,
@@ -4852,7 +4852,7 @@
   "OpenAI": {
    "ok": true,
    "count": 0,
-   "raw": 892
+   "raw": 896
   },
   "ClickHouse": {
    "ok": true,
@@ -4887,7 +4887,7 @@
   "Databricks": {
    "ok": true,
    "count": 3,
-   "raw": 752
+   "raw": 751
   },
   "Anthropic": {
    "ok": true,
@@ -4907,7 +4907,7 @@
   "Elastic": {
    "ok": true,
    "count": 0,
-   "raw": 311
+   "raw": 313
   },
   "Merantix": {
    "ok": true,
@@ -5861,6 +5861,134 @@
   }
  },
  "jobs": [
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-644040-7878-3322-S",
+   "title": "Technischer Konfigurationsmanager (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Kassel, Hessen, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-644040-7878-3322-S",
+   "posted": "2026-12-18",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-18T14:11:23+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-646906-7878-9233-S",
+   "title": "Systemingenieur Funktionsentwicklung & MBSE (m/w/d",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Kassel, Hessen, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-646906-7878-9233-S",
+   "posted": "2026-12-18",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-18T14:11:23+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-645531-7878-9740-S",
+   "title": "Systemingenieur (m/w/d) E/E-Architektur & Fahrzeugnetzwerke",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Kassel, Hessen, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-645531-7878-9740-S",
+   "posted": "2026-12-18",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-18T14:11:23+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-648315-7878-9628-S",
+   "title": "Systemingenieur (m/w/d) - Systems Engineering / MBSE / Fahrzeugtechnik",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Kassel, Hessen, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-648315-7878-9628-S",
+   "posted": "2026-12-18",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-18T14:11:23+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-644036-7878-2942-S",
+   "title": "Systemingenieur (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Kassel, Hessen, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-644036-7878-2942-S",
+   "posted": "2026-12-18",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-18T14:11:23+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-645818-7878-1105-S",
+   "title": "Industriemechatroniker (m/w/d) Instandhaltung",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Altenburg, Thüringen, Thueringen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-645818-7878-1105-S",
+   "posted": "2026-12-18",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-18T14:11:23+00:00"
+  },
+  {
+   "company": "OHB",
+   "id": "9227",
+   "title": "Head of Systems Engineering Division (m/f/d)",
+   "location": "Bremen, DE",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9227?c=career-ohb",
+   "posted": "2026-12-18",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-18T14:11:23+00:00"
+  },
+  {
+   "company": "OHB",
+   "id": "9230",
+   "title": "Head of Mission Engineering & Peformance Department (m/f/d)",
+   "location": "Bremen, DE",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9230?c=career-ohb",
+   "posted": "2026-12-18",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-18T14:11:23+00:00"
+  },
+  {
+   "company": "OHB",
+   "id": "9228",
+   "title": "Head of Avionics & Electrical Engineering Division (m/f/d)",
+   "location": "Bremen, DE",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9228?c=career-ohb",
+   "posted": "2026-12-18",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-18T14:11:23+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-646901-7878-8681-S",
+   "title": "Fertigungssteuerer (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Kassel, Hessen, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-646901-7878-8681-S",
+   "posted": "2026-12-18",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-18T14:11:23+00:00"
+  },
+  {
+   "company": "ESA",
+   "id": "https://jobs.esa.int/job/Noordwijk-ERS-EO-Lead-Space-Segment-Engineer/1467811833/",
+   "title": "ERS-EO Lead Space Segment Engineer",
+   "location": "Noordwijk, NL",
+   "url": "https://jobs.esa.int/job/Noordwijk-ERS-EO-Lead-Space-Segment-Engineer/1467811833/",
+   "posted": "",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-18T14:11:23+00:00"
+  },
   {
    "company": "Formlabs",
    "id": "8500576",
@@ -7281,7 +7409,8 @@
    "posted": "2026-12-18",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-18T12:16:16+00:00"
+   "first_seen": "2026-12-18T12:16:16+00:00",
+   "closed_at": "2026-12-18T14:11:23+00:00"
   },
   {
    "company": "OHB",
@@ -25594,7 +25723,8 @@
    "posted": "2026-12-11",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-11T12:15:52+00:00"
+   "first_seen": "2026-12-11T12:15:52+00:00",
+   "closed_at": "2026-12-18T14:11:23+00:00"
   },
   {
    "company": "Akkodis",
@@ -25877,7 +26007,8 @@
    "posted": "2026-12-11",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-11T12:15:52+00:00"
+   "first_seen": "2026-12-11T12:15:52+00:00",
+   "closed_at": "2026-12-18T14:11:23+00:00"
   },
   {
    "company": "Akkodis",
@@ -25952,7 +26083,8 @@
    "posted": "2026-12-11",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-11T12:15:52+00:00"
+   "first_seen": "2026-12-11T12:15:52+00:00",
+   "closed_at": "2026-12-18T14:11:23+00:00"
   },
   {
    "company": "ESA",
@@ -28876,7 +29008,8 @@
    "posted": "2026-12-09",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-09T16:19:00+00:00"
+   "first_seen": "2026-12-09T16:19:00+00:00",
+   "closed_at": "2026-12-18T14:11:23+00:00"
   },
   {
    "company": "Akkodis",
@@ -28953,7 +29086,8 @@
    "posted": "2026-12-09",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-09T16:19:00+00:00"
+   "first_seen": "2026-12-09T16:19:00+00:00",
+   "closed_at": "2026-12-18T14:11:23+00:00"
   },
   {
    "company": "Lufthansa Technik",
@@ -29100,7 +29234,8 @@
    "posted": "2026-12-09",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-09T16:19:00+00:00"
+   "first_seen": "2026-12-09T16:19:00+00:00",
+   "closed_at": "2026-12-18T14:11:23+00:00"
   },
   {
    "company": "Akkodis",
@@ -52243,32 +52378,6 @@
    "closed_at": "2026-12-09T16:19:00+00:00"
   },
   {
-   "company": "Airbus Defence and Space",
-   "id": "16947-987403620-S",
-   "title": "Projektingenieur (D/M/W) Automatisierungstechnik",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "Stade, Niederelbe, Niedersachsen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-987403620-S",
-   "posted": "2026-11-30",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-30T09:43:08+00:00",
-   "closed_at": "2026-12-04T13:59:00+00:00"
-  },
-  {
-   "company": "Airbus (Hamburg)",
-   "id": "16947-987403620-S",
-   "title": "Projektingenieur (D/M/W) Automatisierungstechnik",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "Stade, Niederelbe, Niedersachsen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-987403620-S",
-   "posted": "2026-11-30",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-30T09:43:08+00:00",
-   "closed_at": "2026-12-04T13:59:00+00:00"
-  },
-  {
    "company": "Bertrandt",
    "id": "12288-5014457023-S",
    "title": "Konstrukteur / Technischer Zeichner (m/w/d) für Rohrleitungssysteme",
@@ -54201,19 +54310,6 @@
    "closed_at": "2026-12-08T17:04:25+00:00"
   },
   {
-   "company": "Akkodis",
-   "id": "12634-BB-647683-7878-3804-S",
-   "title": "Disponent Produktion / Materialwirtschaft (m/w/d) im Bereich Einkauf",
-   "employer": "Akkodis Germany Tech Experts GmbH",
-   "location": "Leipzig, Sachsen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647683-7878-3804-S",
-   "posted": "2026-11-27",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-27T20:13:53+00:00",
-   "closed_at": "2026-12-04T13:59:00+00:00"
-  },
-  {
    "company": "CERN",
    "id": "744000164034475",
    "title": "Computing Engineer for DAQ (EP-NU-2026-185-GRAP)",
@@ -54223,19 +54319,6 @@
    "match": 1,
    "src": "site",
    "first_seen": "2026-11-27T20:13:53+00:00"
-  },
-  {
-   "company": "Akkodis",
-   "id": "12634-BB-647686-7878-3156-S",
-   "title": "Cloud & Infrastructure Engineer (m/w/d)",
-   "employer": "Akkodis Germany Tech Experts GmbH",
-   "location": "Nürnberg, Mittelfranken, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647686-7878-3156-S",
-   "posted": "2026-11-27",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-27T20:13:53+00:00",
-   "closed_at": "2026-12-04T13:59:00+00:00"
   },
   {
    "company": "Akkodis",
@@ -54470,19 +54553,6 @@
    "src": "agency",
    "first_seen": "2026-11-27T11:18:58+00:00",
    "closed_at": "2026-12-18T11:10:36+00:00"
-  },
-  {
-   "company": "Airbus Defence and Space",
-   "id": "16947-986907029-S",
-   "title": "M&P Composite Technology Engineer (m/f/d)",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "Manching, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-986907029-S",
-   "posted": "2026-11-27",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-11-27T11:18:58+00:00",
-   "closed_at": "2026-12-04T13:59:00+00:00"
   },
   {
    "company": "TKMS",
@@ -55578,32 +55648,6 @@
   },
   {
    "company": "Akkodis",
-   "id": "12634-BB-647619-7878-9100-S",
-   "title": "Scrum Master - Design & Produktentwicklung (m/w/d)",
-   "employer": "Akkodis Germany Tech Experts GmbH",
-   "location": "München, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647619-7878-9100-S",
-   "posted": "2026-11-26",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-11-26T18:56:31+00:00",
-   "closed_at": "2026-12-04T13:59:00+00:00"
-  },
-  {
-   "company": "Akkodis",
-   "id": "12634-BB-645578-7878-9954-S",
-   "title": "Referent (m/w/d) HR-Projekte & Organisationsentwicklung",
-   "employer": "Akkodis Germany Tech Experts GmbH",
-   "location": "Frankfurt am Main, Hessen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-645578-7878-9954-S",
-   "posted": "2026-11-26",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-26T18:56:31+00:00",
-   "closed_at": "2026-12-04T13:59:00+00:00"
-  },
-  {
-   "company": "Akkodis",
    "id": "12634-BB-647654-7878-7341-S",
    "title": "Qualitätsmanager (m/w/d) Audits",
    "employer": "Akkodis Germany Tech Experts GmbH",
@@ -55957,19 +56001,6 @@
    "src": "agency",
    "first_seen": "2026-11-26T08:49:41+00:00",
    "closed_at": "2026-12-10T06:24:25+00:00"
-  },
-  {
-   "company": "RENK",
-   "id": "18121-0068992866-S",
-   "title": "Mitarbeiter (m/w/d) Arbeitsplanung",
-   "employer": "RENK GmbH",
-   "location": "Augsburg, Bayern, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18121-0068992866-S",
-   "posted": "2026-11-26",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-11-26T08:49:41+00:00",
-   "closed_at": "2026-12-04T13:59:00+00:00"
   },
   {
    "company": "Bertrandt",
@@ -57158,19 +57189,6 @@
    "closed_at": "2026-12-08T17:04:25+00:00"
   },
   {
-   "company": "TKMS",
-   "id": "16604-977646-008-S",
-   "title": "Project Manager Operation (m/w/d)",
-   "employer": "TKMS GmbH",
-   "location": "Kiel, Schleswig Holstein",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-977646-008-S",
-   "posted": "2026-11-25",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-25T15:58:31+00:00",
-   "closed_at": "2026-12-04T13:59:00+00:00"
-  },
-  {
    "company": "Bertrandt",
    "id": "12288-5010826033-S",
    "title": "Produktionsmitarbeiter (m/w/d) Montage",
@@ -57286,19 +57304,6 @@
    "src": "agency",
    "first_seen": "2026-11-25T15:58:31+00:00",
    "closed_at": "2026-12-15T14:15:45+00:00"
-  },
-  {
-   "company": "Akkodis",
-   "id": "12634-BB-647535-7878-5383-S",
-   "title": "Ingenieur Maschinenbau, Feinwerktechnik - Entwicklung Creo (m/w/d)",
-   "employer": "Akkodis Germany Tech Experts GmbH",
-   "location": "Ulm, Donau, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647535-7878-5383-S",
-   "posted": "2026-11-25",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-25T15:58:31+00:00",
-   "closed_at": "2026-12-04T13:59:00+00:00"
   },
   {
    "company": "Bertrandt",
@@ -63485,32 +63490,6 @@
    "closed_at": "2026-12-07T08:25:13+00:00"
   },
   {
-   "company": "TKMS",
-   "id": "16604-976036-008-S",
-   "title": "Zerspanungsmechaniker für 5-Achs-Fräsmaschinen (m/w/d)",
-   "employer": "TKMS GmbH",
-   "location": "Kiel, Schleswig Holstein",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-976036-008-S",
-   "posted": "2026-11-09",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "closed_at": "2026-12-04T13:59:00+00:00"
-  },
-  {
-   "company": "TKMS",
-   "id": "16604-976039-008-S",
-   "title": "Zerspanungsmechaniker Drehtechnik (m/w/d)",
-   "employer": "TKMS GmbH",
-   "location": "Kiel, Schleswig Holstein",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-976039-008-S",
-   "posted": "2026-11-09",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "closed_at": "2026-12-04T13:59:00+00:00"
-  },
-  {
    "company": "Howmet Aerospace",
    "id": "10001-1003981211-S",
    "title": "Supply Chain Representative (all genders)",
@@ -63969,32 +63948,6 @@
    "closed_at": "2026-12-15T18:33:15+00:00"
   },
   {
-   "company": "TKMS",
-   "id": "16604-975420-008-S",
-   "title": "CNC-Fräser / Zerspanungsmechaniker (m/w/d)",
-   "employer": "TKMS ATLAS ELEKTRONIK GmbH",
-   "location": "Bremen, Bremen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-975420-008-S",
-   "posted": "2026-11-04",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "closed_at": "2026-12-04T13:59:00+00:00"
-  },
-  {
-   "company": "Atlas Elektronik",
-   "id": "16604-975420-008-S",
-   "title": "CNC-Fräser / Zerspanungsmechaniker (m/w/d)",
-   "employer": "TKMS ATLAS ELEKTRONIK GmbH",
-   "location": "Bremen, Bremen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-975420-008-S",
-   "posted": "2026-11-04",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "closed_at": "2026-12-04T13:59:00+00:00"
-  },
-  {
    "company": "Sopra Steria",
    "id": "16236-981319409-S",
    "title": "AI Project Manager Public Sector (m/w/d)",
@@ -64038,19 +63991,6 @@
    "match": 2,
    "src": "site",
    "first_seen": "2026-11-22T19:38:54+00:00"
-  },
-  {
-   "company": "TKMS",
-   "id": "16604-975312-008-S",
-   "title": "Zerspanungsmechaniker Fräsen (m/w/d)",
-   "employer": "TKMS GmbH",
-   "location": "Kiel, Schleswig Holstein",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-975312-008-S",
-   "posted": "2026-11-03",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "closed_at": "2026-12-04T13:59:00+00:00"
   },
   {
    "company": "Robert Bosch",
@@ -66369,19 +66309,6 @@
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00",
    "seed": true,
-   "closed_at": "2026-12-04T13:59:00+00:00"
-  },
-  {
-   "company": "Rolls-Royce",
-   "id": "10001-1003804999-S",
-   "title": "Shift Coordinator Container Assembly (m/w/d)",
-   "employer": "Rolls-Royce Solutions Ruhstorf GmbH",
-   "location": "Ruhstorf an der Rott, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003804999-S",
-   "posted": "2026-10-06",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
    "closed_at": "2026-12-04T13:59:00+00:00"
   },
   {
@@ -69571,18 +69498,6 @@
    "match": 2,
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00"
-  },
-  {
-   "company": "Black Semiconductor",
-   "id": "e15a326c-46f8-46d8-a4d8-5ae48dd18d8c",
-   "title": "Strategic Procurement Manager - Semiconductor Materials (f/m/d)",
-   "location": "Aachen, Germany",
-   "url": "https://jobs.ashbyhq.com/blacksemiconductor/e15a326c-46f8-46d8-a4d8-5ae48dd18d8c",
-   "posted": "2026-07-15",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "closed_at": "2026-12-04T13:59:00+00:00"
   },
   {
    "company": "Woodward",
@@ -78867,19 +78782,6 @@
    "closed_at": "2026-12-18T12:37:57+00:00"
   },
   {
-   "company": "HyImpulse",
-   "id": "13635-5a2d2143_JB5296441-S",
-   "title": "Qualitätssicherungsmitarbeiter (m/w/d)",
-   "location": "Neuenstadt am Kocher, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-5a2d2143_JB5296441-S",
-   "posted": "2026-11-11",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-11T19:42:05+00:00",
-   "employer": "HyImpulse Technologies GmbH",
-   "closed_at": "2026-12-04T13:59:00+00:00"
-  },
-  {
    "company": "Robert Bosch",
    "id": "15986-REF300622Y-08cadeb-S",
    "title": "Qualitätsingenieur im Bereich Qualitätsmanagement und SAP (w/m/div.) - befristet",
@@ -79190,19 +79092,6 @@
    "match": 1,
    "src": "site",
    "first_seen": "2026-11-11T16:02:43+00:00"
-  },
-  {
-   "company": "TKMS",
-   "id": "16604-976423-008-S",
-   "title": "Prüfingenieur Commissioning (m/w/d)",
-   "location": "Kiel, Schleswig Holstein",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-976423-008-S",
-   "posted": "2026-11-11",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-11T16:02:43+00:00",
-   "employer": "TKMS GmbH",
-   "closed_at": "2026-12-04T13:59:00+00:00"
   },
   {
    "company": "The Exploration Company",
@@ -80258,19 +80147,6 @@
   },
   {
    "company": "TKMS",
-   "id": "16604-976024-008-S",
-   "title": "Qualitätssicherer Elektrik (m/w/d)",
-   "location": "Kiel, Schleswig Holstein",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-976024-008-S",
-   "posted": "2026-11-09",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-09T11:16:24+00:00",
-   "employer": "TKMS GmbH",
-   "closed_at": "2026-12-04T13:59:00+00:00"
-  },
-  {
-   "company": "TKMS",
    "id": "16604-975862-008-S",
    "title": "Prüfingenieur Elektrik (m/w/d)",
    "location": "Kiel, Schleswig Holstein",
@@ -81019,32 +80895,6 @@
    "closed_at": "2026-12-07T16:09:14+00:00"
   },
   {
-   "company": "TKMS",
-   "id": "16604-975814-008-S",
-   "title": "Konstruktionsmechaniker Schweißtechnik (m/w/d) OTS",
-   "location": "Kiel, Schleswig Holstein",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-975814-008-S",
-   "posted": "2026-11-06",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-11-06T11:25:20+00:00",
-   "employer": "TKMS GmbH",
-   "closed_at": "2026-12-04T13:59:00+00:00"
-  },
-  {
-   "company": "TKMS",
-   "id": "16604-975645-008-S",
-   "title": "Konstrukteur Assembly Planning (m/w/d)",
-   "location": "Emden, Ostfriesland, Niedersachsen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-975645-008-S",
-   "posted": "2026-11-06",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-11-06T11:25:20+00:00",
-   "employer": "TKMS GmbH",
-   "closed_at": "2026-12-04T13:59:00+00:00"
-  },
-  {
    "company": "General Dynamics",
    "id": "10001-1003974404-S",
    "title": "KFZ-Mechatroniker (m/w/d) Sembach",
@@ -81055,19 +80905,6 @@
    "src": "agency",
    "first_seen": "2026-11-06T11:25:20+00:00",
    "employer": "General Dynamics ELS-BS GmbH Eureopean Land Systems-Bridge Systems"
-  },
-  {
-   "company": "TKMS",
-   "id": "16604-975679-008-S",
-   "title": "IT System Specialist – AI Platform und MLOps Engineer (m/w/d)",
-   "location": "Kiel, Schleswig Holstein",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-975679-008-S",
-   "posted": "2026-11-06",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-06T11:25:20+00:00",
-   "employer": "TKMS GmbH",
-   "closed_at": "2026-12-04T13:59:00+00:00"
   },
   {
    "company": "RENK",
@@ -82083,32 +81920,6 @@
    "employer": "KNDS Deutschland GmbH & Co. KG"
   },
   {
-   "company": "TKMS",
-   "id": "16604-975351-008-S",
-   "title": "Electrical Engineer - Automatisierungstechnik (m/w/d)",
-   "location": "Bremen, Bremen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-975351-008-S",
-   "posted": "2026-11-04",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-04T14:16:49+00:00",
-   "employer": "TKMS ATLAS ELEKTRONIK GmbH",
-   "closed_at": "2026-12-04T13:59:00+00:00"
-  },
-  {
-   "company": "Atlas Elektronik",
-   "id": "16604-975351-008-S",
-   "title": "Electrical Engineer - Automatisierungstechnik (m/w/d)",
-   "location": "Bremen, Bremen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-975351-008-S",
-   "posted": "2026-11-04",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-04T14:16:49+00:00",
-   "employer": "TKMS ATLAS ELEKTRONIK GmbH",
-   "closed_at": "2026-12-04T13:59:00+00:00"
-  },
-  {
    "company": "Bechtle",
    "id": "15086-44549321-113-S",
    "title": "System Engineer Virtualisierung (w/m/d)",
@@ -82534,32 +82345,6 @@
    "closed_at": "2026-12-09T16:19:00+00:00"
   },
   {
-   "company": "TKMS",
-   "id": "16604-975324-008-S",
-   "title": "Qualitätssicherer Torpedorohr- und H2-Speicherfertigung (m/w/d)",
-   "location": "Kiel, Schleswig Holstein",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-975324-008-S",
-   "posted": "2026-11-03",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-03T10:42:52+00:00",
-   "employer": "TKMS GmbH",
-   "closed_at": "2026-12-04T13:59:00+00:00"
-  },
-  {
-   "company": "TKMS",
-   "id": "16604-975327-008-S",
-   "title": "Qualitätssicherer Rohrbau (m/w/d)",
-   "location": "Kiel, Schleswig Holstein",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-975327-008-S",
-   "posted": "2026-11-03",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-03T10:42:52+00:00",
-   "employer": "TKMS GmbH",
-   "closed_at": "2026-12-04T13:59:00+00:00"
-  },
-  {
    "company": "Quantum Systems",
    "id": "2810552",
    "title": "Mechanical Development Engineer - Drone Technologies (m/f/d)",
@@ -82570,19 +82355,6 @@
    "src": "site",
    "first_seen": "2026-11-03T10:42:52+00:00",
    "closed_at": "2026-12-07T16:09:14+00:00"
-  },
-  {
-   "company": "TKMS",
-   "id": "16604-975320-008-S",
-   "title": "Kunststoffverarbeiter in der Faserverbundfertigung (m/w/d)",
-   "location": "Kiel, Schleswig Holstein",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-975320-008-S",
-   "posted": "2026-11-03",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-03T10:42:52+00:00",
-   "employer": "TKMS GmbH",
-   "closed_at": "2026-12-04T13:59:00+00:00"
   },
   {
    "company": "Heckler & Koch",
@@ -87718,10 +87490,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892965002",
+   "id": "8892971002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Amsterdam, Netherlands",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
+   "location": "Remote - Germany",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
    "posted": "2026-12-15T19:05:11-05:00",
    "match": 2,
    "src": "site",
@@ -87729,10 +87501,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892971002",
+   "id": "8892965002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Remote - Germany",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
+   "location": "Amsterdam, Netherlands",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
    "posted": "2026-12-15T19:05:11-05:00",
    "match": 2,
    "src": "site",
@@ -112106,5 +111878,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-18T13:37:31+00:00"
+ "updated": "2026-12-18T14:11:23+00:00"
 }
