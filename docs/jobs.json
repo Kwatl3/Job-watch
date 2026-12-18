@@ -990,9 +990,9 @@
    "count": 30
   },
   "ESA": {
-   "ok": true,
-   "count": 22,
-   "raw": 34
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.esa.int', port=443): Max retries exceeded with url: /search/?q=&startrow=0&sortColumn=referencedate&sortDirection=desc (Caused by ConnectTimeoutError(<HT",
+   "count": 22
   },
   "EUMETSAT": {
    "ok": true,
@@ -1102,12 +1102,12 @@
   "Rohde & Schwarz": {
    "ok": true,
    "count": 48,
-   "raw": 107
+   "raw": 106
   },
   "Hensoldt": {
    "ok": true,
-   "count": 214,
-   "raw": 548
+   "count": 215,
+   "raw": 549
   },
   "TKMS": {
    "ok": true,
@@ -1436,7 +1436,7 @@
   },
   "Akkodis": {
    "ok": true,
-   "count": 144,
+   "count": 152,
    "raw": 300
   },
   "ALB Fils Klinikum": {
@@ -3931,7 +3931,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
+   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
    "count": 6
   },
   "Cerebras": {
@@ -4177,7 +4177,7 @@
   "Protolabs": {
    "ok": true,
    "count": 0,
-   "raw": 67
+   "raw": 68
   },
   "EOS (additive)": {
    "ok": true,
@@ -5671,8 +5671,8 @@
   },
   "Airbus (Hamburg)": {
    "ok": true,
-   "count": 19,
-   "raw": 37
+   "count": 21,
+   "raw": 39
   },
   "Airbus (Bremen)": {
    "ok": true,
@@ -5861,6 +5861,329 @@
   }
  },
  "jobs": [
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-643488-7878-6607-S",
+   "title": "Technischer Projektleiter Defence (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Kassel, Hessen, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-643488-7878-6607-S",
+   "posted": "2026-12-18",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-18T10:12:57+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-647164-7878-7939-S",
+   "title": "Technischer Planer / Konstrukteur TGA (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Wiesbaden, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647164-7878-7939-S",
+   "posted": "2026-12-18",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-18T10:12:57+00:00"
+  },
+  {
+   "company": "Airbus (Hamburg)",
+   "id": "16947-990824196-S",
+   "title": "Technical Services Engineer (d/f/m)",
+   "employer": "Airbus Operations GmbH Werk Bremen",
+   "location": "Hamburg, Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-990824196-S",
+   "posted": "2026-12-18",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-18T10:12:57+00:00"
+  },
+  {
+   "company": "Airbus (Hamburg)",
+   "id": "16947-990823867-S",
+   "title": "Technical Data Illustrations and Graphics Engineer 2D/3D  (d/f/m)",
+   "employer": "Airbus Operations GmbH Werk Bremen",
+   "location": "Hamburg, Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-990823867-S",
+   "posted": "2026-12-18",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-18T10:12:57+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-644686-7878-4720-S",
+   "title": "Teamleiter Produktion & Fertigung - Defence (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Kassel, Hessen, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-644686-7878-4720-S",
+   "posted": "2026-12-18",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-18T10:12:57+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-647949-7878-4473-S",
+   "title": "Systems Engineer Hardware-Architektur Defence (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Kassel, Hessen, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647949-7878-4473-S",
+   "posted": "2026-12-18",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-18T10:12:57+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-645011-7878-3962-S",
+   "title": "Systemingenieur Baugruppenentwicklung Defence (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Kassel, Hessen, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-645011-7878-3962-S",
+   "posted": "2026-12-18",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-18T10:12:57+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-647292-7878-7360-S",
+   "title": "Spezialist Qualität Elektrotechnik / Mechatronik m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Oberursel (Taunus), Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647292-7878-7360-S",
+   "posted": "2026-12-18",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-18T10:12:57+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-648142-7878-5953-S",
+   "title": "Senior Produktionsplaner / Materialplaner (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Rotenburg an der Fulda, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-648142-7878-5953-S",
+   "posted": "2026-12-18",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-18T10:12:57+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-638951-7878-8515-S",
+   "title": "Prüfingenieur Energietechnik (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Frankfurt am Main, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-638951-7878-8515-S",
+   "posted": "2026-12-18",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-18T10:12:57+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-644596-7878-2117-S",
+   "title": "Projektleiter Technische Betriebsmittel - Defence (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Kassel, Hessen, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-644596-7878-2117-S",
+   "posted": "2026-12-18",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-18T10:12:57+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-641659-7878-6061-S",
+   "title": "Produktionsplaner - Defence (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Kassel, Hessen, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-641659-7878-6061-S",
+   "posted": "2026-12-18",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-18T10:12:57+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-644200-7878-6963-S",
+   "title": "Produktions- und Logistikplaner (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Eisenach, Thüringen, Thueringen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-644200-7878-6963-S",
+   "posted": "2026-12-18",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-18T10:12:57+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-644070-7878-6005-S",
+   "title": "Mechatroniker Maschinen- und Anlagenbau (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Bad Kreuznach, Rheinland Pfalz",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-644070-7878-6005-S",
+   "posted": "2026-12-18",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-18T10:12:57+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-640809-7878-9913-S",
+   "title": "Manufacturing Engineer Defence-Baugruppen (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Kassel, Hessen, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-640809-7878-9913-S",
+   "posted": "2026-12-18",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-18T10:12:57+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-647954-7878-4472-S",
+   "title": "Manufacturing Engineer - Werkzeugtechnik (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Oberursel (Taunus), Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647954-7878-4472-S",
+   "posted": "2026-12-18",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-18T10:12:57+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-646231-7878-7840-S",
+   "title": "Manufacturing Engineer - Fertigungsplanung (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Frankfurt am Main, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-646231-7878-7840-S",
+   "posted": "2026-12-18",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-18T10:12:57+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-648429-7878-7744-S",
+   "title": "Ingenieur Qualitätssicherung (m/w/d) Luftfahrt",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Donauwörth, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-648429-7878-7744-S",
+   "posted": "2026-12-18",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-18T10:12:57+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-643549-7878-4600-S",
+   "title": "Hardwareingenieur Elektrotechnik - Defence (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Kassel, Hessen, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-643549-7878-4600-S",
+   "posted": "2026-12-18",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-18T10:12:57+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-642457-7878-1928-S",
+   "title": "Hardware- und Elektrokonstrukteur - Anlagenbau (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Bad Kreuznach, Rheinland Pfalz",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-642457-7878-1928-S",
+   "posted": "2026-12-18",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-18T10:12:57+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-639775-7878-9212-S",
+   "title": "Fertigungsingenieur Defence (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Kassel, Hessen, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-639775-7878-9212-S",
+   "posted": "2026-12-18",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-18T10:12:57+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-642441-7878-6803-S",
+   "title": "Entwicklungsingenieur mechanische Komponenten - Energietechnik (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Frankfurt am Main, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-642441-7878-6803-S",
+   "posted": "2026-12-18",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-18T10:12:57+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-644411-7878-4830-S",
+   "title": "Entwicklungsingenieur Strom-/Spannungswandler (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Frankfurt am Main, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-644411-7878-4830-S",
+   "posted": "2026-12-18",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-18T10:12:57+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-643548-7878-1838-S",
+   "title": "Entwicklungsingenieur Elektrotechnik & FPGA - Defence (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Kassel, Hessen, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-643548-7878-1838-S",
+   "posted": "2026-12-18",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-18T10:12:57+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-642440-7878-9680-S",
+   "title": "CAD-Entwicklungsingenieur - Energietechnik (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Frankfurt am Main, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-642440-7878-9680-S",
+   "posted": "2026-12-18",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-18T10:12:57+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-647349-7878-4140-S",
+   "title": "CAD Konstrukteur Creo (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Roßdorf bei Darmstadt, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647349-7878-4140-S",
+   "posted": "2026-12-18",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-18T10:12:57+00:00"
+  },
+  {
+   "company": "Hensoldt",
+   "id": "https://jobs.hensoldt.net/job/Ulm-Senior-IT-Business-Partner-Schwerpunkt-Produktion-&-Logistik-%28wmd%29-89077/1368360055/",
+   "title": "Senior IT Business Partner - Schwerpunkt Produktion & Logistik (w/m/d)",
+   "location": "Oberkochen, DE, 73447 • Ulm, DE, 89077",
+   "url": "https://jobs.hensoldt.net/job/Ulm-Senior-IT-Business-Partner-Schwerpunkt-Produktion-&-Logistik-%28wmd%29-89077/1368360055/",
+   "posted": "2026-10-14",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-18T10:12:57+00:00"
+  },
   {
    "company": "Hensoldt",
    "id": "https://jobs.hensoldt.net/job/F%C3%BCrstenfeldbruck-Senior-IT-Systems-Engineer-Server-&-Virtualisierung-%28wmd%29-82256/1381510555/",
@@ -23550,7 +23873,8 @@
    "posted": "2026-12-11",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-11T12:15:52+00:00"
+   "first_seen": "2026-12-11T12:15:52+00:00",
+   "closed_at": "2026-12-18T10:12:57+00:00"
   },
   {
    "company": "Akkodis",
@@ -23695,7 +24019,8 @@
    "posted": "2026-12-11",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-11T12:15:52+00:00"
+   "first_seen": "2026-12-11T12:15:52+00:00",
+   "closed_at": "2026-12-18T10:12:57+00:00"
   },
   {
    "company": "Akkodis",
@@ -23825,7 +24150,8 @@
    "posted": "2026-12-10",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-10T23:23:49+00:00"
+   "first_seen": "2026-12-10T23:23:49+00:00",
+   "closed_at": "2026-12-18T10:12:57+00:00"
   },
   {
    "company": "Akkodis",
@@ -24031,7 +24357,8 @@
    "posted": "2026-12-10",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-10T23:23:49+00:00"
+   "first_seen": "2026-12-10T23:23:49+00:00",
+   "closed_at": "2026-12-18T10:12:57+00:00"
   },
   {
    "company": "Carl Walther",
@@ -24090,7 +24417,8 @@
    "posted": "2026-12-10",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-10T23:23:49+00:00"
+   "first_seen": "2026-12-10T23:23:49+00:00",
+   "closed_at": "2026-12-18T10:12:57+00:00"
   },
   {
    "company": "Northrop Grumman",
@@ -24257,7 +24585,8 @@
    "posted": "2026-12-10",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-10T23:23:49+00:00"
+   "first_seen": "2026-12-10T23:23:49+00:00",
+   "closed_at": "2026-12-18T10:12:57+00:00"
   },
   {
    "company": "Airbus Defence and Space",
@@ -26666,7 +26995,8 @@
    "posted": "2026-12-09",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-09T16:19:00+00:00"
+   "first_seen": "2026-12-09T16:19:00+00:00",
+   "closed_at": "2026-12-18T10:12:57+00:00"
   },
   {
    "company": "Akkodis",
@@ -26678,7 +27008,8 @@
    "posted": "2026-12-09",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-09T16:19:00+00:00"
+   "first_seen": "2026-12-09T16:19:00+00:00",
+   "closed_at": "2026-12-18T10:12:57+00:00"
   },
   {
    "company": "Akkodis",
@@ -26690,7 +27021,8 @@
    "posted": "2026-12-09",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-09T16:19:00+00:00"
+   "first_seen": "2026-12-09T16:19:00+00:00",
+   "closed_at": "2026-12-18T10:12:57+00:00"
   },
   {
    "company": "Akkodis",
@@ -26702,7 +27034,8 @@
    "posted": "2026-12-09",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-09T16:19:00+00:00"
+   "first_seen": "2026-12-09T16:19:00+00:00",
+   "closed_at": "2026-12-18T10:12:57+00:00"
   },
   {
    "company": "Akkodis",
@@ -26714,7 +27047,8 @@
    "posted": "2026-12-09",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-09T16:19:00+00:00"
+   "first_seen": "2026-12-09T16:19:00+00:00",
+   "closed_at": "2026-12-18T10:12:57+00:00"
   },
   {
    "company": "Akkodis",
@@ -26885,7 +27219,8 @@
    "posted": "2026-12-09",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-09T16:19:00+00:00"
+   "first_seen": "2026-12-09T16:19:00+00:00",
+   "closed_at": "2026-12-18T10:12:57+00:00"
   },
   {
    "company": "OHB",
@@ -30383,7 +30718,8 @@
    "posted": "2026-12-08",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-08T17:04:25+00:00"
+   "first_seen": "2026-12-08T17:04:25+00:00",
+   "closed_at": "2026-12-18T10:12:57+00:00"
   },
   {
    "company": "Bertrandt",
@@ -30592,7 +30928,8 @@
    "posted": "2026-12-08",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-08T17:04:25+00:00"
+   "first_seen": "2026-12-08T17:04:25+00:00",
+   "closed_at": "2026-12-18T10:12:57+00:00"
   },
   {
    "company": "Akkodis",
@@ -30604,7 +30941,8 @@
    "posted": "2026-12-08",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-08T17:04:25+00:00"
+   "first_seen": "2026-12-08T17:04:25+00:00",
+   "closed_at": "2026-12-18T10:12:57+00:00"
   },
   {
    "company": "OHB",
@@ -32730,7 +33068,8 @@
    "posted": "2026-12-07",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-07T16:09:14+00:00"
+   "first_seen": "2026-12-07T16:09:14+00:00",
+   "closed_at": "2026-12-18T10:12:57+00:00"
   },
   {
    "company": "Bertrandt",
@@ -87046,10 +87385,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892971002",
+   "id": "8892965002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Remote - Germany",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
+   "location": "Amsterdam, Netherlands",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
    "posted": "2026-12-15T19:05:11-05:00",
    "match": 2,
    "src": "site",
@@ -87057,10 +87396,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892965002",
+   "id": "8892971002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Amsterdam, Netherlands",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
+   "location": "Remote - Germany",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
    "posted": "2026-12-15T19:05:11-05:00",
    "match": 2,
    "src": "site",
@@ -111522,5 +111861,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-18T09:37:22+00:00"
+ "updated": "2026-12-18T10:12:57+00:00"
 }
