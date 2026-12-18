@@ -990,9 +990,9 @@
    "count": 30
   },
   "ESA": {
-   "ok": true,
-   "count": 22,
-   "raw": 34
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.esa.int', port=443): Max retries exceeded with url: /search/?q=&startrow=0&sortColumn=referencedate&sortDirection=desc (Caused by ConnectTimeoutError(<HT",
+   "count": 22
   },
   "EUMETSAT": {
    "ok": true,
@@ -1436,7 +1436,7 @@
   },
   "Akkodis": {
    "ok": true,
-   "count": 142,
+   "count": 143,
    "raw": 300
   },
   "ALB Fils Klinikum": {
@@ -3756,8 +3756,8 @@
   },
   "Vincorion": {
    "ok": true,
-   "count": 21,
-   "raw": 38
+   "count": 19,
+   "raw": 36
   },
   "NVL Group": {
    "ok": true,
@@ -4822,7 +4822,7 @@
   "ElevenLabs": {
    "ok": true,
    "count": 0,
-   "raw": 90
+   "raw": 89
   },
   "Krea": {
    "ok": true,
@@ -4892,7 +4892,7 @@
   "Anthropic": {
    "ok": true,
    "count": 0,
-   "raw": 720
+   "raw": 721
   },
   "Vectara": {
    "ok": true,
@@ -4937,7 +4937,7 @@
   "Agile Robots": {
    "ok": true,
    "count": 2,
-   "raw": 71
+   "raw": 70
   },
   "Mercedes-Benz (Stuttgart region)": {
    "ok": true,
@@ -5742,7 +5742,7 @@
   "Hensoldt (Ulm/Oberkochen)": {
    "ok": true,
    "count": 23,
-   "raw": 56
+   "raw": 55
   },
   "OHB (Bremen)": {
    "ok": true,
@@ -23957,8 +23957,7 @@
    "posted": "2026-12-10",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-10T23:23:49+00:00",
-   "closed_at": "2026-12-18T04:13:08+00:00"
+   "first_seen": "2026-12-10T23:23:49+00:00"
   },
   {
    "company": "Akkodis",
@@ -72843,7 +72842,8 @@
    "posted": "2026-11-19",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-19T18:35:14+00:00"
+   "first_seen": "2026-11-19T18:35:14+00:00",
+   "closed_at": "2026-12-18T07:14:27+00:00"
   },
   {
    "company": "Bertrandt",
@@ -73018,7 +73018,8 @@
    "posted": "2026-11-19",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-19T18:35:14+00:00"
+   "first_seen": "2026-11-19T18:35:14+00:00",
+   "closed_at": "2026-12-18T07:14:27+00:00"
   },
   {
    "company": "The Exploration Company",
@@ -111936,5 +111937,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-18T06:42:25+00:00"
+ "updated": "2026-12-18T07:14:27+00:00"
 }
