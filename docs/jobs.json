@@ -3931,7 +3931,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
    "count": 6
   },
   "Cerebras": {
@@ -4302,7 +4302,7 @@
   "Rocket Lab": {
    "ok": true,
    "count": 0,
-   "raw": 561
+   "raw": 564
   },
   "Lightmatter": {
    "ok": true,
@@ -4312,12 +4312,12 @@
   "Crusoe": {
    "ok": true,
    "count": 0,
-   "raw": 249
+   "raw": 248
   },
   "Etched": {
    "ok": true,
    "count": 0,
-   "raw": 130
+   "raw": 129
   },
   "Fluidstack": {
    "ok": true,
@@ -4852,7 +4852,7 @@
   "OpenAI": {
    "ok": true,
    "count": 0,
-   "raw": 886
+   "raw": 889
   },
   "ClickHouse": {
    "ok": true,
@@ -4892,7 +4892,7 @@
   "Anthropic": {
    "ok": true,
    "count": 0,
-   "raw": 721
+   "raw": 722
   },
   "Vectara": {
    "ok": true,
@@ -111524,5 +111524,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-18T00:45:46+00:00"
+ "updated": "2026-12-18T01:38:41+00:00"
 }
