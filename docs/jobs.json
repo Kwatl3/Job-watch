@@ -981,8 +981,8 @@
  "companies": {
   "CERN": {
    "ok": true,
-   "count": 31,
-   "raw": 90
+   "count": 30,
+   "raw": 88
   },
   "Thales (Workday, Germany)": {
    "ok": false,
@@ -990,9 +990,9 @@
    "count": 30
   },
   "ESA": {
-   "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.esa.int', port=443): Max retries exceeded with url: /search/?q=&startrow=0&sortColumn=referencedate&sortDirection=desc (Caused by ConnectTimeoutError(<HT",
-   "count": 22
+   "ok": true,
+   "count": 22,
+   "raw": 34
   },
   "EUMETSAT": {
    "ok": true,
@@ -1121,8 +1121,8 @@
   },
   "OHB": {
    "ok": true,
-   "count": 132,
-   "raw": 258
+   "count": 131,
+   "raw": 257
   },
   "Heckler & Koch": {
    "ok": true,
@@ -4317,7 +4317,7 @@
   "Etched": {
    "ok": true,
    "count": 0,
-   "raw": 129
+   "raw": 130
   },
   "Fluidstack": {
    "ok": true,
@@ -4887,7 +4887,7 @@
   "Databricks": {
    "ok": true,
    "count": 3,
-   "raw": 754
+   "raw": 753
   },
   "Anthropic": {
    "ok": true,
@@ -54007,7 +54007,8 @@
    "posted": "2026-11-26",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-11-26T18:56:31+00:00"
+   "first_seen": "2026-11-26T18:56:31+00:00",
+   "closed_at": "2026-12-18T07:38:46+00:00"
   },
   {
    "company": "Akkodis",
@@ -79201,7 +79202,8 @@
    "posted": "2026-11-10",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-11-10T12:55:23+00:00"
+   "first_seen": "2026-11-10T12:55:23+00:00",
+   "closed_at": "2026-12-18T07:38:46+00:00"
   },
   {
    "company": "Rohde & Schwarz",
@@ -111937,5 +111939,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-18T07:14:27+00:00"
+ "updated": "2026-12-18T07:38:46+00:00"
 }
