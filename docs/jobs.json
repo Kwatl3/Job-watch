@@ -1107,12 +1107,12 @@
   "Hensoldt": {
    "ok": true,
    "count": 215,
-   "raw": 550
+   "raw": 549
   },
   "TKMS": {
    "ok": true,
-   "count": 104,
-   "raw": 226
+   "count": 105,
+   "raw": 227
   },
   "RENK": {
    "ok": true,
@@ -1121,8 +1121,8 @@
   },
   "OHB": {
    "ok": true,
-   "count": 133,
-   "raw": 261
+   "count": 132,
+   "raw": 260
   },
   "Heckler & Koch": {
    "ok": true,
@@ -1131,7 +1131,7 @@
   },
   "Quantum Systems": {
    "ok": true,
-   "count": 11,
+   "count": 12,
    "raw": 201
   },
   "Terma": {
@@ -1436,7 +1436,7 @@
   },
   "Akkodis": {
    "ok": true,
-   "count": 151,
+   "count": 148,
    "raw": 300
   },
   "ALB Fils Klinikum": {
@@ -3697,7 +3697,7 @@
   "Daher": {
    "ok": true,
    "count": 0,
-   "raw": 26
+   "raw": 27
   },
   "Latecoere": {
    "ok": true,
@@ -3842,7 +3842,7 @@
   "Helsing": {
    "ok": true,
    "count": 53,
-   "raw": 154
+   "raw": 155
   },
   "Stark Defence": {
    "ok": false,
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": true,
-   "count": 0,
-   "raw": 3
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "count": 0
   },
   "IONOS": {
    "ok": true,
@@ -4287,12 +4287,12 @@
   "Tenstorrent": {
    "ok": true,
    "count": 3,
-   "raw": 141
+   "raw": 140
   },
   "Nebius": {
    "ok": true,
    "count": 14,
-   "raw": 315
+   "raw": 316
   },
   "Together AI": {
    "ok": true,
@@ -4617,7 +4617,7 @@
   "Pure Storage": {
    "ok": true,
    "count": 3,
-   "raw": 472
+   "raw": 473
   },
   "EdgeConnex": {
    "ok": true,
@@ -4887,7 +4887,7 @@
   "Databricks": {
    "ok": true,
    "count": 3,
-   "raw": 751
+   "raw": 752
   },
   "Anthropic": {
    "ok": true,
@@ -5861,6 +5861,101 @@
   }
  },
  "jobs": [
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-647123-7878-4652-S",
+   "title": "Schichtleiter Lebensmittelproduktion (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Zwenkau, Sachsen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647123-7878-4652-S",
+   "posted": "2026-12-18",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-18T13:10:52+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-648460-7878-8290-S",
+   "title": "Projektverantwortlicher Produktvarianten- und Konfigurationsmanagement (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Taufkirchen, Kreis München, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-648460-7878-8290-S",
+   "posted": "2026-12-18",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-18T13:10:52+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-647120-7878-9958-S",
+   "title": "Konstrukteur Blech- & Schweißbaugruppen (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Kassel, Hessen, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647120-7878-9958-S",
+   "posted": "2026-12-18",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-18T13:10:52+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-644667-7878-8852-S",
+   "title": "Ingenieur (m/w/d) Arbeitsvorbereitung und Produktionsplanung",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Kassel, Hessen, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-644667-7878-8852-S",
+   "posted": "2026-12-18",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-18T13:10:52+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-648457-7878-4798-S",
+   "title": "Data Scientist Engineering (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "München, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-648457-7878-4798-S",
+   "posted": "2026-12-18",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-18T13:10:52+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-646898-7878-2420-S",
+   "title": "Cybersecurity Engineer (m/w/d) Vehicle Systems",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Kassel, Hessen, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-646898-7878-2420-S",
+   "posted": "2026-12-18",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-18T13:10:52+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-647013-7878-8775-S",
+   "title": "Applikationsingenieur",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Leipzig, Sachsen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647013-7878-8775-S",
+   "posted": "2026-12-18",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-18T13:10:52+00:00"
+  },
+  {
+   "company": "Quantum Systems",
+   "id": "2837620",
+   "title": "Release & Configuration Manager - Land Domain  (m/f/d)",
+   "location": "Gilching, Germany",
+   "url": "https://career.quantum-systems.com/o/release-configuration-manager-land-domain-mfd",
+   "posted": "2026-11-23",
+   "match": 2,
+   "src": "site",
+   "first_seen": "2026-12-18T13:10:52+00:00"
+  },
   {
    "company": "SYNERGIE Personal",
    "id": "12704-9WSD8VFMMBRI2E05-S",
@@ -25763,7 +25858,8 @@
    "posted": "2026-12-11",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-11T12:15:52+00:00"
+   "first_seen": "2026-12-11T12:15:52+00:00",
+   "closed_at": "2026-12-18T13:10:52+00:00"
   },
   {
    "company": "Airbus Defence and Space",
@@ -25869,7 +25965,8 @@
    "posted": "2026-12-10",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-10T23:23:49+00:00"
+   "first_seen": "2026-12-10T23:23:49+00:00",
+   "closed_at": "2026-12-18T13:10:52+00:00"
   },
   {
    "company": "Akkodis",
@@ -25894,7 +25991,8 @@
    "posted": "2026-12-10",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-10T23:23:49+00:00"
+   "first_seen": "2026-12-10T23:23:49+00:00",
+   "closed_at": "2026-12-18T13:10:52+00:00"
   },
   {
    "company": "Akkodis",
@@ -26032,7 +26130,8 @@
    "posted": "2026-12-10",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-10T23:23:49+00:00"
+   "first_seen": "2026-12-10T23:23:49+00:00",
+   "closed_at": "2026-12-18T13:10:52+00:00"
   },
   {
    "company": "Akkodis",
@@ -26056,7 +26155,8 @@
    "posted": "2026-12-10",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-10T23:23:49+00:00"
+   "first_seen": "2026-12-10T23:23:49+00:00",
+   "closed_at": "2026-12-18T13:10:52+00:00"
   },
   {
    "company": "General Dynamics",
@@ -26141,7 +26241,8 @@
    "posted": "2026-12-10",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-10T23:23:49+00:00"
+   "first_seen": "2026-12-10T23:23:49+00:00",
+   "closed_at": "2026-12-18T13:10:52+00:00"
   },
   {
    "company": "Akkodis",
@@ -26190,7 +26291,8 @@
    "posted": "2026-12-10",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-10T23:23:49+00:00"
+   "first_seen": "2026-12-10T23:23:49+00:00",
+   "closed_at": "2026-12-18T13:10:52+00:00"
   },
   {
    "company": "The Exploration Company",
@@ -26274,7 +26376,8 @@
    "posted": "2026-12-10",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-10T23:23:49+00:00"
+   "first_seen": "2026-12-10T23:23:49+00:00",
+   "closed_at": "2026-12-18T13:10:52+00:00"
   },
   {
    "company": "Akkodis",
@@ -27753,7 +27856,8 @@
    "posted": "2026-12-09",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-10T06:24:25+00:00"
+   "first_seen": "2026-12-10T06:24:25+00:00",
+   "closed_at": "2026-12-18T13:10:52+00:00"
   },
   {
    "company": "CERN",
@@ -27787,7 +27891,8 @@
    "posted": "2026-12-09",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-10T06:24:25+00:00"
+   "first_seen": "2026-12-10T06:24:25+00:00",
+   "closed_at": "2026-12-18T13:10:52+00:00"
   },
   {
    "company": "CERN",
@@ -34677,7 +34782,7 @@
    "title": "Construction Project Manager",
    "location": "Béthune, Pas-de-Calais, France",
    "url": "https://careers.nebius.com/?gh_jid=5060187101",
-   "posted": "2026-12-17T17:08:10-05:00",
+   "posted": "2026-12-18T07:38:52-05:00",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-07T16:09:14+00:00"
@@ -55374,8 +55479,7 @@
    "posted": "2026-11-26",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-26T18:56:31+00:00",
-   "closed_at": "2026-12-18T12:37:57+00:00"
+   "first_seen": "2026-11-26T18:56:31+00:00"
   },
   {
    "company": "Akkodis",
@@ -58144,7 +58248,8 @@
    "posted": "2026-11-24",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-11-24T12:19:51+00:00"
+   "first_seen": "2026-11-24T12:19:51+00:00",
+   "closed_at": "2026-12-18T13:10:52+00:00"
   },
   {
    "company": "OHB",
@@ -76536,7 +76641,7 @@
    "title": "Senior Fullstack Engineer",
    "location": "Amsterdam, Netherlands; Germany; Israel; Prague, Czech Republic; Remote - Europe; United Kingdom",
    "url": "https://careers.nebius.com/?gh_jid=4811809101",
-   "posted": "2026-12-17T17:08:10-05:00",
+   "posted": "2026-12-18T07:40:12-05:00",
    "match": 1,
    "src": "site",
    "first_seen": "2026-11-16T18:18:22+00:00"
@@ -86221,7 +86326,7 @@
    "title": "Staff Machine Learning Engineer, LLM Inference Optimization",
    "location": "Amsterdam, Netherlands; Berlin, Germany; London, United Kingdom; Poland; Prague, Czech Republic; Zurich, Switzerland",
    "url": "https://careers.nebius.com/?gh_jid=5012275101",
-   "posted": "2026-12-17T17:08:10-05:00",
+   "posted": "2026-12-18T07:42:02-05:00",
    "match": 1,
    "src": "site",
    "first_seen": "2026-10-21T15:01:27+00:00"
@@ -86232,7 +86337,7 @@
    "title": "Senior Machine Learning Engineer, LLM Inference Optimization",
    "location": "Amsterdam, Netherlands; Berlin, Germany; Israel; Remote - Europe",
    "url": "https://careers.nebius.com/?gh_jid=4986448101",
-   "posted": "2026-12-17T17:08:10-05:00",
+   "posted": "2026-12-18T07:42:02-05:00",
    "match": 1,
    "src": "site",
    "first_seen": "2026-10-21T15:01:27+00:00"
@@ -91018,6 +91123,54 @@
   },
   {
    "company": "Nebius",
+   "id": "4794437101",
+   "title": "L3 Support Engineer",
+   "location": "Béthune, Pas-de-Calais, France",
+   "url": "https://careers.nebius.com/?gh_jid=4794437101",
+   "posted": "2026-12-18T07:39:53-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T16:50:46+00:00",
+   "seed": true
+  },
+  {
+   "company": "Nebius",
+   "id": "4724503101",
+   "title": "Senior Data Engineer",
+   "location": "Germany; Israel; Netherlands; Prague, Czech Republic; Remote - Europe; United Kingdom",
+   "url": "https://careers.nebius.com/?gh_jid=4724503101",
+   "posted": "2026-12-18T07:39:01-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T16:50:46+00:00",
+   "seed": true
+  },
+  {
+   "company": "Nebius",
+   "id": "4967927101",
+   "title": "Senior/Tech Lead Backend Engineer (Managed Kubernetes)",
+   "location": "Amsterdam, Netherlands; Berlin, Germany; United Kingdom",
+   "url": "https://careers.nebius.com/?gh_jid=4967927101",
+   "posted": "2026-12-18T07:37:43-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T16:50:46+00:00",
+   "seed": true
+  },
+  {
+   "company": "Nebius",
+   "id": "4558219101",
+   "title": "Senior Backend Engineer",
+   "location": "Germany",
+   "url": "https://careers.nebius.com/?gh_jid=4558219101",
+   "posted": "2026-12-18T07:37:41-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T16:50:46+00:00",
+   "seed": true
+  },
+  {
+   "company": "Nebius",
    "id": "4383057101",
    "title": "Senior HPC Engineer, GPU Compute",
    "location": "Amsterdam, Netherlands; Berlin, Germany; London, United Kingdom",
@@ -91059,54 +91212,6 @@
    "location": "Amsterdam, Netherlands; Germany; Israel; London, United Kingdom; Remote - Europe; United Kingdom",
    "url": "https://careers.nebius.com/?gh_jid=4889227101",
    "posted": "2026-12-18T07:37:36-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T16:50:46+00:00",
-   "seed": true
-  },
-  {
-   "company": "Nebius",
-   "id": "4967927101",
-   "title": "Senior/Tech Lead Backend Engineer (Managed Kubernetes)",
-   "location": "Amsterdam, Netherlands; Berlin, Germany; United Kingdom",
-   "url": "https://careers.nebius.com/?gh_jid=4967927101",
-   "posted": "2026-12-17T17:08:10-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T16:50:46+00:00",
-   "seed": true
-  },
-  {
-   "company": "Nebius",
-   "id": "4724503101",
-   "title": "Senior Data Engineer",
-   "location": "Germany; Israel; Netherlands; Prague, Czech Republic; Remote - Europe; United Kingdom",
-   "url": "https://careers.nebius.com/?gh_jid=4724503101",
-   "posted": "2026-12-17T17:08:10-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T16:50:46+00:00",
-   "seed": true
-  },
-  {
-   "company": "Nebius",
-   "id": "4558219101",
-   "title": "Senior Backend Engineer",
-   "location": "Germany",
-   "url": "https://careers.nebius.com/?gh_jid=4558219101",
-   "posted": "2026-12-17T17:08:10-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T16:50:46+00:00",
-   "seed": true
-  },
-  {
-   "company": "Nebius",
-   "id": "4794437101",
-   "title": "L3 Support Engineer",
-   "location": "Béthune, Pas-de-Calais, France",
-   "url": "https://careers.nebius.com/?gh_jid=4794437101",
-   "posted": "2026-12-17T17:08:10-05:00",
    "match": 1,
    "src": "site",
    "first_seen": "2026-10-09T16:50:46+00:00",
@@ -111955,5 +112060,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-18T12:37:57+00:00"
+ "updated": "2026-12-18T13:10:52+00:00"
 }
