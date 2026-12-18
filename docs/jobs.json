@@ -1102,7 +1102,7 @@
   "Rohde & Schwarz": {
    "ok": true,
    "count": 48,
-   "raw": 105
+   "raw": 107
   },
   "Hensoldt": {
    "ok": true,
@@ -1531,7 +1531,7 @@
   },
   "Bertrandt": {
    "ok": true,
-   "count": 138,
+   "count": 143,
    "raw": 300
   },
   "Beurer": {
@@ -1892,7 +1892,7 @@
   "Fichtner": {
    "ok": true,
    "count": 5,
-   "raw": 39
+   "raw": 40
   },
   "Firmengruppe Liebherr": {
    "ok": true,
@@ -3627,7 +3627,7 @@
   "Liebherr-Aerospace": {
    "ok": true,
    "count": 39,
-   "raw": 65
+   "raw": 71
   },
   "Collins Aerospace": {
    "ok": true,
@@ -3886,8 +3886,8 @@
   },
   "Airbus Defence and Space": {
    "ok": true,
-   "count": 56,
-   "raw": 115
+   "count": 54,
+   "raw": 113
   },
   "Dornier": {
    "ok": true,
@@ -3931,7 +3931,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
    "count": 6
   },
   "Cerebras": {
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
-   "count": 0
+   "ok": true,
+   "count": 0,
+   "raw": 3
   },
   "IONOS": {
    "ok": true,
@@ -4887,7 +4887,7 @@
   "Databricks": {
    "ok": true,
    "count": 3,
-   "raw": 755
+   "raw": 754
   },
   "Anthropic": {
    "ok": true,
@@ -5861,6 +5861,126 @@
   }
  },
  "jobs": [
+  {
+   "company": "Bertrandt",
+   "id": "12288-5031603855-S",
+   "title": "Zerspanungsmechaniker (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "Köln, Nordrhein Westfalen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5031603855-S",
+   "posted": "2026-12-18",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-18T06:18:50+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5031606694-S",
+   "title": "Technischer Produktdesigner (m/w/d) - Anlagenbau",
+   "employer": "Bertrandt AG",
+   "location": "Köln, Nordrhein Westfalen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5031606694-S",
+   "posted": "2026-12-18",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-18T06:18:50+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5031603651-S",
+   "title": "Qualitätsmanager (m/w/d) | Defence & Aerospace",
+   "employer": "Bertrandt AG",
+   "location": "Hamburg, Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5031603651-S",
+   "posted": "2026-12-18",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-18T06:18:50+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5031609785-S",
+   "title": "Qualitätsmanager (m/w/d) | Defence & Aerospace",
+   "employer": "Bertrandt AG",
+   "location": "Bremen, Bremen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5031609785-S",
+   "posted": "2026-12-18",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-18T06:18:50+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5031605698-S",
+   "title": "Mitarbeiter Lagerlogistik / Frachtabfertigung (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "Frankfurt am Main, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5031605698-S",
+   "posted": "2026-12-18",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-18T06:18:50+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5031591807-S",
+   "title": "Mitarbeiter (m/w/d) Produktion - Reagenzienherstellung bei Roche Mannheim",
+   "employer": "Bertrandt AG",
+   "location": "Mannheim, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5031591807-S",
+   "posted": "2026-12-18",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-18T06:18:50+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5031599978-S",
+   "title": "Lieferantenmanager (m/w/d) | Defence & Aerospace",
+   "employer": "Bertrandt AG",
+   "location": "Hamburg, Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5031599978-S",
+   "posted": "2026-12-18",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-18T06:18:50+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5031598619-S",
+   "title": "Industriemechaniker / Mechatroniker (m/w/d) für die Reinraummontage",
+   "employer": "Bertrandt AG",
+   "location": "Köln, Nordrhein Westfalen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5031598619-S",
+   "posted": "2026-12-18",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-18T06:18:50+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5031594615-S",
+   "title": "Einkäufer (m/w/d) für elektrische Baugruppen | Defence & Aerospace",
+   "employer": "Bertrandt AG",
+   "location": "Kassel, Hessen, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5031594615-S",
+   "posted": "2026-12-18",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-18T06:18:50+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5031608475-S",
+   "title": "CNC-Programmierer / Zerspanungsmechaniker (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "Gerlingen, Württemberg, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5031608475-S",
+   "posted": "2026-12-18",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-18T06:18:50+00:00"
+  },
   {
    "company": "Bizerba",
    "id": "20036-44638825-1217-S",
@@ -13947,7 +14067,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00",
+   "closed_at": "2026-12-18T06:18:50+00:00"
   },
   {
    "company": "Bertrandt",
@@ -14007,7 +14128,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00",
+   "closed_at": "2026-12-18T06:18:50+00:00"
   },
   {
    "company": "Bertrandt",
@@ -14272,7 +14394,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00",
+   "closed_at": "2026-12-18T06:18:50+00:00"
   },
   {
    "company": "Bertrandt",
@@ -14320,7 +14443,8 @@
    "posted": "2026-12-15",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00",
+   "closed_at": "2026-12-18T06:18:50+00:00"
   },
   {
    "company": "Bertrandt",
@@ -14405,7 +14529,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00",
+   "closed_at": "2026-12-18T06:18:50+00:00"
   },
   {
    "company": "Bertrandt",
@@ -23123,7 +23248,8 @@
    "posted": "2026-12-11",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-11T12:15:52+00:00"
+   "first_seen": "2026-12-11T12:15:52+00:00",
+   "closed_at": "2026-12-18T06:18:50+00:00"
   },
   {
    "company": "Rohde & Schwarz",
@@ -37343,7 +37469,8 @@
    "posted": "2026-12-03",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-04T08:31:21+00:00"
+   "first_seen": "2026-12-04T08:31:21+00:00",
+   "closed_at": "2026-12-18T06:18:50+00:00"
   },
   {
    "company": "Airbus Defence and Space",
@@ -87053,10 +87180,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892971002",
+   "id": "8892965002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Remote - Germany",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
+   "location": "Amsterdam, Netherlands",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
    "posted": "2026-12-15T19:05:11-05:00",
    "match": 2,
    "src": "site",
@@ -87064,10 +87191,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892965002",
+   "id": "8892971002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Amsterdam, Netherlands",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
+   "location": "Remote - Germany",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
    "posted": "2026-12-15T19:05:11-05:00",
    "match": 2,
    "src": "site",
@@ -97430,10 +97557,10 @@
   },
   {
    "company": "Hensoldt",
-   "id": "https://jobs.hensoldt.net/job/Ulm-Senior-Systemingenieur-luftgest%C3%BCtzte-Aufkl%C3%A4rung-%28wmd%29-89077/1370452655/",
+   "id": "https://jobs.hensoldt.net/job/Ulm-Senior-Systemingenieur-luftgest%C3%BCtzte-Aufkl%C3%A4rung-%28wmd%29-89077/1330050455/",
    "title": "Senior Systemingenieur luftgestützte Aufklärung (w/m/d)",
    "location": "Ulm, DE, 89077",
-   "url": "https://jobs.hensoldt.net/job/Ulm-Senior-Systemingenieur-luftgest%C3%BCtzte-Aufkl%C3%A4rung-%28wmd%29-89077/1370452655/",
+   "url": "https://jobs.hensoldt.net/job/Ulm-Senior-Systemingenieur-luftgest%C3%BCtzte-Aufkl%C3%A4rung-%28wmd%29-89077/1330050455/",
    "posted": "2026-12-02",
    "match": 1,
    "src": "site",
@@ -97441,10 +97568,10 @@
   },
   {
    "company": "Hensoldt",
-   "id": "https://jobs.hensoldt.net/job/Ulm-Senior-Systemingenieur-luftgest%C3%BCtzte-Aufkl%C3%A4rung-%28wmd%29-89077/1330050455/",
+   "id": "https://jobs.hensoldt.net/job/Ulm-Senior-Systemingenieur-luftgest%C3%BCtzte-Aufkl%C3%A4rung-%28wmd%29-89077/1370452655/",
    "title": "Senior Systemingenieur luftgestützte Aufklärung (w/m/d)",
    "location": "Ulm, DE, 89077",
-   "url": "https://jobs.hensoldt.net/job/Ulm-Senior-Systemingenieur-luftgest%C3%BCtzte-Aufkl%C3%A4rung-%28wmd%29-89077/1330050455/",
+   "url": "https://jobs.hensoldt.net/job/Ulm-Senior-Systemingenieur-luftgest%C3%BCtzte-Aufkl%C3%A4rung-%28wmd%29-89077/1370452655/",
    "posted": "2026-12-02",
    "match": 1,
    "src": "site",
@@ -111525,5 +111652,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-18T05:36:40+00:00"
+ "updated": "2026-12-18T06:18:50+00:00"
 }
