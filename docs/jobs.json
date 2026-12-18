@@ -1011,8 +1011,8 @@
   },
   "KNDS": {
    "ok": true,
-   "count": 45,
-   "raw": 121
+   "count": 46,
+   "raw": 122
   },
   "John Cockerill": {
    "ok": true,
@@ -1107,7 +1107,7 @@
   "Hensoldt": {
    "ok": true,
    "count": 213,
-   "raw": 545
+   "raw": 546
   },
   "TKMS": {
    "ok": true,
@@ -1436,7 +1436,7 @@
   },
   "Akkodis": {
    "ok": true,
-   "count": 143,
+   "count": 145,
    "raw": 300
   },
   "ALB Fils Klinikum": {
@@ -3776,8 +3776,8 @@
   },
   "Lürssen": {
    "ok": true,
-   "count": 27,
-   "raw": 57
+   "count": 20,
+   "raw": 48
   },
   "Rheinmetall Landsysteme": {
    "ok": true,
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
-   "count": 0
+   "ok": true,
+   "count": 0,
+   "raw": 3
   },
   "IONOS": {
    "ok": true,
@@ -4292,7 +4292,7 @@
   "Nebius": {
    "ok": true,
    "count": 14,
-   "raw": 320
+   "raw": 319
   },
   "Together AI": {
    "ok": true,
@@ -4887,7 +4887,7 @@
   "Databricks": {
    "ok": true,
    "count": 3,
-   "raw": 753
+   "raw": 752
   },
   "Anthropic": {
    "ok": true,
@@ -5861,6 +5861,66 @@
   }
  },
  "jobs": [
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-637031-7878-3534-S",
+   "title": "Zerspanungsmechaniker - Luftfahrt (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Frankfurt am Main, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-637031-7878-3534-S",
+   "posted": "2026-12-18",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-18T08:14:31+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-643746-7878-2398-S",
+   "title": "Techniker / Ingenieur (m/w/d) Automatisierungstechnik",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Nordendorf, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-643746-7878-2398-S",
+   "posted": "2026-12-18",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-18T08:14:31+00:00"
+  },
+  {
+   "company": "Lürssen",
+   "id": "10001-1004178746-S",
+   "title": "Fertigungskoordinator/ Teilprojektleiter Fertigung (m/w/d) der Außenbereiche Yachtbau",
+   "employer": "Lürssen Werft Rendsburg GmbH & Co. KG",
+   "location": "Schacht-Audorf, Schleswig Holstein",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004178746-S",
+   "posted": "2026-12-18",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-18T08:14:31+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-643740-7878-1970-S",
+   "title": "Elektrokonstrukteur (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Rain, Lech, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-643740-7878-1970-S",
+   "posted": "2026-12-18",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-18T08:14:31+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-644578-7878-1145-S",
+   "title": "Change & Configuration Manager (m/w/d) - Luft- und Raumfahrt",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Donauwörth, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-644578-7878-1145-S",
+   "posted": "2026-12-18",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-18T08:14:31+00:00"
+  },
   {
    "company": "OHB (Bremen)",
    "id": "18777-990723198-S",
@@ -23957,7 +24017,8 @@
    "posted": "2026-12-10",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-10T23:23:49+00:00"
+   "first_seen": "2026-12-10T23:23:49+00:00",
+   "closed_at": "2026-12-18T08:14:31+00:00"
   },
   {
    "company": "Akkodis",
@@ -29980,7 +30041,8 @@
    "posted": "2026-12-08",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-08T17:04:25+00:00"
+   "first_seen": "2026-12-08T17:04:25+00:00",
+   "closed_at": "2026-12-18T08:14:31+00:00"
   },
   {
    "company": "Bertrandt",
@@ -86136,8 +86198,7 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-10-21T15:01:27+00:00",
-   "employer": "KNDS Deutschland Maintenance GmbH",
-   "closed_at": "2026-12-17T23:35:41+00:00"
+   "employer": "KNDS Deutschland Maintenance GmbH"
   },
   {
    "company": "Sopra Steria",
@@ -87459,10 +87520,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892971002",
+   "id": "8892965002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Remote - Germany",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
+   "location": "Amsterdam, Netherlands",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
    "posted": "2026-12-15T19:05:11-05:00",
    "match": 2,
    "src": "site",
@@ -87470,10 +87531,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892965002",
+   "id": "8892971002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Amsterdam, Netherlands",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
+   "location": "Remote - Germany",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
    "posted": "2026-12-15T19:05:11-05:00",
    "match": 2,
    "src": "site",
@@ -89703,7 +89764,8 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-10-12T15:08:30+00:00",
-   "employer": "Lürssen Werft Rendsburg GmbH & Co. KG"
+   "employer": "Lürssen Werft Rendsburg GmbH & Co. KG",
+   "closed_at": "2026-12-18T08:14:31+00:00"
   },
   {
    "company": "Lürssen",
@@ -89763,7 +89825,8 @@
    "match": 2,
    "src": "agency",
    "first_seen": "2026-10-12T15:08:30+00:00",
-   "employer": "Lürssen Werft Rendsburg GmbH & Co. KG"
+   "employer": "Lürssen Werft Rendsburg GmbH & Co. KG",
+   "closed_at": "2026-12-18T08:14:31+00:00"
   },
   {
    "company": "Lürssen",
@@ -89811,7 +89874,8 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-10-12T15:08:30+00:00",
-   "employer": "Lürssen Werft Rendsburg GmbH & Co. KG"
+   "employer": "Lürssen Werft Rendsburg GmbH & Co. KG",
+   "closed_at": "2026-12-18T08:14:31+00:00"
   },
   {
    "company": "Isar Aerospace",
@@ -101048,7 +101112,8 @@
    "first_seen": "2026-10-08T15:38:14+00:00",
    "seed": true,
    "src": "agency",
-   "employer": "Lürssen Werft Rendsburg GmbH & Co. KG"
+   "employer": "Lürssen Werft Rendsburg GmbH & Co. KG",
+   "closed_at": "2026-12-18T08:14:31+00:00"
   },
   {
    "company": "Lürssen",
@@ -101061,7 +101126,8 @@
    "first_seen": "2026-10-08T15:38:14+00:00",
    "seed": true,
    "src": "agency",
-   "employer": "Lürssen Werft Rendsburg GmbH & Co. KG"
+   "employer": "Lürssen Werft Rendsburg GmbH & Co. KG",
+   "closed_at": "2026-12-18T08:14:31+00:00"
   },
   {
    "company": "Lürssen",
@@ -101074,7 +101140,8 @@
    "first_seen": "2026-10-08T15:38:14+00:00",
    "seed": true,
    "src": "agency",
-   "employer": "Lürssen Werft Rendsburg GmbH & Co. KG"
+   "employer": "Lürssen Werft Rendsburg GmbH & Co. KG",
+   "closed_at": "2026-12-18T08:14:31+00:00"
   },
   {
    "company": "Lürssen",
@@ -101087,7 +101154,8 @@
    "first_seen": "2026-10-08T15:38:14+00:00",
    "seed": true,
    "src": "agency",
-   "employer": "Lürssen Werft Rendsburg GmbH & Co. KG"
+   "employer": "Lürssen Werft Rendsburg GmbH & Co. KG",
+   "closed_at": "2026-12-18T08:14:31+00:00"
   },
   {
    "company": "Lürssen",
@@ -101994,7 +102062,8 @@
    "first_seen": "2026-10-08T15:38:14+00:00",
    "seed": true,
    "src": "agency",
-   "employer": "Lürssen Werft Rendsburg GmbH & Co. KG"
+   "employer": "Lürssen Werft Rendsburg GmbH & Co. KG",
+   "closed_at": "2026-12-18T08:14:31+00:00"
   },
   {
    "company": "Dynamit Nobel Defence",
@@ -111939,5 +112008,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-18T07:38:46+00:00"
+ "updated": "2026-12-18T08:14:31+00:00"
 }
