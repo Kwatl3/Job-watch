@@ -990,9 +990,9 @@
    "count": 30
   },
   "ESA": {
-   "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.esa.int', port=443): Max retries exceeded with url: /search/?q=&startrow=0&sortColumn=referencedate&sortDirection=desc (Caused by ConnectTimeoutError(<HT",
-   "count": 26
+   "ok": true,
+   "count": 26,
+   "raw": 40
   },
   "EUMETSAT": {
    "ok": true,
@@ -59512,32 +59512,6 @@
    "closed_at": "2026-12-15T14:15:45+00:00"
   },
   {
-   "company": "Lufthansa Technik",
-   "id": "13348-1656656-1-S",
-   "title": "Senior Engineer Defense",
-   "employer": "Lufthansa Technik AG",
-   "location": "Hamburg, Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13348-1656656-1-S",
-   "posted": "2026-11-23",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-23T14:26:24+00:00",
-   "closed_at": "2026-12-05T00:49:33+00:00"
-  },
-  {
-   "company": "Lufthansa Technik (Hamburg)",
-   "id": "13348-1656656-1-S",
-   "title": "Senior Engineer Defense",
-   "employer": "Lufthansa Technik AG",
-   "location": "Hamburg, Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13348-1656656-1-S",
-   "posted": "2026-11-23",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-23T14:26:24+00:00",
-   "closed_at": "2026-12-05T00:49:33+00:00"
-  },
-  {
    "company": "Bertrandt",
    "id": "10001-1004057345-S",
    "title": "Qualitätsmanager Halbleiterindustrie (m/w/d)",
@@ -59599,58 +59573,6 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-23T14:26:24+00:00"
-  },
-  {
-   "company": "Lufthansa Technik",
-   "id": "13348-1656658-1-S",
-   "title": "Project Chief Engineer Defense",
-   "employer": "Lufthansa Technik AG",
-   "location": "Hamburg, Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13348-1656658-1-S",
-   "posted": "2026-11-23",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-23T14:26:24+00:00",
-   "closed_at": "2026-12-05T00:49:33+00:00"
-  },
-  {
-   "company": "Lufthansa Technik (Hamburg)",
-   "id": "13348-1656658-1-S",
-   "title": "Project Chief Engineer Defense",
-   "employer": "Lufthansa Technik AG",
-   "location": "Hamburg, Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13348-1656658-1-S",
-   "posted": "2026-11-23",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-23T14:26:24+00:00",
-   "closed_at": "2026-12-05T00:49:33+00:00"
-  },
-  {
-   "company": "Lufthansa Technik",
-   "id": "13348-1656657-1-S",
-   "title": "Principal Engineer Defense",
-   "employer": "Lufthansa Technik AG",
-   "location": "Hamburg, Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13348-1656657-1-S",
-   "posted": "2026-11-23",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-23T14:26:24+00:00",
-   "closed_at": "2026-12-05T00:49:33+00:00"
-  },
-  {
-   "company": "Lufthansa Technik (Hamburg)",
-   "id": "13348-1656657-1-S",
-   "title": "Principal Engineer Defense",
-   "employer": "Lufthansa Technik AG",
-   "location": "Hamburg, Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13348-1656657-1-S",
-   "posted": "2026-11-23",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-23T14:26:24+00:00",
-   "closed_at": "2026-12-05T00:49:33+00:00"
   },
   {
    "company": "Bertrandt",
@@ -63337,20 +63259,6 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00"
-  },
-  {
-   "company": "Lufthansa Technik (Hamburg)",
-   "id": "13348-1651935-1-S",
-   "title": "Ingenieur Entwicklung Avionics and Electrical Systems (m/w/divers)",
-   "employer": "Lufthansa Technik AG",
-   "location": "Hamburg, Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13348-1651935-1-S",
-   "posted": "2026-11-09",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true,
-   "closed_at": "2026-12-05T00:49:33+00:00"
   },
   {
    "company": "Brunel (Stuttgart region)",
@@ -79393,19 +79301,6 @@
    "match": 2,
    "src": "site",
    "first_seen": "2026-11-09T21:37:00+00:00"
-  },
-  {
-   "company": "Lufthansa Technik",
-   "id": "13348-1651935-1-S",
-   "title": "Ingenieur Entwicklung Avionics and Electrical Systems (m/w/divers)",
-   "location": "Hamburg, Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13348-1651935-1-S",
-   "posted": "2026-11-09",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-09T21:37:00+00:00",
-   "employer": "Lufthansa Technik AG",
-   "closed_at": "2026-12-05T00:49:33+00:00"
   },
   {
    "company": "Airbus Defence and Space",
@@ -110941,5 +110836,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-19T00:46:36+00:00"
+ "updated": "2026-12-19T01:12:00+00:00"
 }
