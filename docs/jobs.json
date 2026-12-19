@@ -3721,8 +3721,8 @@
   },
   "FACC": {
    "ok": true,
-   "count": 7,
-   "raw": 11
+   "count": 3,
+   "raw": 6
   },
   "Hexcel": {
    "ok": true,
@@ -3792,7 +3792,7 @@
   "Dynamit Nobel Defence": {
    "ok": true,
    "count": 19,
-   "raw": 43
+   "raw": 42
   },
   "Hirtenberger": {
    "ok": true,
@@ -3857,7 +3857,7 @@
   "Tytan Technologies": {
    "ok": true,
    "count": 1,
-   "raw": 5
+   "raw": 4
   },
   "Isar Aerospace": {
    "ok": true,
@@ -3931,7 +3931,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
    "count": 6
   },
   "Cerebras": {
@@ -73364,7 +73364,8 @@
    "posted": "2026-11-19",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-19T18:35:14+00:00"
+   "first_seen": "2026-11-19T18:35:14+00:00",
+   "closed_at": "2026-12-19T23:08:39+00:00"
   },
   {
    "company": "Bertrandt",
@@ -73389,7 +73390,8 @@
    "posted": "2026-11-19",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-19T18:35:14+00:00"
+   "first_seen": "2026-11-19T18:35:14+00:00",
+   "closed_at": "2026-12-19T23:08:39+00:00"
   },
   {
    "company": "FACC",
@@ -73401,7 +73403,8 @@
    "posted": "2026-11-19",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-19T18:35:14+00:00"
+   "first_seen": "2026-11-19T18:35:14+00:00",
+   "closed_at": "2026-12-19T23:08:39+00:00"
   },
   {
    "company": "FACC",
@@ -73413,7 +73416,8 @@
    "posted": "2026-11-19",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-19T18:35:14+00:00"
+   "first_seen": "2026-11-19T18:35:14+00:00",
+   "closed_at": "2026-12-19T23:08:39+00:00"
   },
   {
    "company": "Bertrandt",
@@ -110799,5 +110803,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-19T22:35:43+00:00"
+ "updated": "2026-12-19T23:08:39+00:00"
 }
