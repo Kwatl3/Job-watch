@@ -4071,7 +4071,7 @@
   },
   "Northern Data": {
    "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
    "count": 0
   },
   "IONOS": {
@@ -110931,5 +110931,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-19T07:11:18+00:00"
+ "updated": "2026-12-19T08:36:11+00:00"
 }
