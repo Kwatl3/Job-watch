@@ -4071,7 +4071,7 @@
   },
   "Northern Data": {
    "ok": false,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
    "count": 0
   },
   "IONOS": {
@@ -65676,19 +65676,6 @@
    "closed_at": "2026-12-05T07:57:08+00:00"
   },
   {
-   "company": "Rolls-Royce",
-   "id": "19146-100015711920-S",
-   "title": "Mitarbeiter (m/w/d) für unsere Motoren und Boxenmontage BR 4000",
-   "employer": "Rolls-Royce Power Systems AG",
-   "location": "Friedrichshafen, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19146-100015711920-S",
-   "posted": "2026-10-09",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "closed_at": "2026-12-05T08:55:42+00:00"
-  },
-  {
    "company": "KNDS",
    "id": "15537-JOB-863144-S",
    "title": "Kaufmännischer Projektleiter Bewaffnungssysteme (m/w/d)",
@@ -87428,19 +87415,6 @@
    "first_seen": "2026-10-14T12:02:47+00:00"
   },
   {
-   "company": "Airbus Defence and Space",
-   "id": "16947-976639133-S",
-   "title": "Flight Operations Engineer (d/f/m)",
-   "location": "Manching, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-976639133-S",
-   "posted": "2026-10-14",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-10-14T07:58:45+00:00",
-   "employer": "Airbus Defence and Space GmbH",
-   "closed_at": "2026-12-05T08:55:42+00:00"
-  },
-  {
    "company": "KNDS",
    "id": "10000-1208280913-S",
    "title": "Elektroniker (m/w/d) Verbindungssysteme / Kabelfertigung",
@@ -99797,20 +99771,6 @@
    "employer": "Rocket Factory Augsburg AG"
   },
   {
-   "company": "Moog",
-   "id": "13645-287557-S",
-   "title": "Quality Engineer (m/w/d) Defense",
-   "location": "Böblingen, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13645-287557-S",
-   "posted": "2026-11-05",
-   "match": 1,
-   "first_seen": "2026-10-08T15:38:14+00:00",
-   "seed": true,
-   "src": "agency",
-   "employer": "Moog",
-   "closed_at": "2026-12-05T08:55:42+00:00"
-  },
-  {
    "company": "Airbus Defence and Space",
    "id": "16947-975489932-S",
    "title": "Supply Chain Quality Manager for service provider (m/w/d)",
@@ -110931,5 +110891,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-19T08:36:11+00:00"
+ "updated": "2026-12-19T09:10:36+00:00"
 }
