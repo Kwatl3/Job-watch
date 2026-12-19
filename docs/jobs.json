@@ -3931,7 +3931,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
    "count": 6
   },
   "Cerebras": {
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
-   "count": 0
+   "ok": true,
+   "count": 0,
+   "raw": 3
   },
   "IONOS": {
    "ok": true,
@@ -110781,5 +110781,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-19T12:35:54+00:00"
+ "updated": "2026-12-19T13:09:49+00:00"
 }
