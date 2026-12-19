@@ -1436,8 +1436,8 @@
   },
   "Akkodis": {
    "ok": true,
-   "count": 149,
-   "raw": 300
+   "count": 148,
+   "raw": 299
   },
   "ALB Fils Klinikum": {
    "ok": true,
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": true,
-   "count": 0,
-   "raw": 3
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "count": 0
   },
   "IONOS": {
    "ok": true,
@@ -38951,7 +38951,8 @@
    "posted": "2026-12-04",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-04T17:51:52+00:00"
+   "first_seen": "2026-12-04T17:51:52+00:00",
+   "closed_at": "2026-12-19T18:11:56+00:00"
   },
   {
    "company": "Bertrandt",
@@ -53167,18 +53168,6 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-28T02:55:28+00:00"
-  },
-  {
-   "company": "CERN",
-   "id": "744000164089799",
-   "title": "Mechanical/Electromechanical Technician (ATLAS ITk Upgrade) (EP-DT-EO-2026-215-LD)",
-   "location": "Geneva, CH",
-   "url": "https://jobs.smartrecruiters.com/CERN/744000164089799",
-   "posted": "2026-11-27",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-11-28T02:55:28+00:00",
-   "closed_at": "2026-12-05T17:53:00+00:00"
   },
   {
    "company": "ESA",
@@ -110781,5 +110770,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-19T17:36:30+00:00"
+ "updated": "2026-12-19T18:11:56+00:00"
 }
