@@ -1090,9 +1090,9 @@
    "raw": 1005
   },
   "MTU Aero Engines": {
-   "ok": true,
-   "count": 2,
-   "raw": 70
+   "ok": false,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.mtu.de/careers/online-job-market/s/all/all/all/all/",
+   "count": 2
   },
   "Diehl": {
    "ok": false,
@@ -1120,9 +1120,9 @@
    "raw": 54
   },
   "OHB": {
-   "ok": true,
-   "count": 140,
-   "raw": 269
+   "ok": false,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://career-ohb.csod.com/ux/ats/careersite/4/home?c=career-ohb",
+   "count": 140
   },
   "Heckler & Koch": {
    "ok": true,
@@ -86530,10 +86530,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892971002",
+   "id": "8892965002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Remote - Germany",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
+   "location": "Amsterdam, Netherlands",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
    "posted": "2026-12-15T19:05:11-05:00",
    "match": 2,
    "src": "site",
@@ -86541,10 +86541,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892965002",
+   "id": "8892971002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Amsterdam, Netherlands",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
+   "location": "Remote - Germany",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
    "posted": "2026-12-15T19:05:11-05:00",
    "match": 2,
    "src": "site",
@@ -110678,5 +110678,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-20T19:09:33+00:00"
+ "updated": "2026-12-20T19:35:52+00:00"
 }
