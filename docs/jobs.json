@@ -990,9 +990,9 @@
    "count": 30
   },
   "ESA": {
-   "ok": true,
-   "count": 26,
-   "raw": 40
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.esa.int', port=443): Max retries exceeded with url: /search/?q=&startrow=0&sortColumn=referencedate&sortDirection=desc (Caused by ConnectTimeoutError(<HT",
+   "count": 26
   },
   "EUMETSAT": {
    "ok": true,
@@ -1436,7 +1436,7 @@
   },
   "Akkodis": {
    "ok": true,
-   "count": 147,
+   "count": 149,
    "raw": 300
   },
   "ALB Fils Klinikum": {
@@ -3886,8 +3886,8 @@
   },
   "Airbus Defence and Space": {
    "ok": true,
-   "count": 55,
-   "raw": 113
+   "count": 54,
+   "raw": 111
   },
   "Dornier": {
    "ok": true,
@@ -4572,7 +4572,7 @@
   "Astera Labs": {
    "ok": true,
    "count": 2,
-   "raw": 182
+   "raw": 183
   },
   "Black Semiconductor": {
    "ok": true,
@@ -5676,8 +5676,8 @@
   },
   "Airbus (Bremen)": {
    "ok": true,
-   "count": 3,
-   "raw": 11
+   "count": 2,
+   "raw": 9
   },
   "Airbus (Stade/Buxtehude)": {
    "ok": true,
@@ -5686,8 +5686,8 @@
   },
   "Airbus Defence and Space (Bremen)": {
    "ok": true,
-   "count": 3,
-   "raw": 11
+   "count": 2,
+   "raw": 9
   },
   "Airbus Defence and Space (Munich/Ottobrunn)": {
    "ok": true,
@@ -30273,8 +30273,7 @@
    "posted": "2026-12-09",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-09T16:19:00+00:00",
-   "closed_at": "2026-12-18T14:11:23+00:00"
+   "first_seen": "2026-12-09T16:19:00+00:00"
   },
   {
    "company": "Akkodis",
@@ -30501,8 +30500,7 @@
    "posted": "2026-12-09",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-09T16:19:00+00:00",
-   "closed_at": "2026-12-18T14:11:23+00:00"
+   "first_seen": "2026-12-09T16:19:00+00:00"
   },
   {
    "company": "Akkodis",
@@ -40226,19 +40224,6 @@
    "src": "agency",
    "first_seen": "2026-12-04T13:59:00+00:00",
    "closed_at": "2026-12-15T18:33:15+00:00"
-  },
-  {
-   "company": "Rohde & Schwarz",
-   "id": "14225-26892f729710ee27-S",
-   "title": "Ingenieur (m/w/d)",
-   "employer": "ROHDE & SCHWARZ Messgerätebau GmbH",
-   "location": "Memmingen, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14225-26892f729710ee27-S",
-   "posted": "2026-12-04",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-04T13:59:00+00:00",
-   "closed_at": "2026-12-06T07:13:41+00:00"
   },
   {
    "company": "Dekra",
@@ -54610,7 +54595,8 @@
    "posted": "2026-11-27",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-11-27T11:18:58+00:00"
+   "first_seen": "2026-11-27T11:18:58+00:00",
+   "closed_at": "2026-12-20T07:14:21+00:00"
   },
   {
    "company": "Airbus (Bremen)",
@@ -54622,7 +54608,8 @@
    "posted": "2026-11-27",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-11-27T11:18:58+00:00"
+   "first_seen": "2026-11-27T11:18:58+00:00",
+   "closed_at": "2026-12-20T07:14:21+00:00"
   },
   {
    "company": "Airbus Defence and Space (Bremen)",
@@ -54634,7 +54621,8 @@
    "posted": "2026-11-27",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-11-27T11:18:58+00:00"
+   "first_seen": "2026-11-27T11:18:58+00:00",
+   "closed_at": "2026-12-20T07:14:21+00:00"
   },
   {
    "company": "General Dynamics",
@@ -110630,5 +110618,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-20T06:39:38+00:00"
+ "updated": "2026-12-20T07:14:21+00:00"
 }
