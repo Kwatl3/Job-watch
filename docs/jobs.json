@@ -990,9 +990,9 @@
    "count": 30
   },
   "ESA": {
-   "ok": true,
-   "count": 26,
-   "raw": 40
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.esa.int', port=443): Max retries exceeded with url: /search/?q=&startrow=0&sortColumn=referencedate&sortDirection=desc (Caused by ConnectTimeoutError(<HT",
+   "count": 26
   },
   "EUMETSAT": {
    "ok": true,
@@ -110632,5 +110632,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-20T04:36:50+00:00"
+ "updated": "2026-12-20T05:12:15+00:00"
 }
