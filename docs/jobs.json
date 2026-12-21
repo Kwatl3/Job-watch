@@ -982,7 +982,7 @@
   "CERN": {
    "ok": true,
    "count": 29,
-   "raw": 91
+   "raw": 92
   },
   "Thales (Workday, Germany)": {
    "ok": false,
@@ -1111,8 +1111,8 @@
   },
   "TKMS": {
    "ok": true,
-   "count": 113,
-   "raw": 241
+   "count": 114,
+   "raw": 242
   },
   "RENK": {
    "ok": true,
@@ -1121,8 +1121,8 @@
   },
   "OHB": {
    "ok": true,
-   "count": 143,
-   "raw": 276
+   "count": 144,
+   "raw": 277
   },
   "Heckler & Koch": {
    "ok": true,
@@ -2597,7 +2597,7 @@
   "Rud. Otto Meyer Technik": {
    "ok": true,
    "count": 24,
-   "raw": 95
+   "raw": 96
   },
   "Rutronik Elektronische Bauelemente": {
    "ok": true,
@@ -3862,7 +3862,7 @@
   "Isar Aerospace": {
    "ok": true,
    "count": 71,
-   "raw": 156
+   "raw": 157
   },
   "Rocket Factory Augsburg": {
    "ok": true,
@@ -3887,7 +3887,7 @@
   "Airbus Defence and Space": {
    "ok": true,
    "count": 57,
-   "raw": 114
+   "raw": 113
   },
   "Dornier": {
    "ok": true,
@@ -3931,7 +3931,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
+   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
    "count": 6
   },
   "Cerebras": {
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
-   "count": 0
+   "ok": true,
+   "count": 0,
+   "raw": 2
   },
   "IONOS": {
    "ok": true,
@@ -4162,7 +4162,7 @@
   "Formlabs": {
    "ok": true,
    "count": 5,
-   "raw": 281
+   "raw": 282
   },
   "Carbon": {
    "ok": false,
@@ -4292,7 +4292,7 @@
   "Nebius": {
    "ok": true,
    "count": 15,
-   "raw": 318
+   "raw": 319
   },
   "Together AI": {
    "ok": true,
@@ -4617,7 +4617,7 @@
   "Pure Storage": {
    "ok": true,
    "count": 3,
-   "raw": 471
+   "raw": 469
   },
   "EdgeConnex": {
    "ok": true,
@@ -4877,7 +4877,7 @@
   "Graphcore": {
    "ok": true,
    "count": 0,
-   "raw": 136
+   "raw": 135
   },
   "Scale AI": {
    "ok": true,
@@ -5692,7 +5692,7 @@
   "Airbus Defence and Space (Munich/Ottobrunn)": {
    "ok": true,
    "count": 4,
-   "raw": 13
+   "raw": 12
   },
   "Airbus Helicopters (Donauwörth)": {
    "ok": true,
@@ -5861,6 +5861,17 @@
   }
  },
  "jobs": [
+  {
+   "company": "OHB",
+   "id": "9177",
+   "title": "Thermal Ingenieur:in (m/w/d)",
+   "location": "Weßling bei München, DE",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9177?c=career-ohb",
+   "posted": "2026-12-21",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-21T14:37:50+00:00"
+  },
   {
    "company": "Akkodis",
    "id": "12634-BB-643234-7878-5729-S",
@@ -42498,7 +42509,7 @@
   {
    "company": "Vincorion",
    "id": "20367-nx6t6dl90h-S",
-   "title": "Konstrukteur:in / Konstruktionsingenieur (all genders) – Masch...",
+   "title": "Konstrukteurin / Konstruktionsingenieurin (uvGE) – Maschinenba...",
    "employer": "VINCORION Advanced Systems GmbHWedel",
    "location": "Essen, Ruhr, Nordrhein Westfalen",
    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20367-nx6t6dl90h-S",
@@ -80423,7 +80434,7 @@
   {
    "company": "Vincorion",
    "id": "20367-xsacrggqoe-S",
-   "title": "Assistent:in Director Engineering (all genders)",
+   "title": "Assistentin Director Engineering (uvGE)",
    "location": "Altenstadt bei Schongau, Bayern",
    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20367-xsacrggqoe-S",
    "posted": "2026-11-09",
@@ -88590,8 +88601,7 @@
    "match": 2,
    "src": "agency",
    "first_seen": "2026-10-13T11:01:44+00:00",
-   "employer": "TKMS Wismar GmbH",
-   "closed_at": "2026-12-21T13:36:42+00:00"
+   "employer": "TKMS Wismar GmbH"
   },
   {
    "company": "Quantum Systems",
@@ -111606,5 +111616,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-21T14:12:34+00:00"
+ "updated": "2026-12-21T14:37:50+00:00"
 }
