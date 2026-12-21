@@ -1122,7 +1122,7 @@
   "OHB": {
    "ok": true,
    "count": 146,
-   "raw": 278
+   "raw": 279
   },
   "Heckler & Koch": {
    "ok": true,
@@ -3931,7 +3931,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
    "count": 6
   },
   "Cerebras": {
@@ -3947,7 +3947,7 @@
   "CoreWeave": {
    "ok": true,
    "count": 0,
-   "raw": 333
+   "raw": 334
   },
   "Infineon Technologies": {
    "ok": true,
@@ -4162,7 +4162,7 @@
   "Formlabs": {
    "ok": true,
    "count": 5,
-   "raw": 299
+   "raw": 300
   },
   "Carbon": {
    "ok": false,
@@ -4302,12 +4302,12 @@
   "Rocket Lab": {
    "ok": true,
    "count": 0,
-   "raw": 564
+   "raw": 567
   },
   "Lightmatter": {
    "ok": true,
    "count": 0,
-   "raw": 81
+   "raw": 80
   },
   "Crusoe": {
    "ok": true,
@@ -4327,7 +4327,7 @@
   "Saronic": {
    "ok": true,
    "count": 0,
-   "raw": 334
+   "raw": 337
   },
   "Siemens Energy": {
    "ok": true,
@@ -4597,7 +4597,7 @@
   "Vast Data": {
    "ok": true,
    "count": 0,
-   "raw": 204
+   "raw": 205
   },
   "Vantage Data Centers": {
    "ok": true,
@@ -4887,7 +4887,7 @@
   "Databricks": {
    "ok": true,
    "count": 3,
-   "raw": 733
+   "raw": 730
   },
   "Anthropic": {
    "ok": true,
@@ -98196,7 +98196,7 @@
    "company": "Hensoldt",
    "id": "https://jobs.hensoldt.net/job/F%C3%BCrstenfeldbruck-Musterpr%C3%BCfingenieur-Electrics-Avionics-%28wmd%29-82256/1334923755/",
    "title": "Musterprüfingenieur Electrics / Avionics (w/m/d)",
-   "location": "Kiel, DE, 24114 • Hamburg, DE, 22335 • Kiel, DE, 24145 • Koblenz, DE, 56073 • Wilhelmshaven, DE, 26389 • Bremen, DE, 28757 • Köln, DE, 51147 • Bremen, DE, 28757 • Köln, DE, 50676 • Fürstenfeldbruck, DE, 82256",
+   "location": "Koblenz, DE, 56073 • Bremen, DE, 28757 • Kiel, DE, 24114 • Hamburg, DE, 22335 • Köln, DE, 50676 • Bremen, DE, 28757 • Köln, DE, 51147 • Wilhelmshaven, DE, 26389 • Kiel, DE, 24145 • Fürstenfeldbruck, DE, 82256",
    "url": "https://jobs.hensoldt.net/job/F%C3%BCrstenfeldbruck-Musterpr%C3%BCfingenieur-Electrics-Avionics-%28wmd%29-82256/1334923755/",
    "posted": "2026-11-30",
    "match": 1,
@@ -111933,5 +111933,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-21T20:36:41+00:00"
+ "updated": "2026-12-21T21:10:51+00:00"
 }
