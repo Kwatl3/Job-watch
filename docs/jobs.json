@@ -990,9 +990,9 @@
    "count": 30
   },
   "ESA": {
-   "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.esa.int', port=443): Max retries exceeded with url: /search/?q=&startrow=0&sortColumn=referencedate&sortDirection=desc (Caused by ConnectTimeoutError(<HT",
-   "count": 26
+   "ok": true,
+   "count": 26,
+   "raw": 40
   },
   "EUMETSAT": {
    "ok": true,
@@ -1132,7 +1132,7 @@
   "Quantum Systems": {
    "ok": true,
    "count": 11,
-   "raw": 210
+   "raw": 211
   },
   "Terma": {
    "ok": true,
@@ -3942,12 +3942,12 @@
   "Lambda": {
    "ok": true,
    "count": 0,
-   "raw": 117
+   "raw": 116
   },
   "CoreWeave": {
    "ok": true,
    "count": 0,
-   "raw": 333
+   "raw": 332
   },
   "Infineon Technologies": {
    "ok": true,
@@ -4302,7 +4302,7 @@
   "Rocket Lab": {
    "ok": true,
    "count": 0,
-   "raw": 561
+   "raw": 564
   },
   "Lightmatter": {
    "ok": true,
@@ -4312,7 +4312,7 @@
   "Crusoe": {
    "ok": true,
    "count": 0,
-   "raw": 243
+   "raw": 242
   },
   "Etched": {
    "ok": true,
@@ -4617,7 +4617,7 @@
   "Pure Storage": {
    "ok": true,
    "count": 3,
-   "raw": 468
+   "raw": 467
   },
   "EdgeConnex": {
    "ok": true,
@@ -4822,7 +4822,7 @@
   "ElevenLabs": {
    "ok": true,
    "count": 0,
-   "raw": 81
+   "raw": 82
   },
   "Krea": {
    "ok": true,
@@ -4852,12 +4852,12 @@
   "OpenAI": {
    "ok": true,
    "count": 0,
-   "raw": 898
+   "raw": 899
   },
   "ClickHouse": {
    "ok": true,
    "count": 4,
-   "raw": 223
+   "raw": 220
   },
   "Parloa": {
    "ok": false,
@@ -4866,8 +4866,8 @@
   },
   "Celonis": {
    "ok": true,
-   "count": 10,
-   "raw": 246
+   "count": 11,
+   "raw": 252
   },
   "Dataiku": {
    "ok": true,
@@ -5861,6 +5861,17 @@
   }
  },
  "jobs": [
+  {
+   "company": "Celonis",
+   "id": "8240746003",
+   "title": "Senior Digital Transformation & Process Optimisation Consultant - Public Sector",
+   "location": "Remote, Germany, Berlin",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8240746003?gh_jid=8240746003",
+   "posted": "2026-12-21T12:37:32-05:00",
+   "match": 2,
+   "src": "site",
+   "first_seen": "2026-12-21T18:13:36+00:00"
+  },
   {
    "company": "Axelera AI",
    "id": "af56041a-bf19-468b-bf09-4dbbe992d61a",
@@ -36383,6 +36394,17 @@
    "closed_at": "2026-12-10T03:14:41+00:00"
   },
   {
+   "company": "Celonis",
+   "id": "8228356003",
+   "title": "Senior Digital Transformation & Process Optimisation Consultant - Public Sector",
+   "location": "Munich, Germany",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8228356003?gh_jid=8228356003",
+   "posted": "2026-12-21T12:37:49-05:00",
+   "match": 2,
+   "src": "site",
+   "first_seen": "2026-12-08T17:04:25+00:00"
+  },
+  {
    "company": "Isar Aerospace",
    "id": "5060140101",
    "title": "(Senior) Systems Engineer, Spectrum Engineering (m/f/d)",
@@ -36411,17 +36433,6 @@
    "location": "Aachen, North Rhine-Westphalia, Germany",
    "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4761671005",
    "posted": "2026-12-16T15:18:39-05:00",
-   "match": 2,
-   "src": "site",
-   "first_seen": "2026-12-08T17:04:25+00:00"
-  },
-  {
-   "company": "Celonis",
-   "id": "8228356003",
-   "title": "Senior Digital Transformation & Process Optimisation Consultant - Public Sector",
-   "location": "Munich, Germany",
-   "url": "https://job-boards.greenhouse.io/celonis/jobs/8228356003?gh_jid=8228356003",
-   "posted": "2026-12-15T05:52:56-05:00",
    "match": 2,
    "src": "site",
    "first_seen": "2026-12-08T17:04:25+00:00"
@@ -111266,5 +111277,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-21T17:39:10+00:00"
+ "updated": "2026-12-21T18:13:36+00:00"
 }
