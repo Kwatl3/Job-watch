@@ -1107,12 +1107,12 @@
   "Hensoldt": {
    "ok": true,
    "count": 219,
-   "raw": 547
+   "raw": 546
   },
   "TKMS": {
    "ok": true,
-   "count": 114,
-   "raw": 242
+   "count": 113,
+   "raw": 241
   },
   "RENK": {
    "ok": true,
@@ -1132,7 +1132,7 @@
   "Quantum Systems": {
    "ok": true,
    "count": 11,
-   "raw": 209
+   "raw": 210
   },
   "Terma": {
    "ok": true,
@@ -2597,7 +2597,7 @@
   "Rud. Otto Meyer Technik": {
    "ok": true,
    "count": 24,
-   "raw": 94
+   "raw": 95
   },
   "Rutronik Elektronische Bauelemente": {
    "ok": true,
@@ -3861,8 +3861,8 @@
   },
   "Isar Aerospace": {
    "ok": true,
-   "count": 70,
-   "raw": 155
+   "count": 71,
+   "raw": 156
   },
   "Rocket Factory Augsburg": {
    "ok": true,
@@ -3891,8 +3891,8 @@
   },
   "Dornier": {
    "ok": true,
-   "count": 2,
-   "raw": 12
+   "count": 3,
+   "raw": 13
   },
   "Diamond Aircraft": {
    "ok": true,
@@ -3942,7 +3942,7 @@
   "Lambda": {
    "ok": true,
    "count": 0,
-   "raw": 116
+   "raw": 115
   },
   "CoreWeave": {
    "ok": true,
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
-   "count": 0
+   "ok": true,
+   "count": 0,
+   "raw": 2
   },
   "IONOS": {
    "ok": true,
@@ -4592,7 +4592,7 @@
   "Submer": {
    "ok": true,
    "count": 0,
-   "raw": 8
+   "raw": 7
   },
   "Vast Data": {
    "ok": true,
@@ -4617,7 +4617,7 @@
   "Pure Storage": {
    "ok": true,
    "count": 3,
-   "raw": 469
+   "raw": 471
   },
   "EdgeConnex": {
    "ok": true,
@@ -4847,7 +4847,7 @@
   "Wayve": {
    "ok": true,
    "count": 0,
-   "raw": 137
+   "raw": 136
   },
   "OpenAI": {
    "ok": true,
@@ -4872,7 +4872,7 @@
   "Dataiku": {
    "ok": true,
    "count": 0,
-   "raw": 35
+   "raw": 34
   },
   "Graphcore": {
    "ok": true,
@@ -4887,7 +4887,7 @@
   "Databricks": {
    "ok": true,
    "count": 3,
-   "raw": 740
+   "raw": 741
   },
   "Anthropic": {
    "ok": true,
@@ -4907,7 +4907,7 @@
   "Elastic": {
    "ok": true,
    "count": 0,
-   "raw": 322
+   "raw": 321
   },
   "Merantix": {
    "ok": true,
@@ -5861,6 +5861,29 @@
   }
  },
  "jobs": [
+  {
+   "company": "Isar Aerospace",
+   "id": "5084602101",
+   "title": "Engine Assembly Manager, Spectrum AIT",
+   "location": "Parsdorf, Bavaria, Germany",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5084602101",
+   "posted": "2026-12-21T08:20:14-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-21T13:36:42+00:00"
+  },
+  {
+   "company": "Dornier",
+   "id": "13635-48cdb5af_JB5326557-S",
+   "title": "Stress Engineer (m/w/d)",
+   "employer": "Dornier Seawings GmbH",
+   "location": "Weßling, Oberbayern, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-48cdb5af_JB5326557-S",
+   "posted": "2026-12-21",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-21T13:36:42+00:00"
+  },
   {
    "company": "Akkodis",
    "id": "12634-BB-643251-7878-2869-S",
@@ -7889,8 +7912,7 @@
    "posted": "2026-12-11",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-12-20T23:11:48+00:00",
-   "closed_at": "2026-12-21T13:12:26+00:00"
+   "first_seen": "2026-12-20T23:11:48+00:00"
   },
   {
    "company": "Hensoldt",
@@ -88489,7 +88511,8 @@
    "match": 2,
    "src": "agency",
    "first_seen": "2026-10-13T11:01:44+00:00",
-   "employer": "TKMS Wismar GmbH"
+   "employer": "TKMS Wismar GmbH",
+   "closed_at": "2026-12-21T13:36:42+00:00"
   },
   {
    "company": "Quantum Systems",
@@ -97073,7 +97096,8 @@
    "posted": "2026-12-11",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
+   "first_seen": "2026-10-09T06:06:52+00:00",
+   "closed_at": "2026-12-21T13:36:42+00:00"
   },
   {
    "company": "Helsing",
@@ -111503,5 +111527,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-21T13:12:26+00:00"
+ "updated": "2026-12-21T13:36:42+00:00"
 }
