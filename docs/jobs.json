@@ -1111,7 +1111,7 @@
   },
   "TKMS": {
    "ok": true,
-   "count": 114,
+   "count": 113,
    "raw": 241
   },
   "RENK": {
@@ -3937,7 +3937,7 @@
   "Cerebras": {
    "ok": true,
    "count": 0,
-   "raw": 110
+   "raw": 109
   },
   "Lambda": {
    "ok": true,
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": true,
-   "count": 0,
-   "raw": 2
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "count": 0
   },
   "IONOS": {
    "ok": true,
@@ -4302,12 +4302,12 @@
   "Rocket Lab": {
    "ok": true,
    "count": 0,
-   "raw": 561
+   "raw": 564
   },
   "Lightmatter": {
    "ok": true,
    "count": 0,
-   "raw": 82
+   "raw": 81
   },
   "Crusoe": {
    "ok": true,
@@ -4327,7 +4327,7 @@
   "Saronic": {
    "ok": true,
    "count": 0,
-   "raw": 333
+   "raw": 334
   },
   "Siemens Energy": {
    "ok": true,
@@ -4572,7 +4572,7 @@
   "Astera Labs": {
    "ok": true,
    "count": 3,
-   "raw": 184
+   "raw": 185
   },
   "Black Semiconductor": {
    "ok": true,
@@ -4597,7 +4597,7 @@
   "Vast Data": {
    "ok": true,
    "count": 0,
-   "raw": 203
+   "raw": 204
   },
   "Vantage Data Centers": {
    "ok": true,
@@ -4617,7 +4617,7 @@
   "Pure Storage": {
    "ok": true,
    "count": 3,
-   "raw": 465
+   "raw": 466
   },
   "EdgeConnex": {
    "ok": true,
@@ -4852,7 +4852,7 @@
   "OpenAI": {
    "ok": true,
    "count": 0,
-   "raw": 897
+   "raw": 896
   },
   "ClickHouse": {
    "ok": true,
@@ -4907,7 +4907,7 @@
   "Elastic": {
    "ok": true,
    "count": 0,
-   "raw": 320
+   "raw": 321
   },
   "Merantix": {
    "ok": true,
@@ -32561,7 +32561,7 @@
    "company": "Hensoldt",
    "id": "https://jobs.hensoldt.net/job/Koblenz-Projektleiter-Medizintechnik-%28wmd%29-56073/1380322455/",
    "title": "Projektleiter Medizintechnik (w/m/d)",
-   "location": "Wilhelmshaven, DE, 26389 • Bonn, DE, 53175 • Fürstenfeldbruck, DE, 82256 • Koblenz, DE, 56073",
+   "location": "Fürstenfeldbruck, DE, 82256 • Bonn, DE, 53175 • Wilhelmshaven, DE, 26389 • Koblenz, DE, 56073",
    "url": "https://jobs.hensoldt.net/job/Koblenz-Projektleiter-Medizintechnik-%28wmd%29-56073/1380322455/",
    "posted": "2026-12-09",
    "match": 1,
@@ -49550,7 +49550,8 @@
    "posted": "2026-12-02",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-02T11:13:44+00:00"
+   "first_seen": "2026-12-02T11:13:44+00:00",
+   "closed_at": "2026-12-21T20:36:41+00:00"
   },
   {
    "company": "TKMS",
@@ -111932,5 +111933,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-21T20:11:32+00:00"
+ "updated": "2026-12-21T20:36:41+00:00"
 }
