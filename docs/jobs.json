@@ -992,7 +992,7 @@
   "ESA": {
    "ok": true,
    "count": 26,
-   "raw": 40
+   "raw": 38
   },
   "EUMETSAT": {
    "ok": true,
@@ -1092,7 +1092,7 @@
   "MTU Aero Engines": {
    "ok": true,
    "count": 2,
-   "raw": 61
+   "raw": 71
   },
   "Diehl": {
    "ok": false,
@@ -1111,8 +1111,8 @@
   },
   "TKMS": {
    "ok": true,
-   "count": 113,
-   "raw": 240
+   "count": 114,
+   "raw": 242
   },
   "RENK": {
    "ok": true,
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": true,
-   "count": 0,
-   "raw": 2
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "count": 0
   },
   "IONOS": {
    "ok": true,
@@ -4312,7 +4312,7 @@
   "Crusoe": {
    "ok": true,
    "count": 0,
-   "raw": 240
+   "raw": 241
   },
   "Etched": {
    "ok": true,
@@ -4322,7 +4322,7 @@
   "Fluidstack": {
    "ok": true,
    "count": 0,
-   "raw": 219
+   "raw": 218
   },
   "Saronic": {
    "ok": true,
@@ -4822,7 +4822,7 @@
   "ElevenLabs": {
    "ok": true,
    "count": 0,
-   "raw": 80
+   "raw": 79
   },
   "Krea": {
    "ok": true,
@@ -4892,7 +4892,7 @@
   "Anthropic": {
    "ok": true,
    "count": 0,
-   "raw": 725
+   "raw": 726
   },
   "Vectara": {
    "ok": true,
@@ -4907,7 +4907,7 @@
   "Elastic": {
    "ok": true,
    "count": 0,
-   "raw": 331
+   "raw": 330
   },
   "Merantix": {
    "ok": true,
@@ -12675,8 +12675,7 @@
    "posted": "2026-12-18",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-18T09:12:18+00:00",
-   "closed_at": "2026-12-21T23:10:16+00:00"
+   "first_seen": "2026-12-18T09:12:18+00:00"
   },
   {
    "company": "Atlas Elektronik",
@@ -112010,5 +112009,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-21T23:10:16+00:00"
+ "updated": "2026-12-21T23:36:04+00:00"
 }
