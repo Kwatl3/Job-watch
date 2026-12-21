@@ -990,9 +990,9 @@
    "count": 30
   },
   "ESA": {
-   "ok": true,
-   "count": 26,
-   "raw": 40
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.esa.int', port=443): Max retries exceeded with url: /search/?q=&startrow=0&sortColumn=referencedate&sortDirection=desc (Caused by ConnectTimeoutError(<HT",
+   "count": 26
   },
   "EUMETSAT": {
    "ok": true,
@@ -1437,7 +1437,7 @@
   "Akkodis": {
    "ok": true,
    "count": 153,
-   "raw": 299
+   "raw": 300
   },
   "ALB Fils Klinikum": {
    "ok": true,
@@ -3942,12 +3942,12 @@
   "Lambda": {
    "ok": true,
    "count": 0,
-   "raw": 115
+   "raw": 117
   },
   "CoreWeave": {
    "ok": true,
    "count": 0,
-   "raw": 334
+   "raw": 333
   },
   "Infineon Technologies": {
    "ok": true,
@@ -4597,7 +4597,7 @@
   "Vast Data": {
    "ok": true,
    "count": 0,
-   "raw": 205
+   "raw": 204
   },
   "Vantage Data Centers": {
    "ok": true,
@@ -4617,7 +4617,7 @@
   "Pure Storage": {
    "ok": true,
    "count": 3,
-   "raw": 469
+   "raw": 468
   },
   "EdgeConnex": {
    "ok": true,
@@ -4801,8 +4801,8 @@
   },
   "Axelera AI": {
    "ok": true,
-   "count": 2,
-   "raw": 28
+   "count": 3,
+   "raw": 29
   },
   "Lumai": {
    "ok": true,
@@ -4847,12 +4847,12 @@
   "Wayve": {
    "ok": true,
    "count": 0,
-   "raw": 136
+   "raw": 135
   },
   "OpenAI": {
    "ok": true,
    "count": 0,
-   "raw": 899
+   "raw": 898
   },
   "ClickHouse": {
    "ok": true,
@@ -4882,17 +4882,17 @@
   "Scale AI": {
    "ok": true,
    "count": 0,
-   "raw": 152
+   "raw": 151
   },
   "Databricks": {
    "ok": true,
    "count": 3,
-   "raw": 735
+   "raw": 733
   },
   "Anthropic": {
    "ok": true,
    "count": 0,
-   "raw": 721
+   "raw": 720
   },
   "Vectara": {
    "ok": true,
@@ -5861,6 +5861,17 @@
   }
  },
  "jobs": [
+  {
+   "company": "Axelera AI",
+   "id": "af56041a-bf19-468b-bf09-4dbbe992d61a",
+   "title": "Staff Engineer - Product Design Lead",
+   "location": "Hybrid/Remote - Europe (incl. UK)",
+   "url": "https://jobs.ashbyhq.com/axelera/af56041a-bf19-468b-bf09-4dbbe992d61a",
+   "posted": "2026-12-21",
+   "match": 2,
+   "src": "site",
+   "first_seen": "2026-12-21T17:39:10+00:00"
+  },
   {
    "company": "Bertrandt",
    "id": "12288-5033181774-S",
@@ -111255,5 +111266,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-21T17:10:18+00:00"
+ "updated": "2026-12-21T17:39:10+00:00"
 }
