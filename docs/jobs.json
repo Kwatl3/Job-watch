@@ -1092,7 +1092,7 @@
   "MTU Aero Engines": {
    "ok": true,
    "count": 2,
-   "raw": 71
+   "raw": 61
   },
   "Diehl": {
    "ok": false,
@@ -1106,13 +1106,13 @@
   },
   "Hensoldt": {
    "ok": true,
-   "count": 218,
-   "raw": 545
+   "count": 225,
+   "raw": 556
   },
   "TKMS": {
    "ok": true,
-   "count": 114,
-   "raw": 242
+   "count": 113,
+   "raw": 240
   },
   "RENK": {
    "ok": true,
@@ -1272,7 +1272,7 @@
   "Leonardo": {
    "ok": true,
    "count": 11,
-   "raw": 85
+   "raw": 84
   },
   "Fincantieri": {
    "ok": true,
@@ -3947,7 +3947,7 @@
   "CoreWeave": {
    "ok": true,
    "count": 0,
-   "raw": 334
+   "raw": 333
   },
   "Infineon Technologies": {
    "ok": true,
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
-   "count": 0
+   "ok": true,
+   "count": 0,
+   "raw": 2
   },
   "IONOS": {
    "ok": true,
@@ -4312,7 +4312,7 @@
   "Crusoe": {
    "ok": true,
    "count": 0,
-   "raw": 241
+   "raw": 240
   },
   "Etched": {
    "ok": true,
@@ -4892,7 +4892,7 @@
   "Anthropic": {
    "ok": true,
    "count": 0,
-   "raw": 723
+   "raw": 725
   },
   "Vectara": {
    "ok": true,
@@ -5861,6 +5861,83 @@
   }
  },
  "jobs": [
+  {
+   "company": "Hensoldt",
+   "id": "https://jobs.hensoldt.net/job/Ulm-Development-Project-Manager-f%C3%BCr-Fighter-Radare-%28wmd%29-89077/1381819355/",
+   "title": "Development Project Manager für Fighter Radare (w/m/d)",
+   "location": "Ulm, DE, 89077",
+   "url": "https://jobs.hensoldt.net/job/Ulm-Development-Project-Manager-f%C3%BCr-Fighter-Radare-%28wmd%29-89077/1381819355/",
+   "posted": "2026-12-21",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-21T23:10:16+00:00"
+  },
+  {
+   "company": "Hensoldt",
+   "id": "https://jobs.hensoldt.net/job/Ulm-Technischer-Projektleiter-luftgest%C3%BCtzte-Aufkl%C3%A4rung-%28mwd%29-89077/1380851855/",
+   "title": "Technischer Projektleiter luftgestützte Aufklärung (m/w/d)",
+   "location": "Ulm, DE, 89077",
+   "url": "https://jobs.hensoldt.net/job/Ulm-Technischer-Projektleiter-luftgest%C3%BCtzte-Aufkl%C3%A4rung-%28mwd%29-89077/1380851855/",
+   "posted": "2026-12-14",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-21T23:10:16+00:00"
+  },
+  {
+   "company": "Hensoldt",
+   "id": "https://jobs.hensoldt.net/job/Ulm-Systemingenieur-luftgest%C3%BCtzte-Aufkl%C3%A4rung-%28mwd%29-89077/1380870655/",
+   "title": "Systemingenieur luftgestützte Aufklärung (m/w/d)",
+   "location": "Ulm, DE, 89077",
+   "url": "https://jobs.hensoldt.net/job/Ulm-Systemingenieur-luftgest%C3%BCtzte-Aufkl%C3%A4rung-%28mwd%29-89077/1380870655/",
+   "posted": "2026-12-14",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-21T23:10:16+00:00"
+  },
+  {
+   "company": "Hensoldt",
+   "id": "https://jobs.hensoldt.net/job/Ulm-Systemingenieur-Produkt-Entwicklung-f%C3%BCr-Antennen-Subsysteme-%28wmd%29-89077/1380934355/",
+   "title": "Systemingenieur Produkt Entwicklung für Antennen Subsysteme (w/m/d)",
+   "location": "Ulm, DE, 89077",
+   "url": "https://jobs.hensoldt.net/job/Ulm-Systemingenieur-Produkt-Entwicklung-f%C3%BCr-Antennen-Subsysteme-%28wmd%29-89077/1380934355/",
+   "posted": "2026-12-14",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-21T23:10:16+00:00"
+  },
+  {
+   "company": "Hensoldt",
+   "id": "https://jobs.hensoldt.net/job/Ulm-Systemingenieur-Passivradar-%28wmd%29-89077/1380911655/",
+   "title": "Systemingenieur Passivradar (w/m/d)",
+   "location": "Ulm, DE, 89077",
+   "url": "https://jobs.hensoldt.net/job/Ulm-Systemingenieur-Passivradar-%28wmd%29-89077/1380911655/",
+   "posted": "2026-12-14",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-21T23:10:16+00:00"
+  },
+  {
+   "company": "Hensoldt",
+   "id": "https://jobs.hensoldt.net/job/Ulm-Senior-Systemingenieur-Luftfahrt-%28mwd%29-89077/1380861355/",
+   "title": "Senior Systemingenieur Luftfahrt (m/w/d)",
+   "location": "Ulm, DE, 89077",
+   "url": "https://jobs.hensoldt.net/job/Ulm-Senior-Systemingenieur-Luftfahrt-%28mwd%29-89077/1380861355/",
+   "posted": "2026-12-14",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-21T23:10:16+00:00"
+  },
+  {
+   "company": "Hensoldt",
+   "id": "https://jobs.hensoldt.net/job/Ulm-Kaufm%C3%A4nnischer-Prozessexperte-S4-HANA-%28wmd%29-89077/1380952555/",
+   "title": "Kaufmännischer Prozessexperte S4 HANA (w/m/d)",
+   "location": "Taufkirchen, DE, 82024 • Oberkochen, DE, 73447 • Ulm, DE, 89077",
+   "url": "https://jobs.hensoldt.net/job/Ulm-Kaufm%C3%A4nnischer-Prozessexperte-S4-HANA-%28wmd%29-89077/1380952555/",
+   "posted": "2026-12-14",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-21T23:10:16+00:00"
+  },
   {
    "company": "Hensoldt",
    "id": "https://jobs.hensoldt.net/job/F%C3%BCrstenfeldbruck-Systemingenieur-Luftfahrtzulassung-%28mwd%29-82256/1380452455/",
@@ -12598,7 +12675,8 @@
    "posted": "2026-12-18",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-18T09:12:18+00:00"
+   "first_seen": "2026-12-18T09:12:18+00:00",
+   "closed_at": "2026-12-21T23:10:16+00:00"
   },
   {
    "company": "Atlas Elektronik",
@@ -111932,5 +112010,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-21T22:36:08+00:00"
+ "updated": "2026-12-21T23:10:16+00:00"
 }
