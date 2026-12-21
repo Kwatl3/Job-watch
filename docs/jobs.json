@@ -1101,8 +1101,8 @@
   },
   "Rohde & Schwarz": {
    "ok": true,
-   "count": 46,
-   "raw": 106
+   "count": 48,
+   "raw": 110
   },
   "Hensoldt": {
    "ok": true,
@@ -1122,7 +1122,7 @@
   "OHB": {
    "ok": true,
    "count": 141,
-   "raw": 272
+   "raw": 273
   },
   "Heckler & Koch": {
    "ok": true,
@@ -1132,7 +1132,7 @@
   "Quantum Systems": {
    "ok": true,
    "count": 11,
-   "raw": 207
+   "raw": 209
   },
   "Terma": {
    "ok": true,
@@ -3862,7 +3862,7 @@
   "Isar Aerospace": {
    "ok": true,
    "count": 70,
-   "raw": 156
+   "raw": 155
   },
   "Rocket Factory Augsburg": {
    "ok": true,
@@ -3886,8 +3886,8 @@
   },
   "Airbus Defence and Space": {
    "ok": true,
-   "count": 55,
-   "raw": 112
+   "count": 57,
+   "raw": 114
   },
   "Dornier": {
    "ok": true,
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": true,
-   "count": 0,
-   "raw": 3
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "count": 0
   },
   "IONOS": {
    "ok": true,
@@ -4877,7 +4877,7 @@
   "Graphcore": {
    "ok": true,
    "count": 0,
-   "raw": 135
+   "raw": 136
   },
   "Scale AI": {
    "ok": true,
@@ -4892,7 +4892,7 @@
   "Anthropic": {
    "ok": true,
    "count": 0,
-   "raw": 722
+   "raw": 723
   },
   "Vectara": {
    "ok": true,
@@ -4907,7 +4907,7 @@
   "Elastic": {
    "ok": true,
    "count": 0,
-   "raw": 323
+   "raw": 322
   },
   "Merantix": {
    "ok": true,
@@ -4917,7 +4917,7 @@
   "Wandelbots": {
    "ok": true,
    "count": 0,
-   "raw": 7
+   "raw": 6
   },
   "Alice & Bob": {
    "ok": true,
@@ -4932,7 +4932,7 @@
   "Neura Robotics": {
    "ok": true,
    "count": 7,
-   "raw": 219
+   "raw": 218
   },
   "Agile Robots": {
    "ok": true,
@@ -5861,6 +5861,54 @@
   }
  },
  "jobs": [
+  {
+   "company": "Rohde & Schwarz",
+   "id": "10001-1004188811-S",
+   "title": "Teamkoordinator Produktion (m/w/d)",
+   "employer": "Rohde & Schwarz Messgerätebau GmbH",
+   "location": "Memmingen, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004188811-S",
+   "posted": "2026-12-21",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-21T11:11:23+00:00"
+  },
+  {
+   "company": "Rohde & Schwarz",
+   "id": "10001-1004188332-S",
+   "title": "Qualitätsspezialist Endfertigung Avionik (m/w/d)",
+   "employer": "Rohde & Schwarz Messgerätebau GmbH",
+   "location": "Memmingen, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004188332-S",
+   "posted": "2026-12-21",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-21T11:11:23+00:00"
+  },
+  {
+   "company": "Airbus Defence and Space",
+   "id": "16947-991360284-S",
+   "title": "#ET22G Safety & Reliability Engineer (d/m/w)",
+   "employer": "Airbus Defence and Space GmbH",
+   "location": "Donauwörth, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-991360284-S",
+   "posted": "2026-12-21",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-21T11:11:23+00:00"
+  },
+  {
+   "company": "Airbus Defence and Space",
+   "id": "16947-991359385-S",
+   "title": "#ET22G General Environment & Electromagnetic Compatibility Engineer (d/f/m)",
+   "employer": "Airbus Defence and Space GmbH",
+   "location": "Donauwörth, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-991359385-S",
+   "posted": "2026-12-21",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-21T11:11:23+00:00"
+  },
   {
    "company": "Rohde & Schwarz",
    "id": "10001-1004188066-S",
@@ -111616,5 +111664,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-21T10:38:04+00:00"
+ "updated": "2026-12-21T11:11:23+00:00"
 }
