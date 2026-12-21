@@ -982,7 +982,7 @@
   "CERN": {
    "ok": true,
    "count": 29,
-   "raw": 91
+   "raw": 92
   },
   "Thales (Workday, Germany)": {
    "ok": false,
@@ -1121,8 +1121,8 @@
   },
   "OHB": {
    "ok": true,
-   "count": 144,
-   "raw": 276
+   "count": 146,
+   "raw": 278
   },
   "Heckler & Koch": {
    "ok": true,
@@ -1132,7 +1132,7 @@
   "Quantum Systems": {
    "ok": true,
    "count": 11,
-   "raw": 209
+   "raw": 210
   },
   "Terma": {
    "ok": true,
@@ -3756,8 +3756,8 @@
   },
   "Vincorion": {
    "ok": true,
-   "count": 16,
-   "raw": 31
+   "count": 15,
+   "raw": 30
   },
   "NVL Group": {
    "ok": true,
@@ -3862,7 +3862,7 @@
   "Isar Aerospace": {
    "ok": true,
    "count": 71,
-   "raw": 157
+   "raw": 158
   },
   "Rocket Factory Augsburg": {
    "ok": true,
@@ -3931,13 +3931,13 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
+   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
    "count": 6
   },
   "Cerebras": {
    "ok": true,
    "count": 0,
-   "raw": 109
+   "raw": 110
   },
   "Lambda": {
    "ok": true,
@@ -4292,7 +4292,7 @@
   "Nebius": {
    "ok": true,
    "count": 15,
-   "raw": 319
+   "raw": 323
   },
   "Together AI": {
    "ok": true,
@@ -4817,12 +4817,12 @@
   "Synthesia": {
    "ok": true,
    "count": 0,
-   "raw": 11
+   "raw": 13
   },
   "ElevenLabs": {
    "ok": true,
    "count": 0,
-   "raw": 82
+   "raw": 81
   },
   "Krea": {
    "ok": true,
@@ -4852,7 +4852,7 @@
   "OpenAI": {
    "ok": true,
    "count": 0,
-   "raw": 903
+   "raw": 902
   },
   "ClickHouse": {
    "ok": true,
@@ -4927,7 +4927,7 @@
   "Scaleway": {
    "ok": true,
    "count": 0,
-   "raw": 37
+   "raw": 38
   },
   "Neura Robotics": {
    "ok": true,
@@ -5861,6 +5861,28 @@
   }
  },
  "jobs": [
+  {
+   "company": "OHB",
+   "id": "9221",
+   "title": "Quantum Systems Engineer (m/f/d)",
+   "location": "Weßling bei München, DE",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9221?c=career-ohb",
+   "posted": "2026-12-21",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-21T15:37:07+00:00"
+  },
+  {
+   "company": "OHB",
+   "id": "9220",
+   "title": "Project Manager Quantum Systems & Missions (m/f/d)",
+   "location": "Weßling bei München, DE",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9220?c=career-ohb",
+   "posted": "2026-12-21",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-21T15:37:07+00:00"
+  },
   {
    "company": "Akkodis",
    "id": "12634-BB-643229-7878-8941-S",
@@ -81155,7 +81177,8 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-06T11:25:20+00:00",
-   "employer": "VINCORION Advanced Systems GmbHWedel"
+   "employer": "VINCORION Advanced Systems GmbHWedel",
+   "closed_at": "2026-12-21T15:37:07+00:00"
   },
   {
    "company": "KNDS",
@@ -81658,7 +81681,7 @@
   {
    "company": "Vincorion",
    "id": "20367-dhvzipvh2o-S",
-   "title": "Analyst Product Costing (all genders) | Cost Engineering & Pro...",
+   "title": "Analyst Product Costing (uvGE) | Cost Engineering & Produktkos...",
    "location": "Wedel, Schleswig Holstein",
    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20367-dhvzipvh2o-S",
    "posted": "2026-11-05",
@@ -101228,7 +101251,7 @@
   {
    "company": "Vincorion",
    "id": "20367-y37p3869fg-S",
-   "title": "Configuration Manager (all genders) - in Voll- und Teilzeit-",
+   "title": "Configuration Manager (uvGE)",
    "location": "Altenstadt bei Schongau, Bayern",
    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20367-y37p3869fg-S",
    "posted": "2026-09-15",
@@ -111680,5 +111703,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-21T15:10:58+00:00"
+ "updated": "2026-12-21T15:37:07+00:00"
 }
