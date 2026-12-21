@@ -1107,7 +1107,7 @@
   "Hensoldt": {
    "ok": true,
    "count": 219,
-   "raw": 546
+   "raw": 547
   },
   "TKMS": {
    "ok": true,
@@ -1132,7 +1132,7 @@
   "Quantum Systems": {
    "ok": true,
    "count": 11,
-   "raw": 210
+   "raw": 209
   },
   "Terma": {
    "ok": true,
@@ -3756,8 +3756,8 @@
   },
   "Vincorion": {
    "ok": true,
-   "count": 17,
-   "raw": 32
+   "count": 16,
+   "raw": 31
   },
   "NVL Group": {
    "ok": true,
@@ -3931,7 +3931,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
    "count": 6
   },
   "Cerebras": {
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": true,
-   "count": 0,
-   "raw": 2
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "count": 0
   },
   "IONOS": {
    "ok": true,
@@ -4852,7 +4852,7 @@
   "OpenAI": {
    "ok": true,
    "count": 0,
-   "raw": 907
+   "raw": 904
   },
   "ClickHouse": {
    "ok": true,
@@ -4907,7 +4907,7 @@
   "Elastic": {
    "ok": true,
    "count": 0,
-   "raw": 321
+   "raw": 322
   },
   "Merantix": {
    "ok": true,
@@ -5762,7 +5762,7 @@
   "Vyoma": {
    "ok": true,
    "count": 3,
-   "raw": 7
+   "raw": 8
   },
   "SpaceTech (Immenstaad)": {
    "ok": true,
@@ -5861,6 +5861,78 @@
   }
  },
  "jobs": [
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-643234-7878-5729-S",
+   "title": "Projektleiter:in Stillstandsmanagement",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Leuna, Sachsen Anhalt",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-643234-7878-5729-S",
+   "posted": "2026-12-21",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-21T14:12:34+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-643239-7878-6385-S",
+   "title": "Projektingenieur:in Bauabteilung",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Leipzig, Sachsen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-643239-7878-6385-S",
+   "posted": "2026-12-21",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-21T14:12:34+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-643242-7878-7750-S",
+   "title": "Maschinenbauingenieur:in im Anlagenbau",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Leipzig, Sachsen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-643242-7878-7750-S",
+   "posted": "2026-12-21",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-21T14:12:34+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-643240-7878-1908-S",
+   "title": "Ingenieur:in Prozessleittechnik",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Leuna, Sachsen Anhalt",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-643240-7878-1908-S",
+   "posted": "2026-12-21",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-21T14:12:34+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-643245-7878-8833-S",
+   "title": "Ingenieur:in Elektrotechnik im Anlagenbau",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Leipzig, Sachsen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-643245-7878-8833-S",
+   "posted": "2026-12-21",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-21T14:12:34+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-643241-7878-6850-S",
+   "title": "Bauingenieur:in im Anlagenbau",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Leuna, Sachsen Anhalt",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-643241-7878-6850-S",
+   "posted": "2026-12-21",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-21T14:12:34+00:00"
+  },
   {
    "company": "Isar Aerospace",
    "id": "5084602101",
@@ -17059,7 +17131,8 @@
    "posted": "2026-12-16",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-16T08:17:43+00:00"
+   "first_seen": "2026-12-16T08:17:43+00:00",
+   "closed_at": "2026-12-21T14:12:34+00:00"
   },
   {
    "company": "Akkodis",
@@ -23545,7 +23618,8 @@
    "posted": "2026-12-15",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-15T11:38:35+00:00"
+   "first_seen": "2026-12-15T11:38:35+00:00",
+   "closed_at": "2026-12-21T14:12:34+00:00"
   },
   {
    "company": "Bertrandt",
@@ -25079,7 +25153,8 @@
    "posted": "2026-12-14",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-14T17:10:56+00:00"
+   "first_seen": "2026-12-14T17:10:56+00:00",
+   "closed_at": "2026-12-21T14:12:34+00:00"
   },
   {
    "company": "LiveEO",
@@ -25161,7 +25236,8 @@
    "posted": "2026-12-14",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-14T17:10:56+00:00"
+   "first_seen": "2026-12-14T17:10:56+00:00",
+   "closed_at": "2026-12-21T14:12:34+00:00"
   },
   {
    "company": "OHB",
@@ -25242,7 +25318,8 @@
    "posted": "2026-12-14",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-14T17:10:56+00:00"
+   "first_seen": "2026-12-14T17:10:56+00:00",
+   "closed_at": "2026-12-21T14:12:34+00:00"
   },
   {
    "company": "Akkodis",
@@ -25254,7 +25331,8 @@
    "posted": "2026-12-14",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-14T17:10:56+00:00"
+   "first_seen": "2026-12-14T17:10:56+00:00",
+   "closed_at": "2026-12-21T14:12:34+00:00"
   },
   {
    "company": "Akkodis",
@@ -81488,7 +81566,8 @@
    "match": 2,
    "src": "agency",
    "first_seen": "2026-11-05T16:43:16+00:00",
-   "employer": "VINCORION Advanced Systems GmbHWedel"
+   "employer": "VINCORION Advanced Systems GmbHWedel",
+   "closed_at": "2026-12-21T14:12:34+00:00"
   },
   {
    "company": "OHB",
@@ -111527,5 +111606,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-21T13:36:42+00:00"
+ "updated": "2026-12-21T14:12:34+00:00"
 }
