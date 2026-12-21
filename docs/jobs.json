@@ -1101,13 +1101,13 @@
   },
   "Rohde & Schwarz": {
    "ok": true,
-   "count": 43,
-   "raw": 102
+   "count": 46,
+   "raw": 106
   },
   "Hensoldt": {
    "ok": true,
-   "count": 221,
-   "raw": 550
+   "count": 220,
+   "raw": 548
   },
   "TKMS": {
    "ok": true,
@@ -1122,7 +1122,7 @@
   "OHB": {
    "ok": true,
    "count": 141,
-   "raw": 271
+   "raw": 272
   },
   "Heckler & Koch": {
    "ok": true,
@@ -3731,8 +3731,8 @@
   },
   "Jenoptik": {
    "ok": true,
-   "count": 40,
-   "raw": 72
+   "count": 39,
+   "raw": 71
   },
   "Carl Zeiss Optronics": {
    "ok": true,
@@ -3886,8 +3886,8 @@
   },
   "Airbus Defence and Space": {
    "ok": true,
-   "count": 54,
-   "raw": 111
+   "count": 55,
+   "raw": 112
   },
   "Dornier": {
    "ok": true,
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
-   "count": 0
+   "ok": true,
+   "count": 0,
+   "raw": 3
   },
   "IONOS": {
    "ok": true,
@@ -4177,7 +4177,7 @@
   "Protolabs": {
    "ok": true,
    "count": 0,
-   "raw": 67
+   "raw": 68
   },
   "EOS (additive)": {
    "ok": true,
@@ -4292,7 +4292,7 @@
   "Nebius": {
    "ok": true,
    "count": 15,
-   "raw": 317
+   "raw": 318
   },
   "Together AI": {
    "ok": true,
@@ -4782,7 +4782,7 @@
   "DeepL": {
    "ok": true,
    "count": 0,
-   "raw": 6
+   "raw": 7
   },
   "n8n": {
    "ok": true,
@@ -5671,8 +5671,8 @@
   },
   "Airbus (Hamburg)": {
    "ok": true,
-   "count": 21,
-   "raw": 38
+   "count": 19,
+   "raw": 36
   },
   "Airbus (Bremen)": {
    "ok": true,
@@ -5861,6 +5861,54 @@
   }
  },
  "jobs": [
+  {
+   "company": "Rohde & Schwarz",
+   "id": "10001-1004188066-S",
+   "title": "Technischer Mitarbeiter Geräteprüfung – Quereinstieg Elektronikfertigung möglich (m/w/d)",
+   "employer": "Rohde & Schwarz Messgerätebau GmbH",
+   "location": "Memmingen, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004188066-S",
+   "posted": "2026-12-21",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-21T10:38:04+00:00"
+  },
+  {
+   "company": "Rohde & Schwarz",
+   "id": "10001-1004188122-S",
+   "title": "Montagemitarbeiter Elektronikfertigung und Qualitätsprüfung (m/w/d)",
+   "employer": "Rohde & Schwarz Messgerätebau GmbH",
+   "location": "Memmingen, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004188122-S",
+   "posted": "2026-12-21",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-21T10:38:04+00:00"
+  },
+  {
+   "company": "Airbus Defence and Space",
+   "id": "16947-991357772-S",
+   "title": "Junior Stress Engineer (d/f/m)",
+   "employer": "Airbus Defence and Space GmbH",
+   "location": "Donauwörth, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-991357772-S",
+   "posted": "2026-12-21",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-21T10:38:04+00:00"
+  },
+  {
+   "company": "Rohde & Schwarz",
+   "id": "10001-1004187972-S",
+   "title": "Elektrotechniker Linienverantwortung Elektronikfertigung (m/w/d)",
+   "employer": "Rohde & Schwarz Messgerätebau GmbH",
+   "location": "Memmingen, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004187972-S",
+   "posted": "2026-12-21",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-21T10:38:04+00:00"
+  },
   {
    "company": "Akkodis",
    "id": "12634-BB-648495-7878-5007-S",
@@ -8267,21 +8315,9 @@
    "first_seen": "2026-12-18T14:11:23+00:00"
   },
   {
-   "company": "Akkodis",
-   "id": "12634-BB-646901-7878-8681-S",
-   "title": "Fertigungssteuerer (m/w/d)",
-   "employer": "Akkodis Germany Tech Experts GmbH",
-   "location": "Kassel, Hessen, Hessen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-646901-7878-8681-S",
-   "posted": "2026-12-18",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-12-18T14:11:23+00:00"
-  },
-  {
    "company": "OHB",
    "id": "9227",
-   "title": "Bereichsleiter:in (m/w/d) Systems Engineering",
+   "title": "Head of Division (m/f/d) Systems Engineering",
    "location": "Bremen, DE, Weßling bei München",
    "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9227?c=career-ohb",
    "posted": "2026-12-18",
@@ -8292,7 +8328,7 @@
   {
    "company": "OHB",
    "id": "9228",
-   "title": "Bereichsleiter:in (m/w/d) Avionics & Electrical Engineering",
+   "title": "Head of Division (m/f/d) Avionics & Electrical Engineering",
    "location": "Bremen, DE, Weßling bei München",
    "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9228?c=career-ohb",
    "posted": "2026-12-18",
@@ -8303,12 +8339,24 @@
   {
    "company": "OHB",
    "id": "9230",
-   "title": "Abteilungsleiter:in (m/w/d) Mission Engineering & Peformance",
+   "title": "Head of Department (m/f/d) Mission Engineering & Peformance",
    "location": "Bremen, DE, Weßling bei München",
    "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9230?c=career-ohb",
    "posted": "2026-12-18",
    "match": 1,
    "src": "site",
+   "first_seen": "2026-12-18T14:11:23+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-646901-7878-8681-S",
+   "title": "Fertigungssteuerer (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Kassel, Hessen, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-646901-7878-8681-S",
+   "posted": "2026-12-18",
+   "match": 2,
+   "src": "agency",
    "first_seen": "2026-12-18T14:11:23+00:00"
   },
   {
@@ -30451,7 +30499,8 @@
    "posted": "2026-12-09",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-10T06:24:25+00:00"
+   "first_seen": "2026-12-10T06:24:25+00:00",
+   "closed_at": "2026-12-21T10:38:04+00:00"
   },
   {
    "company": "Akkodis",
@@ -31435,6 +31484,28 @@
    "first_seen": "2026-12-10T03:14:41+00:00"
   },
   {
+   "company": "OHB",
+   "id": "9137",
+   "title": "Systems Engineer (m/f/d) Radiation Effects",
+   "location": "Bremen, DE, Weßling bei München",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9137?c=career-ohb",
+   "posted": "2026-12-21",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-09T16:19:00+00:00"
+  },
+  {
+   "company": "OHB",
+   "id": "9049",
+   "title": "EMC Analysis & Test Engineer (m/f/d)",
+   "location": "Bremen, DE, Weßling bei München",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9049?c=career-ohb",
+   "posted": "2026-12-21",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-09T16:19:00+00:00"
+  },
+  {
    "company": "Akkodis",
    "id": "12634-BB-648076-7878-4417-S",
    "title": "Technischer Produktdesigner (w/m/d)",
@@ -31762,28 +31833,6 @@
    "src": "agency",
    "first_seen": "2026-12-09T16:19:00+00:00",
    "closed_at": "2026-12-18T11:10:36+00:00"
-  },
-  {
-   "company": "OHB",
-   "id": "9137",
-   "title": "Systems Engineer (m/f/d) Radiation Effects",
-   "location": "Bremen, DE, Weßling bei München",
-   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9137?c=career-ohb",
-   "posted": "2026-12-08",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-12-09T16:19:00+00:00"
-  },
-  {
-   "company": "OHB",
-   "id": "9049",
-   "title": "EMC Analysis & Test Engineer (m/f/d)",
-   "location": "Bremen, DE, Weßling bei München",
-   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9049?c=career-ohb",
-   "posted": "2026-12-08",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-12-09T16:19:00+00:00"
   },
   {
    "company": "OHB",
@@ -41143,7 +41192,8 @@
    "posted": "2026-12-04",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-04T13:59:00+00:00"
+   "first_seen": "2026-12-04T13:59:00+00:00",
+   "closed_at": "2026-12-21T10:38:04+00:00"
   },
   {
    "company": "Franz & Wach Personalservice",
@@ -61428,6 +61478,17 @@
    "first_seen": "2026-11-22T23:30:31+00:00"
   },
   {
+   "company": "OHB",
+   "id": "8791",
+   "title": "Project Manager (m/f/d) Electronic and Cryptographic Systems",
+   "location": "Bremen, DE",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8791?c=career-ohb",
+   "posted": "2026-12-21",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-11-22T19:38:54+00:00"
+  },
+  {
    "company": "Hensoldt",
    "id": "https://jobs.hensoldt.net/job/F%C3%BCrstenfeldbruck-Teamlead-Transport-Aircraft-System-Solutions-%28wmd%29-82256/1374150355/",
    "title": "Teamlead Transport Aircraft System Solutions (w/m/d)",
@@ -61883,17 +61944,6 @@
    "title": "Technischer Projektleiter (w/m/d)",
    "location": "Fürstenfeldbruck, DE, 82256",
    "url": "https://jobs.hensoldt.net/job/F%C3%BCrstenfeldbruck-Technischer-Projektleiter-%28wmd%29-82256/1370469955/",
-   "posted": "2026-12-02",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-11-22T19:38:54+00:00"
-  },
-  {
-   "company": "OHB",
-   "id": "8791",
-   "title": "Project Manager (m/f/d) Electronic and Cryptographic Systems",
-   "location": "Bremen, DE",
-   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8791?c=career-ohb",
    "posted": "2026-12-02",
    "match": 1,
    "src": "site",
@@ -83509,7 +83559,8 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-10-30T01:49:18+00:00",
-   "employer": "Jenoptik AG"
+   "employer": "Jenoptik AG",
+   "closed_at": "2026-12-21T10:38:04+00:00"
   },
   {
    "company": "Aumovio",
@@ -93127,6 +93178,61 @@
   },
   {
    "company": "OHB",
+   "id": "8216",
+   "title": "Subsystems Engineer (m/f/d) – Radar Technology",
+   "location": "Bremen, DE, Weßling bei München",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8216?c=career-ohb",
+   "posted": "2026-12-21",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T13:07:35+00:00"
+  },
+  {
+   "company": "OHB",
+   "id": "8478",
+   "title": "Subsystems Engineer (m/f/d) – Electrical Power Systems",
+   "location": "Bremen, DE",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8478?c=career-ohb",
+   "posted": "2026-12-21",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T13:07:35+00:00"
+  },
+  {
+   "company": "OHB",
+   "id": "7126",
+   "title": "Subsystem Ingenieur:in (m/w/d) Kommunikationstechnik",
+   "location": "Bremen, DE, Weßling bei München",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/7126?c=career-ohb",
+   "posted": "2026-12-21",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T13:07:35+00:00"
+  },
+  {
+   "company": "OHB",
+   "id": "8790",
+   "title": "Entwicklungsingenieur:in (m/w/d)  FPGA Design",
+   "location": "Bremen, DE",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8790?c=career-ohb",
+   "posted": "2026-12-21",
+   "match": 2,
+   "src": "site",
+   "first_seen": "2026-10-09T13:07:35+00:00"
+  },
+  {
+   "company": "OHB",
+   "id": "8031",
+   "title": "(Senior) Systems Engineering Architect (m/f/d) Navigation Payloads",
+   "location": "Bremen, DE",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8031?c=career-ohb",
+   "posted": "2026-12-21",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T13:07:35+00:00"
+  },
+  {
+   "company": "OHB",
    "id": "7197",
    "title": "Systems Engineering Manager (m/w/d) Missionsbetrieb Multi Mission Control Centre",
    "location": "Bremen, DE",
@@ -93204,39 +93310,6 @@
   },
   {
    "company": "OHB",
-   "id": "8216",
-   "title": "Subsystems Engineer (m/f/d) – Radar Technology",
-   "location": "Bremen, DE, Weßling bei München",
-   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8216?c=career-ohb",
-   "posted": "2026-12-02",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T13:07:35+00:00"
-  },
-  {
-   "company": "OHB",
-   "id": "8790",
-   "title": "Entwicklungsingenieur:in (m/w/d)  FPGA Design",
-   "location": "Bremen, DE",
-   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8790?c=career-ohb",
-   "posted": "2026-12-02",
-   "match": 2,
-   "src": "site",
-   "first_seen": "2026-10-09T13:07:35+00:00"
-  },
-  {
-   "company": "OHB",
-   "id": "8031",
-   "title": "(Senior) Systems Engineering Architect (m/f/d) Navigation Payloads",
-   "location": "Bremen, DE",
-   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8031?c=career-ohb",
-   "posted": "2026-12-02",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T13:07:35+00:00"
-  },
-  {
-   "company": "OHB",
    "id": "7733",
    "title": "Systems Engineer Satellite Operations (m/f/d)",
    "location": "Bremen, DE",
@@ -93269,28 +93342,6 @@
    "src": "site",
    "first_seen": "2026-10-09T13:07:35+00:00",
    "closed_at": "2026-12-14T17:10:56+00:00"
-  },
-  {
-   "company": "OHB",
-   "id": "8478",
-   "title": "Subsystems Engineer (m/f/d) – Electrical Power Systems",
-   "location": "Bremen, DE",
-   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8478?c=career-ohb",
-   "posted": "2026-11-18",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T13:07:35+00:00"
-  },
-  {
-   "company": "OHB",
-   "id": "7126",
-   "title": "Subsystem Ingenieur:in (m/w/d) Kommunikationstechnik",
-   "location": "Bremen, DE, Weßling bei München",
-   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/7126?c=career-ohb",
-   "posted": "2026-11-18",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T13:07:35+00:00"
   },
   {
    "company": "OHB",
@@ -97023,7 +97074,8 @@
    "posted": "2026-12-12",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
+   "first_seen": "2026-10-09T06:06:52+00:00",
+   "closed_at": "2026-12-21T10:38:04+00:00"
   },
   {
    "company": "Hensoldt",
@@ -111564,5 +111616,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-21T10:12:11+00:00"
+ "updated": "2026-12-21T10:38:04+00:00"
 }
