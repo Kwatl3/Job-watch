@@ -1111,8 +1111,8 @@
   },
   "TKMS": {
    "ok": true,
-   "count": 113,
-   "raw": 241
+   "count": 114,
+   "raw": 242
   },
   "RENK": {
    "ok": true,
@@ -1122,7 +1122,7 @@
   "OHB": {
    "ok": true,
    "count": 146,
-   "raw": 279
+   "raw": 280
   },
   "Heckler & Koch": {
    "ok": true,
@@ -3931,7 +3931,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
+   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
    "count": 6
   },
   "Cerebras": {
@@ -4302,7 +4302,7 @@
   "Rocket Lab": {
    "ok": true,
    "count": 0,
-   "raw": 567
+   "raw": 565
   },
   "Lightmatter": {
    "ok": true,
@@ -4617,7 +4617,7 @@
   "Pure Storage": {
    "ok": true,
    "count": 3,
-   "raw": 466
+   "raw": 470
   },
   "EdgeConnex": {
    "ok": true,
@@ -4892,7 +4892,7 @@
   "Anthropic": {
    "ok": true,
    "count": 0,
-   "raw": 724
+   "raw": 725
   },
   "Vectara": {
    "ok": true,
@@ -4907,7 +4907,7 @@
   "Elastic": {
    "ok": true,
    "count": 0,
-   "raw": 321
+   "raw": 322
   },
   "Merantix": {
    "ok": true,
@@ -49550,8 +49550,7 @@
    "posted": "2026-12-02",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-02T11:13:44+00:00",
-   "closed_at": "2026-12-21T20:36:41+00:00"
+   "first_seen": "2026-12-02T11:13:44+00:00"
   },
   {
    "company": "TKMS",
@@ -111933,5 +111932,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-21T21:10:51+00:00"
+ "updated": "2026-12-21T21:36:43+00:00"
 }
