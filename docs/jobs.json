@@ -990,9 +990,9 @@
    "count": 30
   },
   "ESA": {
-   "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.esa.int', port=443): Max retries exceeded with url: /search/?q=&startrow=0&sortColumn=referencedate&sortDirection=desc (Caused by ConnectTimeoutError(<HT",
-   "count": 26
+   "ok": true,
+   "count": 26,
+   "raw": 40
   },
   "EUMETSAT": {
    "ok": true,
@@ -41660,19 +41660,6 @@
    "src": "agency",
    "first_seen": "2026-12-04T08:31:21+00:00",
    "closed_at": "2026-12-17T08:15:04+00:00"
-  },
-  {
-   "company": "Akkodis",
-   "id": "12634-BB-647601-7878-5812-S",
-   "title": "Projektleiter (m/w/d) Bau- und Infrastrukturprojekte",
-   "employer": "Akkodis Germany Tech Experts GmbH",
-   "location": "Bochum, Nordrhein Westfalen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647601-7878-5812-S",
-   "posted": "2026-12-04",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-04T08:31:21+00:00",
-   "closed_at": "2026-12-07T04:30:15+00:00"
   },
   {
    "company": "Akkodis",
@@ -110612,5 +110599,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-21T04:16:22+00:00"
+ "updated": "2026-12-21T04:37:30+00:00"
 }
