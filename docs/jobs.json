@@ -981,8 +981,8 @@
  "companies": {
   "CERN": {
    "ok": true,
-   "count": 30,
-   "raw": 91
+   "count": 29,
+   "raw": 90
   },
   "Thales (Workday, Germany)": {
    "ok": false,
@@ -1045,9 +1045,9 @@
    "raw": 1
   },
   "Pilatus": {
-   "ok": true,
-   "count": 0,
-   "raw": 0
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='rest.arbeitsagentur.de', port=443): Max retries exceeded with url: /jobboerse/jobsuche-service/pc/v6/jobs?was=PILATUS&page=1&size=100&veroeffentlichtseit=100&",
+   "count": 0
   },
   "CSG": {
    "ok": true,
@@ -1101,13 +1101,13 @@
   },
   "Rohde & Schwarz": {
    "ok": true,
-   "count": 47,
-   "raw": 106
+   "count": 43,
+   "raw": 101
   },
   "Hensoldt": {
    "ok": true,
    "count": 221,
-   "raw": 553
+   "raw": 552
   },
   "TKMS": {
    "ok": true,
@@ -1132,7 +1132,7 @@
   "Quantum Systems": {
    "ok": true,
    "count": 11,
-   "raw": 199
+   "raw": 200
   },
   "Terma": {
    "ok": true,
@@ -1170,9 +1170,9 @@
    "raw": 0
   },
   "Sener": {
-   "ok": true,
-   "count": 0,
-   "raw": 2
+   "ok": false,
+   "error": "ConnectionError: HTTPSConnectionPool(host='rest.arbeitsagentur.de', port=443): Max retries exceeded with url: /jobboerse/jobsuche-service/pc/v6/jobs?was=SENER&page=1&size=100&veroeffentlichtseit=100&a",
+   "count": 0
   },
   "Oesia": {
    "ok": true,
@@ -1270,9 +1270,9 @@
    "raw": 0
   },
   "Leonardo": {
-   "ok": true,
-   "count": 11,
-   "raw": 85
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='rest.arbeitsagentur.de', port=443): Max retries exceeded with url: /jobboerse/jobsuche-service/pc/v6/jobs?was=LEONARDO&page=1&size=100&veroeffentlichtseit=100",
+   "count": 11
   },
   "Fincantieri": {
    "ok": true,
@@ -1280,9 +1280,9 @@
    "raw": 0
   },
   "GE Avio Aero": {
-   "ok": true,
-   "count": 0,
-   "raw": 3
+   "ok": false,
+   "error": "ConnectionError: HTTPSConnectionPool(host='rest.arbeitsagentur.de', port=443): Max retries exceeded with url: /jobboerse/jobsuche-service/pc/v6/jobs?was=Avio&page=1&size=100&veroeffentlichtseit=100&an",
+   "count": 0
   },
   "Iveco Defence Vehicles": {
    "ok": true,
@@ -1370,9 +1370,9 @@
    "raw": 0
   },
   "BAE Systems": {
-   "ok": true,
-   "count": 0,
-   "raw": 0
+   "ok": false,
+   "error": "ConnectionError: HTTPSConnectionPool(host='rest.arbeitsagentur.de', port=443): Max retries exceeded with url: /jobboerse/jobsuche-service/pc/v6/jobs?was=BAE+Systems&page=3&size=100&veroeffentlichtseit",
+   "count": 0
   },
   "Rolls-Royce": {
    "ok": true,
@@ -1435,9 +1435,9 @@
    "raw": 2
   },
   "Akkodis": {
-   "ok": true,
-   "count": 147,
-   "raw": 300
+   "ok": false,
+   "error": "ConnectionError: HTTPSConnectionPool(host='rest.arbeitsagentur.de', port=443): Read timed out.",
+   "count": 147
   },
   "ALB Fils Klinikum": {
    "ok": true,
@@ -1530,9 +1530,9 @@
    "raw": 86
   },
   "Bertrandt": {
-   "ok": true,
-   "count": 145,
-   "raw": 300
+   "ok": false,
+   "error": "ConnectionError: HTTPSConnectionPool(host='rest.arbeitsagentur.de', port=443): Read timed out.",
+   "count": 145
   },
   "Beurer": {
    "ok": true,
@@ -1725,9 +1725,9 @@
    "raw": 0
   },
   "Diehl Aviation Laupheim": {
-   "ok": true,
-   "count": 0,
-   "raw": 0
+   "ok": false,
+   "error": "ConnectionError: HTTPSConnectionPool(host='rest.arbeitsagentur.de', port=443): Max retries exceeded with url: /jobboerse/jobsuche-service/pc/v6/jobs?was=Diehl+Aviation+Laupheim&page=1&size=100&veroeff",
+   "count": 0
   },
   "DIRINGER & SCHEIDEL Unternehmensgruppe": {
    "ok": true,
@@ -3610,9 +3610,9 @@
    "raw": 10
   },
   "Lufthansa Technik": {
-   "ok": true,
-   "count": 7,
-   "raw": 15
+   "ok": false,
+   "error": "ConnectionError: HTTPSConnectionPool(host='rest.arbeitsagentur.de', port=443): Max retries exceeded with url: /jobboerse/jobsuche-service/pc/v6/jobs?was=Lufthansa+Technik&page=1&size=100&veroeffentlic",
+   "count": 7
   },
   "Premium Aerotec": {
    "ok": true,
@@ -3625,9 +3625,9 @@
    "raw": 8
   },
   "Liebherr-Aerospace": {
-   "ok": true,
-   "count": 45,
-   "raw": 83
+   "ok": false,
+   "error": "ConnectionError: HTTPSConnectionPool(host='rest.arbeitsagentur.de', port=443): Max retries exceeded with url: /jobboerse/jobsuche-service/pc/v6/jobs?was=Liebherr-Aerospace&page=1&size=100&veroeffentli",
+   "count": 45
   },
   "Collins Aerospace": {
    "ok": true,
@@ -3705,9 +3705,9 @@
    "raw": 0
   },
   "Lisi Aerospace": {
-   "ok": true,
-   "count": 0,
-   "raw": 0
+   "ok": false,
+   "error": "ConnectionError: HTTPSConnectionPool(host='rest.arbeitsagentur.de', port=443): Max retries exceeded with url: /jobboerse/jobsuche-service/pc/v6/jobs?was=Lisi+Aerospace&page=1&size=100&veroeffentlichts",
+   "count": 0
   },
   "Aernnova": {
    "ok": true,
@@ -3792,7 +3792,7 @@
   "Dynamit Nobel Defence": {
    "ok": true,
    "count": 19,
-   "raw": 38
+   "raw": 43
   },
   "Hirtenberger": {
    "ok": true,
@@ -3842,7 +3842,7 @@
   "Helsing": {
    "ok": true,
    "count": 52,
-   "raw": 153
+   "raw": 152
   },
   "Stark Defence": {
    "ok": false,
@@ -4592,7 +4592,7 @@
   "Submer": {
    "ok": true,
    "count": 0,
-   "raw": 9
+   "raw": 8
   },
   "Vast Data": {
    "ok": true,
@@ -4822,7 +4822,7 @@
   "ElevenLabs": {
    "ok": true,
    "count": 0,
-   "raw": 86
+   "raw": 85
   },
   "Krea": {
    "ok": true,
@@ -5861,6 +5861,17 @@
   }
  },
  "jobs": [
+  {
+   "company": "CERN",
+   "id": "744000168171739",
+   "title": "Digital Electronics Engineer (SY-BI-BL-2026-249-LD)",
+   "location": "Geneva, CH",
+   "url": "https://jobs.smartrecruiters.com/CERN/744000168171739",
+   "posted": "2026-12-21",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-21T08:22:36+00:00"
+  },
   {
    "company": "Rud. Otto Meyer Technik",
    "id": "18041-0067248640-S",
@@ -7814,17 +7825,6 @@
   },
   {
    "company": "OHB",
-   "id": "9230",
-   "title": "Head of Mission Engineering & Peformance Department (m/f/d)",
-   "location": "Bremen, DE",
-   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9230?c=career-ohb",
-   "posted": "2026-12-18",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-12-18T14:11:23+00:00"
-  },
-  {
-   "company": "OHB",
    "id": "9228",
    "title": "Head of Avionics & Electrical Engineering Division (m/f/d)",
    "location": "Bremen, DE",
@@ -7844,6 +7844,17 @@
    "posted": "2026-12-18",
    "match": 2,
    "src": "agency",
+   "first_seen": "2026-12-18T14:11:23+00:00"
+  },
+  {
+   "company": "OHB",
+   "id": "9230",
+   "title": "Abteilungsleiter:in (m/w/d) Mission Engineering & Peformance",
+   "location": "Bremen, DE, Weßling bei München",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9230?c=career-ohb",
+   "posted": "2026-12-18",
+   "match": 1,
+   "src": "site",
    "first_seen": "2026-12-18T14:11:23+00:00"
   },
   {
@@ -54989,7 +55000,8 @@
    "posted": "2026-11-27",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-11-27T20:13:53+00:00"
+   "first_seen": "2026-11-27T20:13:53+00:00",
+   "closed_at": "2026-12-21T08:22:36+00:00"
   },
   {
    "company": "Akkodis",
@@ -74059,7 +74071,8 @@
    "posted": "2026-11-19",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-11-19T09:22:38+00:00"
+   "first_seen": "2026-11-19T09:22:38+00:00",
+   "closed_at": "2026-12-21T08:22:36+00:00"
   },
   {
    "company": "Rud. Otto Meyer Technik",
@@ -75618,7 +75631,8 @@
    "posted": "2026-11-17",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-17T10:38:17+00:00"
+   "first_seen": "2026-11-17T10:38:17+00:00",
+   "closed_at": "2026-12-21T08:22:36+00:00"
   },
   {
    "company": "Lürssen",
@@ -82156,7 +82170,8 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-02T09:53:50+00:00",
-   "employer": "Rohde & Schwarz Messgerätebau GmbH"
+   "employer": "Rohde & Schwarz Messgerätebau GmbH",
+   "closed_at": "2026-12-21T08:22:36+00:00"
   },
   {
    "company": "Hensoldt",
@@ -105102,7 +105117,8 @@
    "first_seen": "2026-10-08T13:38:18+00:00",
    "seed": true,
    "src": "agency",
-   "employer": "Rohde & Schwarz Messgerätebau GmbH"
+   "employer": "Rohde & Schwarz Messgerätebau GmbH",
+   "closed_at": "2026-12-21T08:22:36+00:00"
   },
   {
    "company": "Sew-eurodrive",
@@ -105470,7 +105486,8 @@
    "first_seen": "2026-10-08T13:38:18+00:00",
    "seed": true,
    "src": "agency",
-   "employer": "Rohde & Schwarz Messgerätebau GmbH"
+   "employer": "Rohde & Schwarz Messgerätebau GmbH",
+   "closed_at": "2026-12-21T08:22:36+00:00"
   },
   {
    "company": "Bechtle",
@@ -111055,5 +111072,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-21T07:36:50+00:00"
+ "updated": "2026-12-21T08:22:36+00:00"
 }
