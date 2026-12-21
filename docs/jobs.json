@@ -990,9 +990,9 @@
    "count": 30
   },
   "ESA": {
-   "ok": true,
-   "count": 26,
-   "raw": 40
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.esa.int', port=443): Max retries exceeded with url: /search/?q=&startrow=0&sortColumn=referencedate&sortDirection=desc (Caused by ConnectTimeoutError(<HT",
+   "count": 26
   },
   "EUMETSAT": {
    "ok": true,
@@ -53054,7 +53054,7 @@
    "title": "Fachkraft zur Qualitätskontrolle von Elektronikbaugruppen (w/m/d)",
    "location": "Ulm, DE, 89077",
    "url": "https://jobs.hensoldt.net/job/Ulm-Fachkraft-zur-Qualit%C3%A4tskontrolle-von-Elektronikbaugruppen-%28wmd%29-89077/1377958255/",
-   "posted": "2026-11-22",
+   "posted": "2026-12-21",
    "match": 1,
    "src": "site",
    "first_seen": "2026-11-30T00:40:46+00:00"
@@ -53065,7 +53065,7 @@
    "title": "Elektroniker / Prüftechniker für Serienfertigung und Kundenrücklieferung (w/m/d)",
    "location": "Ulm, DE, 89077",
    "url": "https://jobs.hensoldt.net/job/Ulm-Elektroniker-Pr%C3%BCftechniker-f%C3%BCr-Serienfertigung-und-Kundenr%C3%BCcklieferung-%28wmd%29-89077/1377963355/",
-   "posted": "2026-11-22",
+   "posted": "2026-12-21",
    "match": 1,
    "src": "site",
    "first_seen": "2026-11-30T00:40:46+00:00"
@@ -73259,6 +73259,17 @@
   },
   {
    "company": "Hensoldt",
+   "id": "https://jobs.hensoldt.net/job/Immenstaad-Senior-Testmanager-Test-Engineer-Simulationssysteme-%28wmd%29-88090/1365820455/",
+   "title": "Senior Testmanager / Test Engineer  - Simulationssysteme (w/m/d)",
+   "location": "Immenstaad, DE, 88090",
+   "url": "https://jobs.hensoldt.net/job/Immenstaad-Senior-Testmanager-Test-Engineer-Simulationssysteme-%28wmd%29-88090/1365820455/",
+   "posted": "2026-12-21",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-11-19T18:35:14+00:00"
+  },
+  {
+   "company": "Hensoldt",
    "id": "https://jobs.hensoldt.net/job/Ulm-Systemingenieur-im-Bereich-Bodenstationen-Bodenunterst%C3%BCtzungssysteme-%28wmd%29-89077/1377454555/",
    "title": "Systemingenieur im Bereich Bodenstationen / Bodenunterstützungssysteme (w/m/d)",
    "location": "Ulm, DE, 89077",
@@ -73298,17 +73309,6 @@
    "url": "https://jobs.ashbyhq.com/the-exploration-company/d6c6873a-a990-42fc-98b1-1ebe96d0177a",
    "posted": "2026-11-23",
    "match": 2,
-   "src": "site",
-   "first_seen": "2026-11-19T18:35:14+00:00"
-  },
-  {
-   "company": "Hensoldt",
-   "id": "https://jobs.hensoldt.net/job/Immenstaad-Senior-Testmanager-Test-Engineer-Simulationssysteme-%28wmd%29-88090/1365820455/",
-   "title": "Senior Testmanager / Test Engineer  - Simulationssysteme (w/m/d)",
-   "location": "Immenstaad, DE, 88090",
-   "url": "https://jobs.hensoldt.net/job/Immenstaad-Senior-Testmanager-Test-Engineer-Simulationssysteme-%28wmd%29-88090/1365820455/",
-   "posted": "2026-11-22",
-   "match": 1,
    "src": "site",
    "first_seen": "2026-11-19T18:35:14+00:00"
   },
@@ -95781,6 +95781,28 @@
   },
   {
    "company": "Hensoldt",
+   "id": "https://jobs.hensoldt.net/job/Ulm-Senior-Test-Engineer-%28mwd%29-89077/1344333055/",
+   "title": "Senior Test Engineer (m/w/d)",
+   "location": "Ulm, DE, 89077",
+   "url": "https://jobs.hensoldt.net/job/Ulm-Senior-Test-Engineer-%28mwd%29-89077/1344333055/",
+   "posted": "2026-12-21",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
+   "company": "Hensoldt",
+   "id": "https://jobs.hensoldt.net/job/Ulm-Musterpr%C3%BCfingenieur-Zertifizierungsexperte-f%C3%BCr-Fighter-Radare-%28wmd%29-89077/1362403255/",
+   "title": "Musterprüfingenieur / Zertifizierungsexperte für Fighter Radare (w/m/d)",
+   "location": "Ulm, DE, 89077",
+   "url": "https://jobs.hensoldt.net/job/Ulm-Musterpr%C3%BCfingenieur-Zertifizierungsexperte-f%C3%BCr-Fighter-Radare-%28wmd%29-89077/1362403255/",
+   "posted": "2026-12-21",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
+   "company": "Hensoldt",
    "id": "https://jobs.hensoldt.net/job/Ulm-Musterpr%C3%BCfingenieur-f%C3%BCr-luftgest%C3%BCtzte-Aufkl%C3%A4rung-%28mwd%29-89077/1369476255/",
    "title": "Musterprüfingenieur für luftgestützte Aufklärung (m/w/d)",
    "location": "Taufkirchen, DE, 82024 • Ulm, DE, 89077",
@@ -97005,28 +97027,6 @@
    "src": "site",
    "first_seen": "2026-10-09T06:06:52+00:00",
    "closed_at": "2026-12-10T23:23:49+00:00"
-  },
-  {
-   "company": "Hensoldt",
-   "id": "https://jobs.hensoldt.net/job/Ulm-Senior-Test-Engineer-%28mwd%29-89077/1344333055/",
-   "title": "Senior Test Engineer (m/w/d)",
-   "location": "Ulm, DE, 89077",
-   "url": "https://jobs.hensoldt.net/job/Ulm-Senior-Test-Engineer-%28mwd%29-89077/1344333055/",
-   "posted": "2026-11-22",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
-   "company": "Hensoldt",
-   "id": "https://jobs.hensoldt.net/job/Ulm-Musterpr%C3%BCfingenieur-Zertifizierungsexperte-f%C3%BCr-Fighter-Radare-%28wmd%29-89077/1362403255/",
-   "title": "Musterprüfingenieur / Zertifizierungsexperte für Fighter Radare (w/m/d)",
-   "location": "Ulm, DE, 89077",
-   "url": "https://jobs.hensoldt.net/job/Ulm-Musterpr%C3%BCfingenieur-Zertifizierungsexperte-f%C3%BCr-Fighter-Radare-%28wmd%29-89077/1362403255/",
-   "posted": "2026-11-22",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
   },
   {
    "company": "Hensoldt",
@@ -110612,5 +110612,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-21T01:42:48+00:00"
+ "updated": "2026-12-21T02:18:31+00:00"
 }
