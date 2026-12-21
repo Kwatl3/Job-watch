@@ -1045,9 +1045,9 @@
    "raw": 1
   },
   "Pilatus": {
-   "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='rest.arbeitsagentur.de', port=443): Max retries exceeded with url: /jobboerse/jobsuche-service/pc/v6/jobs?was=PILATUS&page=1&size=100&veroeffentlichtseit=100&",
-   "count": 0
+   "ok": true,
+   "count": 0,
+   "raw": 0
   },
   "CSG": {
    "ok": true,
@@ -1102,12 +1102,12 @@
   "Rohde & Schwarz": {
    "ok": true,
    "count": 43,
-   "raw": 101
+   "raw": 100
   },
   "Hensoldt": {
    "ok": true,
    "count": 221,
-   "raw": 552
+   "raw": 551
   },
   "TKMS": {
    "ok": true,
@@ -1132,7 +1132,7 @@
   "Quantum Systems": {
    "ok": true,
    "count": 11,
-   "raw": 200
+   "raw": 201
   },
   "Terma": {
    "ok": true,
@@ -1170,9 +1170,9 @@
    "raw": 0
   },
   "Sener": {
-   "ok": false,
-   "error": "ConnectionError: HTTPSConnectionPool(host='rest.arbeitsagentur.de', port=443): Max retries exceeded with url: /jobboerse/jobsuche-service/pc/v6/jobs?was=SENER&page=1&size=100&veroeffentlichtseit=100&a",
-   "count": 0
+   "ok": true,
+   "count": 0,
+   "raw": 2
   },
   "Oesia": {
    "ok": true,
@@ -1270,9 +1270,9 @@
    "raw": 0
   },
   "Leonardo": {
-   "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='rest.arbeitsagentur.de', port=443): Max retries exceeded with url: /jobboerse/jobsuche-service/pc/v6/jobs?was=LEONARDO&page=1&size=100&veroeffentlichtseit=100",
-   "count": 11
+   "ok": true,
+   "count": 11,
+   "raw": 85
   },
   "Fincantieri": {
    "ok": true,
@@ -1280,9 +1280,9 @@
    "raw": 0
   },
   "GE Avio Aero": {
-   "ok": false,
-   "error": "ConnectionError: HTTPSConnectionPool(host='rest.arbeitsagentur.de', port=443): Max retries exceeded with url: /jobboerse/jobsuche-service/pc/v6/jobs?was=Avio&page=1&size=100&veroeffentlichtseit=100&an",
-   "count": 0
+   "ok": true,
+   "count": 0,
+   "raw": 3
   },
   "Iveco Defence Vehicles": {
    "ok": true,
@@ -1370,9 +1370,9 @@
    "raw": 0
   },
   "BAE Systems": {
-   "ok": false,
-   "error": "ConnectionError: HTTPSConnectionPool(host='rest.arbeitsagentur.de', port=443): Max retries exceeded with url: /jobboerse/jobsuche-service/pc/v6/jobs?was=BAE+Systems&page=3&size=100&veroeffentlichtseit",
-   "count": 0
+   "ok": true,
+   "count": 0,
+   "raw": 0
   },
   "Rolls-Royce": {
    "ok": true,
@@ -1435,9 +1435,9 @@
    "raw": 2
   },
   "Akkodis": {
-   "ok": false,
-   "error": "ConnectionError: HTTPSConnectionPool(host='rest.arbeitsagentur.de', port=443): Read timed out.",
-   "count": 147
+   "ok": true,
+   "count": 142,
+   "raw": 300
   },
   "ALB Fils Klinikum": {
    "ok": true,
@@ -1530,9 +1530,9 @@
    "raw": 86
   },
   "Bertrandt": {
-   "ok": false,
-   "error": "ConnectionError: HTTPSConnectionPool(host='rest.arbeitsagentur.de', port=443): Read timed out.",
-   "count": 145
+   "ok": true,
+   "count": 142,
+   "raw": 300
   },
   "Beurer": {
    "ok": true,
@@ -1725,9 +1725,9 @@
    "raw": 0
   },
   "Diehl Aviation Laupheim": {
-   "ok": false,
-   "error": "ConnectionError: HTTPSConnectionPool(host='rest.arbeitsagentur.de', port=443): Max retries exceeded with url: /jobboerse/jobsuche-service/pc/v6/jobs?was=Diehl+Aviation+Laupheim&page=1&size=100&veroeff",
-   "count": 0
+   "ok": true,
+   "count": 0,
+   "raw": 0
   },
   "DIRINGER & SCHEIDEL Unternehmensgruppe": {
    "ok": true,
@@ -3610,9 +3610,9 @@
    "raw": 10
   },
   "Lufthansa Technik": {
-   "ok": false,
-   "error": "ConnectionError: HTTPSConnectionPool(host='rest.arbeitsagentur.de', port=443): Max retries exceeded with url: /jobboerse/jobsuche-service/pc/v6/jobs?was=Lufthansa+Technik&page=1&size=100&veroeffentlic",
-   "count": 7
+   "ok": true,
+   "count": 7,
+   "raw": 15
   },
   "Premium Aerotec": {
    "ok": true,
@@ -3625,9 +3625,9 @@
    "raw": 8
   },
   "Liebherr-Aerospace": {
-   "ok": false,
-   "error": "ConnectionError: HTTPSConnectionPool(host='rest.arbeitsagentur.de', port=443): Max retries exceeded with url: /jobboerse/jobsuche-service/pc/v6/jobs?was=Liebherr-Aerospace&page=1&size=100&veroeffentli",
-   "count": 45
+   "ok": true,
+   "count": 45,
+   "raw": 83
   },
   "Collins Aerospace": {
    "ok": true,
@@ -3705,9 +3705,9 @@
    "raw": 0
   },
   "Lisi Aerospace": {
-   "ok": false,
-   "error": "ConnectionError: HTTPSConnectionPool(host='rest.arbeitsagentur.de', port=443): Max retries exceeded with url: /jobboerse/jobsuche-service/pc/v6/jobs?was=Lisi+Aerospace&page=1&size=100&veroeffentlichts",
-   "count": 0
+   "ok": true,
+   "count": 0,
+   "raw": 0
   },
   "Aernnova": {
    "ok": true,
@@ -3732,7 +3732,7 @@
   "Jenoptik": {
    "ok": true,
    "count": 40,
-   "raw": 73
+   "raw": 72
   },
   "Carl Zeiss Optronics": {
    "ok": true,
@@ -3862,7 +3862,7 @@
   "Isar Aerospace": {
    "ok": true,
    "count": 70,
-   "raw": 157
+   "raw": 156
   },
   "Rocket Factory Augsburg": {
    "ok": true,
@@ -3931,7 +3931,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
    "count": 6
   },
   "Cerebras": {
@@ -4787,7 +4787,7 @@
   "n8n": {
    "ok": true,
    "count": 2,
-   "raw": 78
+   "raw": 77
   },
   "Photoroom": {
    "ok": true,
@@ -4892,7 +4892,7 @@
   "Anthropic": {
    "ok": true,
    "count": 0,
-   "raw": 723
+   "raw": 722
   },
   "Vectara": {
    "ok": true,
@@ -5861,6 +5861,78 @@
   }
  },
  "jobs": [
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-648482-7878-5551-S",
+   "title": "Wissenschaftlicher Mitarbeiter Entwicklung Digitalprozesse (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Oberkochen, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-648482-7878-5551-S",
+   "posted": "2026-12-21",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-21T08:38:02+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-648477-7878-3566-S",
+   "title": "Supply Chain Qualitätsmanager (m/wd/)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Donauwörth, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-648477-7878-3566-S",
+   "posted": "2026-12-21",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-21T08:38:02+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-646911-7878-5815-S",
+   "title": "SAP Basis Engineer (m/w/d) - SAP S/4HANA & Cloud",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "München, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-646911-7878-5815-S",
+   "posted": "2026-12-21",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-21T08:38:02+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-647161-7878-1316-S",
+   "title": "Head of Technology (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Dresden, Sachsen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647161-7878-1316-S",
+   "posted": "2026-12-21",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-21T08:38:02+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-648479-7878-4263-S",
+   "title": "Entwicklungsingenieur Messtechnik (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Oberkochen, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-648479-7878-4263-S",
+   "posted": "2026-12-21",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-21T08:38:02+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-645222-7878-9264-S",
+   "title": "Berechnungsingenieur Transformatoren & Hochspannungssysteme (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Dresden, Sachsen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-645222-7878-9264-S",
+   "posted": "2026-12-21",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-21T08:38:02+00:00"
+  },
   {
    "company": "CERN",
    "id": "744000168171739",
@@ -7824,17 +7896,6 @@
    "first_seen": "2026-12-18T14:11:23+00:00"
   },
   {
-   "company": "OHB",
-   "id": "9228",
-   "title": "Head of Avionics & Electrical Engineering Division (m/f/d)",
-   "location": "Bremen, DE",
-   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9228?c=career-ohb",
-   "posted": "2026-12-18",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-12-18T14:11:23+00:00"
-  },
-  {
    "company": "Akkodis",
    "id": "12634-BB-646901-7878-8681-S",
    "title": "Fertigungssteuerer (m/w/d)",
@@ -7844,6 +7905,17 @@
    "posted": "2026-12-18",
    "match": 2,
    "src": "agency",
+   "first_seen": "2026-12-18T14:11:23+00:00"
+  },
+  {
+   "company": "OHB",
+   "id": "9228",
+   "title": "Bereichsleiter:in (m/w/d) Avionics & Electrical Engineering",
+   "location": "Bremen, DE, Weßling bei München",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9228?c=career-ohb",
+   "posted": "2026-12-18",
+   "match": 1,
+   "src": "site",
    "first_seen": "2026-12-18T14:11:23+00:00"
   },
   {
@@ -17775,7 +17847,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T15:14:57+00:00"
+   "first_seen": "2026-12-15T15:14:57+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Bertrandt",
@@ -17800,7 +17873,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T15:14:57+00:00"
+   "first_seen": "2026-12-15T15:14:57+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Bertrandt",
@@ -17812,7 +17886,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T15:14:57+00:00"
+   "first_seen": "2026-12-15T15:14:57+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Bertrandt",
@@ -17837,7 +17912,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T15:14:57+00:00"
+   "first_seen": "2026-12-15T15:14:57+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Bertrandt",
@@ -17862,7 +17938,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T15:14:57+00:00"
+   "first_seen": "2026-12-15T15:14:57+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Bertrandt",
@@ -17887,7 +17964,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T15:14:57+00:00"
+   "first_seen": "2026-12-15T15:14:57+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Bertrandt",
@@ -17912,7 +17990,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T15:14:57+00:00"
+   "first_seen": "2026-12-15T15:14:57+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Bertrandt",
@@ -17963,7 +18042,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T15:14:57+00:00"
+   "first_seen": "2026-12-15T15:14:57+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Bertrandt",
@@ -18001,7 +18081,8 @@
    "posted": "2026-12-15",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-15T15:14:57+00:00"
+   "first_seen": "2026-12-15T15:14:57+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Bertrandt",
@@ -18026,7 +18107,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T15:14:57+00:00"
+   "first_seen": "2026-12-15T15:14:57+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Bertrandt",
@@ -18090,7 +18172,8 @@
    "posted": "2026-12-15",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-15T15:14:57+00:00"
+   "first_seen": "2026-12-15T15:14:57+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Liebherr-Aerospace",
@@ -18127,7 +18210,8 @@
    "posted": "2026-12-15",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-15T15:14:57+00:00"
+   "first_seen": "2026-12-15T15:14:57+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Bertrandt",
@@ -18152,7 +18236,8 @@
    "posted": "2026-12-15",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-15T15:14:57+00:00"
+   "first_seen": "2026-12-15T15:14:57+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Bertrandt",
@@ -18164,7 +18249,8 @@
    "posted": "2026-12-15",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-15T15:14:57+00:00"
+   "first_seen": "2026-12-15T15:14:57+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Bertrandt",
@@ -18176,7 +18262,8 @@
    "posted": "2026-12-15",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-15T15:14:57+00:00"
+   "first_seen": "2026-12-15T15:14:57+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Bertrandt",
@@ -18188,7 +18275,8 @@
    "posted": "2026-12-15",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-15T15:14:57+00:00"
+   "first_seen": "2026-12-15T15:14:57+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Bertrandt",
@@ -18200,7 +18288,8 @@
    "posted": "2026-12-15",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-15T15:14:57+00:00"
+   "first_seen": "2026-12-15T15:14:57+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Bertrandt",
@@ -18212,7 +18301,8 @@
    "posted": "2026-12-15",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-15T15:14:57+00:00"
+   "first_seen": "2026-12-15T15:14:57+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Bertrandt",
@@ -18224,7 +18314,8 @@
    "posted": "2026-12-15",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-15T15:14:57+00:00"
+   "first_seen": "2026-12-15T15:14:57+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Bertrandt",
@@ -18440,7 +18531,8 @@
    "posted": "2026-12-15",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-15T15:14:57+00:00"
+   "first_seen": "2026-12-15T15:14:57+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Bertrandt",
@@ -18491,7 +18583,8 @@
    "posted": "2026-12-15",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-15T15:14:57+00:00"
+   "first_seen": "2026-12-15T15:14:57+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Bertrandt",
@@ -18516,7 +18609,8 @@
    "posted": "2026-12-15",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-15T15:14:57+00:00"
+   "first_seen": "2026-12-15T15:14:57+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Bertrandt",
@@ -18605,7 +18699,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T15:14:57+00:00"
+   "first_seen": "2026-12-15T15:14:57+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Bertrandt",
@@ -18666,8 +18761,7 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-21T06:26:09+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Bertrandt",
@@ -18716,8 +18810,7 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-21T06:26:09+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Bertrandt",
@@ -18729,8 +18822,7 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-21T06:26:09+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Bertrandt",
@@ -18742,8 +18834,7 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-17T17:09:59+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Airbus Defence and Space",
@@ -18779,8 +18870,7 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-21T06:26:09+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Bertrandt",
@@ -18792,8 +18882,7 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-18T06:18:50+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Bertrandt",
@@ -18805,8 +18894,7 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-21T06:26:09+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Bertrandt",
@@ -18818,8 +18906,7 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-21T06:26:09+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Bertrandt",
@@ -18831,8 +18918,7 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-21T06:26:09+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Bertrandt",
@@ -18844,8 +18930,7 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-21T06:26:09+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Bertrandt",
@@ -18857,8 +18942,7 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-19T06:17:03+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Bertrandt",
@@ -18870,8 +18954,7 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-21T06:26:09+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Akkodis",
@@ -18895,8 +18978,7 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-21T06:26:09+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Bertrandt",
@@ -18908,8 +18990,7 @@
    "posted": "2026-12-15",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-21T06:26:09+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Akkodis",
@@ -18945,8 +19026,7 @@
    "posted": "2026-12-15",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-21T06:26:09+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Bertrandt",
@@ -18958,8 +19038,7 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-19T06:17:03+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Bertrandt",
@@ -18971,8 +19050,7 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-21T06:26:09+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Bertrandt",
@@ -18984,8 +19062,7 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-19T06:17:03+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Bertrandt",
@@ -18997,8 +19074,7 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-21T06:26:09+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Bertrandt",
@@ -19010,8 +19086,7 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-19T06:17:03+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Bertrandt",
@@ -19023,8 +19098,7 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-21T06:26:09+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Bertrandt",
@@ -19036,8 +19110,7 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-21T06:26:09+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Bertrandt",
@@ -19062,8 +19135,7 @@
    "posted": "2026-12-15",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-21T06:26:09+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Bertrandt",
@@ -19075,8 +19147,7 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-21T06:26:09+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Bertrandt",
@@ -19088,8 +19159,7 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-21T06:26:09+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Bertrandt",
@@ -19101,8 +19171,7 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-19T06:17:03+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Bertrandt",
@@ -19114,8 +19183,7 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-21T06:26:09+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Bertrandt",
@@ -19127,8 +19195,7 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-21T06:26:09+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Bertrandt",
@@ -19140,8 +19207,7 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-18T06:18:50+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Bertrandt",
@@ -19153,8 +19219,7 @@
    "posted": "2026-12-15",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-21T06:26:09+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Bertrandt",
@@ -19166,8 +19231,7 @@
    "posted": "2026-12-15",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-19T06:17:03+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Bertrandt",
@@ -19179,8 +19243,7 @@
    "posted": "2026-12-15",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-21T06:26:09+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Bertrandt",
@@ -19192,8 +19255,7 @@
    "posted": "2026-12-15",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-18T06:18:50+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Bertrandt",
@@ -19205,8 +19267,7 @@
    "posted": "2026-12-15",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-21T06:26:09+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Bertrandt",
@@ -19218,8 +19279,7 @@
    "posted": "2026-12-15",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-21T06:26:09+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Bertrandt",
@@ -19231,8 +19291,7 @@
    "posted": "2026-12-15",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-21T06:26:09+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Liebherr-Aerospace",
@@ -19256,8 +19315,7 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-21T06:26:09+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Bertrandt",
@@ -19269,8 +19327,7 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-17T17:09:59+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Bertrandt",
@@ -19282,8 +19339,7 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-18T06:18:50+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Bertrandt",
@@ -19295,8 +19351,7 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-21T06:26:09+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Airbus Defence and Space",
@@ -19332,8 +19387,7 @@
    "posted": "2026-12-15",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-21T06:26:09+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "OHB",
@@ -21434,7 +21488,8 @@
    "posted": "2026-12-15",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-15T12:21:30+00:00"
+   "first_seen": "2026-12-15T12:21:30+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Bertrandt",
@@ -21446,7 +21501,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T12:21:30+00:00"
+   "first_seen": "2026-12-15T12:21:30+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Bertrandt",
@@ -21458,7 +21514,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T12:21:30+00:00"
+   "first_seen": "2026-12-15T12:21:30+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Bertrandt",
@@ -21470,7 +21527,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T12:21:30+00:00"
+   "first_seen": "2026-12-15T12:21:30+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Bertrandt",
@@ -21482,7 +21540,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T12:21:30+00:00"
+   "first_seen": "2026-12-15T12:21:30+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Bertrandt",
@@ -21518,7 +21577,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T12:21:30+00:00"
+   "first_seen": "2026-12-15T12:21:30+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Bertrandt",
@@ -21530,7 +21590,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T12:21:30+00:00"
+   "first_seen": "2026-12-15T12:21:30+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Bertrandt",
@@ -21555,7 +21616,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T12:21:30+00:00"
+   "first_seen": "2026-12-15T12:21:30+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Bertrandt",
@@ -21580,7 +21642,8 @@
    "posted": "2026-12-15",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-15T12:21:30+00:00"
+   "first_seen": "2026-12-15T12:21:30+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Bertrandt",
@@ -21665,7 +21728,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T11:38:35+00:00"
+   "first_seen": "2026-12-15T11:38:35+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Akkodis",
@@ -21689,7 +21753,8 @@
    "posted": "2026-12-15",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-15T11:38:35+00:00"
+   "first_seen": "2026-12-15T11:38:35+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Bertrandt",
@@ -21701,7 +21766,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T11:38:35+00:00"
+   "first_seen": "2026-12-15T11:38:35+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "CERN",
@@ -21736,7 +21802,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T11:38:35+00:00"
+   "first_seen": "2026-12-15T11:38:35+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Bertrandt",
@@ -21748,7 +21815,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T11:38:35+00:00"
+   "first_seen": "2026-12-15T11:38:35+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Bertrandt",
@@ -21772,7 +21840,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T11:38:35+00:00"
+   "first_seen": "2026-12-15T11:38:35+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Bertrandt",
@@ -21784,7 +21853,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T11:38:35+00:00"
+   "first_seen": "2026-12-15T11:38:35+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Bertrandt",
@@ -21808,7 +21878,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T11:38:35+00:00"
+   "first_seen": "2026-12-15T11:38:35+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Bertrandt",
@@ -21833,7 +21904,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T11:38:35+00:00"
+   "first_seen": "2026-12-15T11:38:35+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Akkodis",
@@ -21906,7 +21978,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T11:38:35+00:00"
+   "first_seen": "2026-12-15T11:38:35+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Akkodis",
@@ -21930,7 +22003,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T11:38:35+00:00"
+   "first_seen": "2026-12-15T11:38:35+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Bertrandt",
@@ -21942,7 +22016,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T11:38:35+00:00"
+   "first_seen": "2026-12-15T11:38:35+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Liebherr-Aerospace",
@@ -26053,7 +26128,8 @@
    "posted": "2026-12-11",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-12T06:06:11+00:00"
+   "first_seen": "2026-12-12T06:06:11+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "OHB",
@@ -27671,7 +27747,8 @@
    "posted": "2026-12-11",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-11T12:15:52+00:00"
+   "first_seen": "2026-12-11T12:15:52+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Akkodis",
@@ -27733,7 +27810,8 @@
    "posted": "2026-12-11",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-11T12:15:52+00:00"
+   "first_seen": "2026-12-11T12:15:52+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "TKMS",
@@ -27807,7 +27885,8 @@
    "posted": "2026-12-11",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-11T12:15:52+00:00"
+   "first_seen": "2026-12-11T12:15:52+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Akkodis",
@@ -27845,7 +27924,8 @@
    "posted": "2026-12-11",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-11T12:15:52+00:00"
+   "first_seen": "2026-12-11T12:15:52+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "TKMS",
@@ -27943,7 +28023,8 @@
    "posted": "2026-12-11",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-11T12:15:52+00:00"
+   "first_seen": "2026-12-11T12:15:52+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Akkodis",
@@ -27955,7 +28036,8 @@
    "posted": "2026-12-11",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-11T12:15:52+00:00"
+   "first_seen": "2026-12-11T12:15:52+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Akkodis",
@@ -30971,7 +31053,8 @@
    "posted": "2026-12-09",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-09T16:19:00+00:00"
+   "first_seen": "2026-12-09T16:19:00+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Akkodis",
@@ -31048,7 +31131,8 @@
    "posted": "2026-12-09",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-09T16:19:00+00:00"
+   "first_seen": "2026-12-09T16:19:00+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Lufthansa Technik",
@@ -31161,7 +31245,8 @@
    "posted": "2026-12-09",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-09T16:19:00+00:00"
+   "first_seen": "2026-12-09T16:19:00+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "OHB",
@@ -31197,7 +31282,8 @@
    "posted": "2026-12-09",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-09T16:19:00+00:00"
+   "first_seen": "2026-12-09T16:19:00+00:00",
+   "closed_at": "2026-12-21T08:38:02+00:00"
   },
   {
    "company": "Akkodis",
@@ -111072,5 +111158,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-21T08:22:36+00:00"
+ "updated": "2026-12-21T08:38:02+00:00"
 }
