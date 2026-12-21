@@ -982,7 +982,7 @@
   "CERN": {
    "ok": true,
    "count": 29,
-   "raw": 92
+   "raw": 91
   },
   "Thales (Workday, Germany)": {
    "ok": false,
@@ -1122,7 +1122,7 @@
   "OHB": {
    "ok": true,
    "count": 144,
-   "raw": 277
+   "raw": 276
   },
   "Heckler & Koch": {
    "ok": true,
@@ -1436,7 +1436,7 @@
   },
   "Akkodis": {
    "ok": true,
-   "count": 152,
+   "count": 153,
    "raw": 300
   },
   "ALB Fils Klinikum": {
@@ -3627,7 +3627,7 @@
   "Liebherr-Aerospace": {
    "ok": true,
    "count": 45,
-   "raw": 83
+   "raw": 84
   },
   "Collins Aerospace": {
    "ok": true,
@@ -3931,7 +3931,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
    "count": 6
   },
   "Cerebras": {
@@ -3947,7 +3947,7 @@
   "CoreWeave": {
    "ok": true,
    "count": 0,
-   "raw": 330
+   "raw": 331
   },
   "Infineon Technologies": {
    "ok": true,
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": true,
-   "count": 0,
-   "raw": 2
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "count": 0
   },
   "IONOS": {
    "ok": true,
@@ -4527,7 +4527,7 @@
   "Reflex Aerospace": {
    "ok": true,
    "count": 13,
-   "raw": 21
+   "raw": 20
   },
   "Polaris Raumflugzeuge": {
    "ok": true,
@@ -4787,7 +4787,7 @@
   "n8n": {
    "ok": true,
    "count": 2,
-   "raw": 77
+   "raw": 76
   },
   "Photoroom": {
    "ok": true,
@@ -4822,7 +4822,7 @@
   "ElevenLabs": {
    "ok": true,
    "count": 0,
-   "raw": 84
+   "raw": 82
   },
   "Krea": {
    "ok": true,
@@ -4852,12 +4852,12 @@
   "OpenAI": {
    "ok": true,
    "count": 0,
-   "raw": 904
+   "raw": 903
   },
   "ClickHouse": {
    "ok": true,
    "count": 4,
-   "raw": 224
+   "raw": 222
   },
   "Parloa": {
    "ok": false,
@@ -4932,7 +4932,7 @@
   "Neura Robotics": {
    "ok": true,
    "count": 6,
-   "raw": 218
+   "raw": 220
   },
   "Agile Robots": {
    "ok": true,
@@ -5861,6 +5861,66 @@
   }
  },
  "jobs": [
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-643229-7878-8941-S",
+   "title": "Projektingenieur Ausrüstungen, PU (m/w/d) im Bereich circular Economy",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Leipzig, Sachsen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-643229-7878-8941-S",
+   "posted": "2026-12-21",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-21T15:10:58+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-648531-7878-1739-S",
+   "title": "Konstrukteur Maschinenbau (m/w/d) - Sondermaschinenbau in Berlin",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Berlin, Berlin",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-648531-7878-1739-S",
+   "posted": "2026-12-21",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-21T15:10:58+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-643228-7878-7697-S",
+   "title": "Ingenieur MSR / Leittechnik (m/w/d) im Bereich Circular Economy",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Leipzig, Sachsen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-643228-7878-7697-S",
+   "posted": "2026-12-21",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-21T15:10:58+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-643227-7878-2637-S",
+   "title": "Ingenieur Elektrotechnik (m/w/d) im Bereich Circular Economy",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Leipzig, Sachsen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-643227-7878-2637-S",
+   "posted": "2026-12-21",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-21T15:10:58+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-648525-7878-9255-S",
+   "title": "Elektrotechniker / Elektroingenieur gerne auch als Neueinsteiger (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Nürnberg, Mittelfranken, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-648525-7878-9255-S",
+   "posted": "2026-12-21",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-21T15:10:58+00:00"
+  },
   {
    "company": "OHB",
    "id": "9177",
@@ -23918,7 +23978,8 @@
    "posted": "2026-12-15",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-15T09:17:39+00:00"
+   "first_seen": "2026-12-15T09:17:39+00:00",
+   "closed_at": "2026-12-21T15:10:58+00:00"
   },
   {
    "company": "Akkodis",
@@ -24076,7 +24137,8 @@
    "posted": "2026-12-15",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-15T08:19:39+00:00"
+   "first_seen": "2026-12-15T08:19:39+00:00",
+   "closed_at": "2026-12-21T15:10:58+00:00"
   },
   {
    "company": "Akkodis",
@@ -24088,7 +24150,8 @@
    "posted": "2026-12-15",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-15T08:19:39+00:00"
+   "first_seen": "2026-12-15T08:19:39+00:00",
+   "closed_at": "2026-12-21T15:10:58+00:00"
   },
   {
    "company": "Akkodis",
@@ -25188,7 +25251,8 @@
    "posted": "2026-12-14",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-14T17:10:56+00:00"
+   "first_seen": "2026-12-14T17:10:56+00:00",
+   "closed_at": "2026-12-21T15:10:58+00:00"
   },
   {
    "company": "MTU Aero Engines (Munich)",
@@ -111616,5 +111680,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-21T14:37:50+00:00"
+ "updated": "2026-12-21T15:10:58+00:00"
 }
