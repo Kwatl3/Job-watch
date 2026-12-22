@@ -1107,7 +1107,7 @@
   "Hensoldt": {
    "ok": true,
    "count": 224,
-   "raw": 558
+   "raw": 557
   },
   "TKMS": {
    "ok": true,
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
-   "count": 0
+   "ok": true,
+   "count": 0,
+   "raw": 2
   },
   "IONOS": {
    "ok": true,
@@ -4292,7 +4292,7 @@
   "Nebius": {
    "ok": true,
    "count": 15,
-   "raw": 314
+   "raw": 313
   },
   "Together AI": {
    "ok": true,
@@ -4852,12 +4852,12 @@
   "OpenAI": {
    "ok": true,
    "count": 0,
-   "raw": 894
+   "raw": 892
   },
   "ClickHouse": {
    "ok": true,
    "count": 4,
-   "raw": 221
+   "raw": 229
   },
   "Parloa": {
    "ok": false,
@@ -4922,7 +4922,7 @@
   "Alice & Bob": {
    "ok": true,
    "count": 0,
-   "raw": 37
+   "raw": 38
   },
   "Scaleway": {
    "ok": true,
@@ -5672,7 +5672,7 @@
   "Airbus (Hamburg)": {
    "ok": true,
    "count": 19,
-   "raw": 38
+   "raw": 39
   },
   "Airbus (Bremen)": {
    "ok": true,
@@ -112676,5 +112676,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-22T15:11:19+00:00"
+ "updated": "2026-12-22T15:36:59+00:00"
 }
