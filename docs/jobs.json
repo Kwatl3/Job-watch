@@ -1436,7 +1436,7 @@
   },
   "Akkodis": {
    "ok": true,
-   "count": 153,
+   "count": 156,
    "raw": 300
   },
   "ALB Fils Klinikum": {
@@ -3626,8 +3626,8 @@
   },
   "Liebherr-Aerospace": {
    "ok": true,
-   "count": 44,
-   "raw": 82
+   "count": 45,
+   "raw": 85
   },
   "Collins Aerospace": {
    "ok": true,
@@ -3861,8 +3861,8 @@
   },
   "Isar Aerospace": {
    "ok": true,
-   "count": 72,
-   "raw": 158
+   "count": 75,
+   "raw": 164
   },
   "Rocket Factory Augsburg": {
    "ok": true,
@@ -3931,7 +3931,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
    "count": 6
   },
   "Cerebras": {
@@ -4617,7 +4617,7 @@
   "Pure Storage": {
    "ok": true,
    "count": 3,
-   "raw": 469
+   "raw": 468
   },
   "EdgeConnex": {
    "ok": true,
@@ -4852,7 +4852,7 @@
   "OpenAI": {
    "ok": true,
    "count": 0,
-   "raw": 892
+   "raw": 893
   },
   "ClickHouse": {
    "ok": true,
@@ -5861,6 +5861,207 @@
   }
  },
  "jobs": [
+  {
+   "company": "Isar Aerospace",
+   "id": "5086315101",
+   "title": "Composite Technician (m/f/d)",
+   "location": "Parsdorf, Bavaria, Germany",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5086315101",
+   "posted": "2026-12-22T03:07:50-05:00",
+   "match": 2,
+   "src": "site",
+   "first_seen": "2026-12-22T08:14:55+00:00"
+  },
+  {
+   "company": "Isar Aerospace",
+   "id": "5086172101",
+   "title": "Additive Manufacturing Technician (m/f/d)",
+   "location": "Parsdorf, Bavaria, Germany",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5086172101",
+   "posted": "2026-12-22T03:06:09-05:00",
+   "match": 2,
+   "src": "site",
+   "first_seen": "2026-12-22T08:14:55+00:00"
+  },
+  {
+   "company": "Isar Aerospace",
+   "id": "5086325101",
+   "title": "Planning & Industrialisation Planner (m/f/d)",
+   "location": "Parsdorf, Bavaria, Germany",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5086325101",
+   "posted": "2026-12-22T03:00:21-05:00",
+   "match": 2,
+   "src": "site",
+   "first_seen": "2026-12-22T08:14:55+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-647753-7878-5293-S",
+   "title": "Werkstoffprüfer (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Bochum, Nordrhein Westfalen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647753-7878-5293-S",
+   "posted": "2026-12-22",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-22T08:14:55+00:00"
+  },
+  {
+   "company": "Liebherr-Aerospace",
+   "id": "10000-1209118876-S",
+   "title": "Wareneingangsprüfer im Bereich Fertigungsprüfung (m/w/d/o)",
+   "employer": "Liebherr-Aerospace Lindenberg GmbH",
+   "location": "Lindenberg im Allgäu, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209118876-S",
+   "posted": "2026-12-22",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-22T08:14:55+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-648106-7878-6089-S",
+   "title": "Techniker Mechatronik (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Dortmund, Nordrhein Westfalen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-648106-7878-6089-S",
+   "posted": "2026-12-22",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-22T08:14:55+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-647751-7878-2206-S",
+   "title": "Projektleiter Schienenfahrzeuge (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Krefeld, Nordrhein Westfalen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647751-7878-2206-S",
+   "posted": "2026-12-22",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-22T08:14:55+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-647741-7878-7711-S",
+   "title": "Produktionsleiter (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Bochum, Nordrhein Westfalen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647741-7878-7711-S",
+   "posted": "2026-12-22",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-22T08:14:55+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-647748-7878-4096-S",
+   "title": "Produktingenieur Turbinenschaufeln (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Bochum, Nordrhein Westfalen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647748-7878-4096-S",
+   "posted": "2026-12-22",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-22T08:14:55+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-648375-7878-5771-S",
+   "title": "Konstruktionsingenieur Fahrgastsitze (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Krefeld, Nordrhein Westfalen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-648375-7878-5771-S",
+   "posted": "2026-12-22",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-22T08:14:55+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-647146-7878-8951-S",
+   "title": "Konstrukteur SolidWorks (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Köln, Nordrhein Westfalen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647146-7878-8951-S",
+   "posted": "2026-12-22",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-22T08:14:55+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-648100-7878-2816-S",
+   "title": "Industrial Engineer (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Bochum, Nordrhein Westfalen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-648100-7878-2816-S",
+   "posted": "2026-12-22",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-22T08:14:55+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-648094-7878-1325-S",
+   "title": "Design Engineer (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Köln, Nordrhein Westfalen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-648094-7878-1325-S",
+   "posted": "2026-12-22",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-22T08:14:55+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-648538-7878-1678-S",
+   "title": "Berufseinsteiger (m/w/d) Entwicklung",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Regensburg, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-648538-7878-1678-S",
+   "posted": "2026-12-22",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-22T08:14:55+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-647463-7878-7426-S",
+   "title": "Berechnungsingenieur Werkzeugentwicklung (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Mülheim an der Ruhr, Nordrhein Westfalen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647463-7878-7426-S",
+   "posted": "2026-12-22",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-22T08:14:55+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-647145-7878-7965-S",
+   "title": "Automatisierungsingenieur PCS7 (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Köln, Nordrhein Westfalen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647145-7878-7965-S",
+   "posted": "2026-12-22",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-22T08:14:55+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-647752-7878-6953-S",
+   "title": "Arbeitsplaner Mechatronik (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Krefeld, Nordrhein Westfalen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647752-7878-6953-S",
+   "posted": "2026-12-22",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-22T08:14:55+00:00"
+  },
   {
    "company": "CERN",
    "id": "744000168460979",
@@ -18444,7 +18645,8 @@
    "posted": "2026-12-16",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-16T08:17:43+00:00"
+   "first_seen": "2026-12-16T08:17:43+00:00",
+   "closed_at": "2026-12-22T08:14:55+00:00"
   },
   {
    "company": "CERN",
@@ -18467,7 +18669,8 @@
    "posted": "2026-12-16",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-16T08:17:43+00:00"
+   "first_seen": "2026-12-16T08:17:43+00:00",
+   "closed_at": "2026-12-22T08:14:55+00:00"
   },
   {
    "company": "Akkodis",
@@ -18504,7 +18707,8 @@
    "posted": "2026-12-16",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-16T08:17:43+00:00"
+   "first_seen": "2026-12-16T08:17:43+00:00",
+   "closed_at": "2026-12-22T08:14:55+00:00"
   },
   {
    "company": "Northrop Grumman",
@@ -20763,7 +20967,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T17:12:03+00:00"
+   "first_seen": "2026-12-15T17:12:03+00:00",
+   "closed_at": "2026-12-22T08:14:55+00:00"
   },
   {
    "company": "OHB",
@@ -21926,7 +22131,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00",
+   "closed_at": "2026-12-22T08:14:55+00:00"
   },
   {
    "company": "Akkodis",
@@ -22369,7 +22575,8 @@
    "posted": "2026-12-15",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-15T13:15:32+00:00"
+   "first_seen": "2026-12-15T13:15:32+00:00",
+   "closed_at": "2026-12-22T08:14:55+00:00"
   },
   {
    "company": "Bertrandt",
@@ -23049,7 +23256,8 @@
    "posted": "2026-12-15",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-15T13:15:32+00:00"
+   "first_seen": "2026-12-15T13:15:32+00:00",
+   "closed_at": "2026-12-22T08:14:55+00:00"
   },
   {
    "company": "Bertrandt",
@@ -25234,7 +25442,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T09:17:39+00:00"
+   "first_seen": "2026-12-15T09:17:39+00:00",
+   "closed_at": "2026-12-22T08:14:55+00:00"
   },
   {
    "company": "TKMS",
@@ -26555,7 +26764,8 @@
    "posted": "2026-12-14",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-14T17:10:56+00:00"
+   "first_seen": "2026-12-14T17:10:56+00:00",
+   "closed_at": "2026-12-22T08:14:55+00:00"
   },
   {
    "company": "MTU Aero Engines (Munich)",
@@ -26722,7 +26932,8 @@
    "posted": "2026-12-14",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-14T17:10:56+00:00"
+   "first_seen": "2026-12-14T17:10:56+00:00",
+   "closed_at": "2026-12-22T08:14:55+00:00"
   },
   {
    "company": "CERN",
@@ -110728,5 +110939,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-22T07:36:46+00:00"
+ "updated": "2026-12-22T08:14:55+00:00"
 }
