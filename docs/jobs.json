@@ -990,9 +990,9 @@
    "count": 30
   },
   "ESA": {
-   "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.esa.int', port=443): Max retries exceeded with url: /search/?q=&startrow=0&sortColumn=referencedate&sortDirection=desc (Caused by ConnectTimeoutError(<HT",
-   "count": 27
+   "ok": true,
+   "count": 27,
+   "raw": 39
   },
   "EUMETSAT": {
    "ok": true,
@@ -1121,8 +1121,8 @@
   },
   "OHB": {
    "ok": true,
-   "count": 149,
-   "raw": 283
+   "count": 148,
+   "raw": 282
   },
   "Heckler & Koch": {
    "ok": true,
@@ -1436,7 +1436,7 @@
   },
   "Akkodis": {
    "ok": true,
-   "count": 163,
+   "count": 162,
    "raw": 300
   },
   "ALB Fils Klinikum": {
@@ -3627,7 +3627,7 @@
   "Liebherr-Aerospace": {
    "ok": true,
    "count": 45,
-   "raw": 86
+   "raw": 87
   },
   "Collins Aerospace": {
    "ok": true,
@@ -3947,7 +3947,7 @@
   "CoreWeave": {
    "ok": true,
    "count": 0,
-   "raw": 332
+   "raw": 333
   },
   "Infineon Technologies": {
    "ok": true,
@@ -4292,7 +4292,7 @@
   "Nebius": {
    "ok": true,
    "count": 15,
-   "raw": 317
+   "raw": 316
   },
   "Together AI": {
    "ok": true,
@@ -4802,7 +4802,7 @@
   "Axelera AI": {
    "ok": true,
    "count": 3,
-   "raw": 29
+   "raw": 28
   },
   "Lumai": {
    "ok": true,
@@ -4887,7 +4887,7 @@
   "Databricks": {
    "ok": true,
    "count": 2,
-   "raw": 725
+   "raw": 726
   },
   "Anthropic": {
    "ok": true,
@@ -4937,7 +4937,7 @@
   "Agile Robots": {
    "ok": true,
    "count": 3,
-   "raw": 70
+   "raw": 71
   },
   "Mercedes-Benz (Stuttgart region)": {
    "ok": true,
@@ -5742,7 +5742,7 @@
   "Hensoldt (Ulm/Oberkochen)": {
    "ok": true,
    "count": 30,
-   "raw": 63
+   "raw": 64
   },
   "OHB (Bremen)": {
    "ok": true,
@@ -5861,6 +5861,102 @@
   }
  },
  "jobs": [
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-648605-7878-8701-S",
+   "title": "Fachplaner Sanitär / Projektingenieur TGA (m/w/d) - Berlin",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Berlin, Berlin",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-648605-7878-8701-S",
+   "posted": "2026-12-22",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-22T14:12:20+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-648612-7878-3707-S",
+   "title": "Entwicklungsingenieur:in Messtechnik MEMS Final Test (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Stuttgart, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-648612-7878-3707-S",
+   "posted": "2026-12-22",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-22T14:12:20+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-643811-7878-4627-S",
+   "title": "Entwicklungsingenieur Flugregelung / Flight Control Systems (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Schrobenhausen, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-643811-7878-4627-S",
+   "posted": "2026-12-22",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-22T14:12:20+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-644869-7878-9312-S",
+   "title": "Entwicklungsingenieur (m/w/d) militärische Testsysteme",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Schrobenhausen, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-644869-7878-9312-S",
+   "posted": "2026-12-22",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-22T14:12:20+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-643166-7878-3819-S",
+   "title": "Entwicklungsingenieur (m/w/d) militärische Elektroniksysteme",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Schrobenhausen, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-643166-7878-3819-S",
+   "posted": "2026-12-22",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-22T14:12:20+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-646671-7878-2434-S",
+   "title": "Entwicklungsingenieur (m/w/d) militärische Bildverarbeitung / Computer Vision",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Schrobenhausen, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-646671-7878-2434-S",
+   "posted": "2026-12-22",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-22T14:12:20+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-648617-7878-2699-S",
+   "title": "Documentation Engineer (m/w/d) - Technische Dokumentation & XML",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Berlin, Berlin",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-648617-7878-2699-S",
+   "posted": "2026-12-22",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-22T14:12:20+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-646292-7878-7297-S",
+   "title": "Business Engineer SAP FI/CO (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Augsburg, Bayern, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-646292-7878-7297-S",
+   "posted": "2026-12-22",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-22T14:12:20+00:00"
+  },
   {
    "company": "Agile Robots",
    "id": "5087040101",
@@ -12667,7 +12763,8 @@
    "posted": "2026-12-18",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-18T13:10:52+00:00"
+   "first_seen": "2026-12-18T13:10:52+00:00",
+   "closed_at": "2026-12-22T14:12:20+00:00"
   },
   {
    "company": "Akkodis",
@@ -14346,7 +14443,8 @@
    "posted": "2026-12-18",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-18T11:10:36+00:00"
+   "first_seen": "2026-12-18T11:10:36+00:00",
+   "closed_at": "2026-12-22T14:12:20+00:00"
   },
   {
    "company": "Akkodis",
@@ -14721,7 +14819,8 @@
    "posted": "2026-12-18",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-18T10:12:57+00:00"
+   "first_seen": "2026-12-18T10:12:57+00:00",
+   "closed_at": "2026-12-22T14:12:20+00:00"
   },
   {
    "company": "Akkodis",
@@ -16584,7 +16683,8 @@
    "posted": "2026-12-17",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-17T16:36:22+00:00"
+   "first_seen": "2026-12-17T16:36:22+00:00",
+   "closed_at": "2026-12-22T14:12:20+00:00"
   },
   {
    "company": "OHB",
@@ -16689,7 +16789,8 @@
    "posted": "2026-12-17",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-17T14:12:54+00:00"
+   "first_seen": "2026-12-17T14:12:54+00:00",
+   "closed_at": "2026-12-22T14:12:20+00:00"
   },
   {
    "company": "OHB",
@@ -17656,7 +17757,8 @@
    "posted": "2026-12-17",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-17T10:10:59+00:00"
+   "first_seen": "2026-12-17T10:10:59+00:00",
+   "closed_at": "2026-12-22T14:12:20+00:00"
   },
   {
    "company": "Isar Aerospace",
@@ -17826,7 +17928,8 @@
    "posted": "2026-12-17",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-17T08:15:04+00:00"
+   "first_seen": "2026-12-17T08:15:04+00:00",
+   "closed_at": "2026-12-22T14:12:20+00:00"
   },
   {
    "company": "CERN",
@@ -19014,7 +19117,8 @@
    "posted": "2026-12-16",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-16T14:12:15+00:00"
+   "first_seen": "2026-12-16T14:12:15+00:00",
+   "closed_at": "2026-12-22T14:12:20+00:00"
   },
   {
    "company": "Akkodis",
@@ -20146,7 +20250,8 @@
    "posted": "2026-12-16",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-16T09:13:05+00:00"
+   "first_seen": "2026-12-16T09:13:05+00:00",
+   "closed_at": "2026-12-22T14:12:20+00:00"
   },
   {
    "company": "KNDS",
@@ -89019,7 +89124,8 @@
    "posted": "2026-10-15",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-10-15T10:15:42+00:00"
+   "first_seen": "2026-10-15T10:15:42+00:00",
+   "closed_at": "2026-12-22T14:12:20+00:00"
   },
   {
    "company": "TKMS",
@@ -112544,5 +112650,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-22T13:38:39+00:00"
+ "updated": "2026-12-22T14:12:20+00:00"
 }
