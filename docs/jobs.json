@@ -990,9 +990,9 @@
    "count": 30
   },
   "ESA": {
-   "ok": true,
-   "count": 26,
-   "raw": 38
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.esa.int', port=443): Max retries exceeded with url: /search/?q=&startrow=0&sortColumn=referencedate&sortDirection=desc (Caused by ConnectTimeoutError(<HT",
+   "count": 26
   },
   "EUMETSAT": {
    "ok": true,
@@ -3931,7 +3931,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
+   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
    "count": 6
   },
   "Cerebras": {
@@ -3947,7 +3947,7 @@
   "CoreWeave": {
    "ok": true,
    "count": 0,
-   "raw": 333
+   "raw": 332
   },
   "Infineon Technologies": {
    "ok": true,
@@ -4852,7 +4852,7 @@
   "OpenAI": {
    "ok": true,
    "count": 0,
-   "raw": 895
+   "raw": 893
   },
   "ClickHouse": {
    "ok": true,
@@ -54149,6 +54149,39 @@
    "closed_at": "2026-12-22T00:43:22+00:00"
   },
   {
+   "company": "Hensoldt",
+   "id": "https://jobs.hensoldt.net/job/Ulm-Systemingenieur-f%C3%BCr-den-Bereich-IT-Security-%28wmd%29-89077/1378123755/",
+   "title": "Systemingenieur für den Bereich IT-Security (w/m/d)",
+   "location": "Ulm, DE, 89077",
+   "url": "https://jobs.hensoldt.net/job/Ulm-Systemingenieur-f%C3%BCr-den-Bereich-IT-Security-%28wmd%29-89077/1378123755/",
+   "posted": "2026-12-22",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-11-30T23:16:38+00:00"
+  },
+  {
+   "company": "Hensoldt",
+   "id": "https://jobs.hensoldt.net/job/Ulm-Qualit%C3%A4tsingenieur-im-Bereich-Luftrecht-mit-Fokus-Herstellung-Instandhaltung-%28wmd%29-89077/1378108955/",
+   "title": "Qualitätsingenieur im Bereich Luftrecht mit Fokus Herstellung / Instandhaltung (w/m/d)",
+   "location": "Ulm, DE, 89077",
+   "url": "https://jobs.hensoldt.net/job/Ulm-Qualit%C3%A4tsingenieur-im-Bereich-Luftrecht-mit-Fokus-Herstellung-Instandhaltung-%28wmd%29-89077/1378108955/",
+   "posted": "2026-12-22",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-11-30T23:16:38+00:00"
+  },
+  {
+   "company": "Hensoldt",
+   "id": "https://jobs.hensoldt.net/job/Ulm-Qualit%C3%A4tsingenieur-im-Bereich-Luftrecht-mit-Fokus-Entwicklung-%28wmd%29-89077/1378109255/",
+   "title": "Qualitätsingenieur im Bereich Luftrecht mit Fokus Entwicklung (w/m/d)",
+   "location": "Ulm, DE, 89077",
+   "url": "https://jobs.hensoldt.net/job/Ulm-Qualit%C3%A4tsingenieur-im-Bereich-Luftrecht-mit-Fokus-Entwicklung-%28wmd%29-89077/1378109255/",
+   "posted": "2026-12-22",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-11-30T23:16:38+00:00"
+  },
+  {
    "company": "Helsing",
    "id": "4924017101",
    "title": "Senior Systems Safety Engineer - Land",
@@ -54886,39 +54919,6 @@
    "posted": "2026-11-30",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-30T23:16:38+00:00"
-  },
-  {
-   "company": "Hensoldt",
-   "id": "https://jobs.hensoldt.net/job/Ulm-Systemingenieur-f%C3%BCr-den-Bereich-IT-Security-%28wmd%29-89077/1378123755/",
-   "title": "Systemingenieur für den Bereich IT-Security (w/m/d)",
-   "location": "Ulm, DE, 89077",
-   "url": "https://jobs.hensoldt.net/job/Ulm-Systemingenieur-f%C3%BCr-den-Bereich-IT-Security-%28wmd%29-89077/1378123755/",
-   "posted": "2026-11-23",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-11-30T23:16:38+00:00"
-  },
-  {
-   "company": "Hensoldt",
-   "id": "https://jobs.hensoldt.net/job/Ulm-Qualit%C3%A4tsingenieur-im-Bereich-Luftrecht-mit-Fokus-Herstellung-Instandhaltung-%28wmd%29-89077/1378108955/",
-   "title": "Qualitätsingenieur im Bereich Luftrecht mit Fokus Herstellung / Instandhaltung (w/m/d)",
-   "location": "Ulm, DE, 89077",
-   "url": "https://jobs.hensoldt.net/job/Ulm-Qualit%C3%A4tsingenieur-im-Bereich-Luftrecht-mit-Fokus-Herstellung-Instandhaltung-%28wmd%29-89077/1378108955/",
-   "posted": "2026-11-23",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-11-30T23:16:38+00:00"
-  },
-  {
-   "company": "Hensoldt",
-   "id": "https://jobs.hensoldt.net/job/Ulm-Qualit%C3%A4tsingenieur-im-Bereich-Luftrecht-mit-Fokus-Entwicklung-%28wmd%29-89077/1378109255/",
-   "title": "Qualitätsingenieur im Bereich Luftrecht mit Fokus Entwicklung (w/m/d)",
-   "location": "Ulm, DE, 89077",
-   "url": "https://jobs.hensoldt.net/job/Ulm-Qualit%C3%A4tsingenieur-im-Bereich-Luftrecht-mit-Fokus-Entwicklung-%28wmd%29-89077/1378109255/",
-   "posted": "2026-11-23",
-   "match": 1,
-   "src": "site",
    "first_seen": "2026-11-30T23:16:38+00:00"
   },
   {
@@ -82960,22 +82960,22 @@
   },
   {
    "company": "Hensoldt",
-   "id": "https://jobs.hensoldt.net/job/Immenstaad-V&V-Ingenieur-Schwerpunkt-Umwelt-und-EMV-Qualifikation-%28wmd%29-88090/1375315755/",
-   "title": "V&V Ingenieur Schwerpunkt Umwelt- und EMV-Qualifikation (w/m/d)",
-   "location": "Immenstaad, DE, 88090",
-   "url": "https://jobs.hensoldt.net/job/Immenstaad-V&V-Ingenieur-Schwerpunkt-Umwelt-und-EMV-Qualifikation-%28wmd%29-88090/1375315755/",
-   "posted": "2026-12-01",
+   "id": "https://jobs.hensoldt.net/job/Ulm-Teamleiter-Projektmanagement-Test-System-Entwicklung-%28mwd%29-89077/1365899955/",
+   "title": "Teamleiter Projektmanagement - Test-System Entwicklung (m/w/d)",
+   "location": "Ulm, DE, 89077",
+   "url": "https://jobs.hensoldt.net/job/Ulm-Teamleiter-Projektmanagement-Test-System-Entwicklung-%28mwd%29-89077/1365899955/",
+   "posted": "2026-12-22",
    "match": 1,
    "src": "site",
    "first_seen": "2026-11-03T02:35:22+00:00"
   },
   {
    "company": "Hensoldt",
-   "id": "https://jobs.hensoldt.net/job/Ulm-Teamleiter-Projektmanagement-Test-System-Entwicklung-%28mwd%29-89077/1365899955/",
-   "title": "Teamleiter Projektmanagement - Test-System Entwicklung (m/w/d)",
-   "location": "Ulm, DE, 89077",
-   "url": "https://jobs.hensoldt.net/job/Ulm-Teamleiter-Projektmanagement-Test-System-Entwicklung-%28mwd%29-89077/1365899955/",
-   "posted": "2026-11-23",
+   "id": "https://jobs.hensoldt.net/job/Immenstaad-V&V-Ingenieur-Schwerpunkt-Umwelt-und-EMV-Qualifikation-%28wmd%29-88090/1375315755/",
+   "title": "V&V Ingenieur Schwerpunkt Umwelt- und EMV-Qualifikation (w/m/d)",
+   "location": "Immenstaad, DE, 88090",
+   "url": "https://jobs.hensoldt.net/job/Immenstaad-V&V-Ingenieur-Schwerpunkt-Umwelt-und-EMV-Qualifikation-%28wmd%29-88090/1375315755/",
+   "posted": "2026-12-01",
    "match": 1,
    "src": "site",
    "first_seen": "2026-11-03T02:35:22+00:00"
@@ -88042,10 +88042,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892971002",
+   "id": "8892965002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Remote - Germany",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
+   "location": "Amsterdam, Netherlands",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
    "posted": "2026-12-21T03:47:42-05:00",
    "match": 2,
    "src": "site",
@@ -88053,10 +88053,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892965002",
+   "id": "8892971002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Amsterdam, Netherlands",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
+   "location": "Remote - Germany",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
    "posted": "2026-12-21T03:47:42-05:00",
    "match": 2,
    "src": "site",
@@ -97336,6 +97336,39 @@
   },
   {
    "company": "Hensoldt",
+   "id": "https://jobs.hensoldt.net/job/Oberkochen-Systemingenieur-f%C3%BCr-Laser-Elektronik-%28wmd%29-73447/1164442155/",
+   "title": "Systemingenieur für Laser-Elektronik (w/m/d)",
+   "location": "Oberkochen, DE, 73447",
+   "url": "https://jobs.hensoldt.net/job/Oberkochen-Systemingenieur-f%C3%BCr-Laser-Elektronik-%28wmd%29-73447/1164442155/",
+   "posted": "2026-12-22",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
+   "company": "Hensoldt",
+   "id": "https://jobs.hensoldt.net/job/Wilhelmshaven-Senior-Expert-Maritime-Systems-Engineering-%28wmd%29-26389/1340895855/",
+   "title": "Senior Expert Maritime Systems Engineering (w/m/d)",
+   "location": "Wilhelmshaven, DE, 26389",
+   "url": "https://jobs.hensoldt.net/job/Wilhelmshaven-Senior-Expert-Maritime-Systems-Engineering-%28wmd%29-26389/1340895855/",
+   "posted": "2026-12-22",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
+   "company": "Hensoldt",
+   "id": "https://jobs.hensoldt.net/job/Ulm-Projektleiter-Testsystem-Entwicklung-%28wmd%29-89077/1164279955/",
+   "title": "Projektleiter Testsystem-Entwicklung (w/m/d)",
+   "location": "Ulm, DE, 89077",
+   "url": "https://jobs.hensoldt.net/job/Ulm-Projektleiter-Testsystem-Entwicklung-%28wmd%29-89077/1164279955/",
+   "posted": "2026-12-22",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
+   "company": "Hensoldt",
    "id": "https://jobs.hensoldt.net/job/Ulm-Senior-Test-Engineer-%28mwd%29-89077/1344333055/",
    "title": "Senior Test Engineer (m/w/d)",
    "location": "Ulm, DE, 89077",
@@ -98539,39 +98572,6 @@
    "src": "site",
    "first_seen": "2026-10-09T06:06:52+00:00",
    "closed_at": "2026-12-17T16:36:22+00:00"
-  },
-  {
-   "company": "Hensoldt",
-   "id": "https://jobs.hensoldt.net/job/Oberkochen-Systemingenieur-f%C3%BCr-Laser-Elektronik-%28wmd%29-73447/1164442155/",
-   "title": "Systemingenieur für Laser-Elektronik (w/m/d)",
-   "location": "Oberkochen, DE, 73447",
-   "url": "https://jobs.hensoldt.net/job/Oberkochen-Systemingenieur-f%C3%BCr-Laser-Elektronik-%28wmd%29-73447/1164442155/",
-   "posted": "2026-11-23",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
-   "company": "Hensoldt",
-   "id": "https://jobs.hensoldt.net/job/Wilhelmshaven-Senior-Expert-Maritime-Systems-Engineering-%28wmd%29-26389/1340895855/",
-   "title": "Senior Expert Maritime Systems Engineering (w/m/d)",
-   "location": "Wilhelmshaven, DE, 26389",
-   "url": "https://jobs.hensoldt.net/job/Wilhelmshaven-Senior-Expert-Maritime-Systems-Engineering-%28wmd%29-26389/1340895855/",
-   "posted": "2026-11-23",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
-   "company": "Hensoldt",
-   "id": "https://jobs.hensoldt.net/job/Ulm-Projektleiter-Testsystem-Entwicklung-%28wmd%29-89077/1164279955/",
-   "title": "Projektleiter Testsystem-Entwicklung (w/m/d)",
-   "location": "Ulm, DE, 89077",
-   "url": "https://jobs.hensoldt.net/job/Ulm-Projektleiter-Testsystem-Entwicklung-%28wmd%29-89077/1164279955/",
-   "posted": "2026-11-23",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
   },
   {
    "company": "Hensoldt",
@@ -112112,5 +112112,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-22T01:39:07+00:00"
+ "updated": "2026-12-22T02:17:49+00:00"
 }
