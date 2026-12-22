@@ -990,9 +990,9 @@
    "count": 30
   },
   "ESA": {
-   "ok": true,
-   "count": 27,
-   "raw": 39
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.esa.int', port=443): Max retries exceeded with url: /search/?q=&startrow=0&sortColumn=referencedate&sortDirection=desc (Caused by ConnectTimeoutError(<HT",
+   "count": 27
   },
   "EUMETSAT": {
    "ok": true,
@@ -3861,8 +3861,8 @@
   },
   "Isar Aerospace": {
    "ok": true,
-   "count": 76,
-   "raw": 166
+   "count": 78,
+   "raw": 168
   },
   "Rocket Factory Augsburg": {
    "ok": true,
@@ -3872,7 +3872,7 @@
   "The Exploration Company": {
    "ok": true,
    "count": 72,
-   "raw": 120
+   "raw": 119
   },
   "Autoflug": {
    "ok": true,
@@ -4936,8 +4936,8 @@
   },
   "Agile Robots": {
    "ok": true,
-   "count": 2,
-   "raw": 69
+   "count": 3,
+   "raw": 70
   },
   "Mercedes-Benz (Stuttgart region)": {
    "ok": true,
@@ -5861,6 +5861,39 @@
   }
  },
  "jobs": [
+  {
+   "company": "Agile Robots",
+   "id": "5087040101",
+   "title": "Product Engineer (m/f/d) @Krause Automation Bremen",
+   "location": "Munich, Bavaria, Germany",
+   "url": "https://job-boards.eu.greenhouse.io/agilerobotsse/jobs/5087040101",
+   "posted": "2026-12-22T08:26:44-05:00",
+   "match": 2,
+   "src": "site",
+   "first_seen": "2026-12-22T13:38:39+00:00"
+  },
+  {
+   "company": "Isar Aerospace",
+   "id": "5087091101",
+   "title": "Forward Deployed AI Engineer (f/m/d)",
+   "location": "Parsdorf, Bavaria, Germany",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5087091101",
+   "posted": "2026-12-22T08:23:56-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-22T13:38:39+00:00"
+  },
+  {
+   "company": "Isar Aerospace",
+   "id": "5087105101",
+   "title": "Senior Agent Platform Engineer (f/m/d)",
+   "location": "Parsdorf, Bavaria, Germany",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5087105101",
+   "posted": "2026-12-22T08:19:52-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-22T13:38:39+00:00"
+  },
   {
    "company": "Akkodis",
    "id": "12634-BB-648600-7878-7203-S",
@@ -83758,7 +83791,7 @@
   {
    "company": "Vincorion",
    "id": "20367-7yt5xmd0gz-S",
-   "title": "Senior Engineer Testsysteme (all genders) | Prüfstandstechnik ...",
+   "title": "Senior Engineer Testsysteme (uvGE) | Prüfstandstechnik & Maint...",
    "location": "Wedel, Schleswig Holstein",
    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20367-7yt5xmd0gz-S",
    "posted": "2026-11-02",
@@ -102529,7 +102562,7 @@
   {
    "company": "Vincorion",
    "id": "20367-2c7eszilm5-S",
-   "title": "Ingenieur*in Prozesstechnik Testerinstandsetzung  - Schwerpunk...",
+   "title": "Ingenieurin Prozesstechnik Testerinstandsetzung  - Schwerpunkt...",
    "location": "Wedel, Schleswig Holstein",
    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20367-2c7eszilm5-S",
    "posted": "2026-08-10",
@@ -112511,5 +112544,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-22T13:11:53+00:00"
+ "updated": "2026-12-22T13:38:39+00:00"
 }
