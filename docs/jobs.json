@@ -990,9 +990,9 @@
    "count": 30
   },
   "ESA": {
-   "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.esa.int', port=443): Max retries exceeded with url: /search/?q=&startrow=0&sortColumn=referencedate&sortDirection=desc (Caused by ConnectTimeoutError(<HT",
-   "count": 26
+   "ok": true,
+   "count": 26,
+   "raw": 38
   },
   "EUMETSAT": {
    "ok": true,
@@ -4302,7 +4302,7 @@
   "Rocket Lab": {
    "ok": true,
    "count": 0,
-   "raw": 571
+   "raw": 570
   },
   "Lightmatter": {
    "ok": true,
@@ -4852,7 +4852,7 @@
   "OpenAI": {
    "ok": true,
    "count": 0,
-   "raw": 893
+   "raw": 892
   },
   "ClickHouse": {
    "ok": true,
@@ -112112,5 +112112,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-22T02:17:49+00:00"
+ "updated": "2026-12-22T02:37:05+00:00"
 }
