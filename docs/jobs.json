@@ -990,9 +990,9 @@
    "count": 30
   },
   "ESA": {
-   "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.esa.int', port=443): Max retries exceeded with url: /search/?q=&startrow=0&sortColumn=referencedate&sortDirection=desc (Caused by ConnectTimeoutError(<HT",
-   "count": 28
+   "ok": true,
+   "count": 28,
+   "raw": 40
   },
   "EUMETSAT": {
    "ok": true,
@@ -1106,8 +1106,8 @@
   },
   "Hensoldt": {
    "ok": true,
-   "count": 224,
-   "raw": 557
+   "count": 227,
+   "raw": 559
   },
   "TKMS": {
    "ok": true,
@@ -2597,7 +2597,7 @@
   "Rud. Otto Meyer Technik": {
    "ok": true,
    "count": 23,
-   "raw": 96
+   "raw": 95
   },
   "Rutronik Elektronische Bauelemente": {
    "ok": true,
@@ -4302,7 +4302,7 @@
   "Rocket Lab": {
    "ok": true,
    "count": 0,
-   "raw": 585
+   "raw": 587
   },
   "Lightmatter": {
    "ok": true,
@@ -4312,7 +4312,7 @@
   "Crusoe": {
    "ok": true,
    "count": 0,
-   "raw": 238
+   "raw": 239
   },
   "Etched": {
    "ok": true,
@@ -4327,7 +4327,7 @@
   "Saronic": {
    "ok": true,
    "count": 0,
-   "raw": 339
+   "raw": 340
   },
   "Siemens Energy": {
    "ok": true,
@@ -4822,7 +4822,7 @@
   "ElevenLabs": {
    "ok": true,
    "count": 0,
-   "raw": 78
+   "raw": 76
   },
   "Krea": {
    "ok": true,
@@ -4892,7 +4892,7 @@
   "Anthropic": {
    "ok": true,
    "count": 0,
-   "raw": 732
+   "raw": 731
   },
   "Vectara": {
    "ok": true,
@@ -5861,6 +5861,39 @@
   }
  },
  "jobs": [
+  {
+   "company": "Hensoldt",
+   "id": "https://jobs.hensoldt.net/job/Ulm-Industrial-Lead-Engineer-%28wmd%29-89077/1381265955/",
+   "title": "Industrial Lead Engineer (w/m/d)",
+   "location": "Ulm, DE, 89077",
+   "url": "https://jobs.hensoldt.net/job/Ulm-Industrial-Lead-Engineer-%28wmd%29-89077/1381265955/",
+   "posted": "2026-12-16",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-22T23:10:13+00:00"
+  },
+  {
+   "company": "Hensoldt",
+   "id": "https://jobs.hensoldt.net/job/Ulm-Systemingenieur-mit-Schwerpunkt-Radar-Control-Display-%28wmd%29-89077/1380578555/",
+   "title": "Systemingenieur mit Schwerpunkt Radar Control Display (w/m/d)",
+   "location": "Ulm, DE, 89077",
+   "url": "https://jobs.hensoldt.net/job/Ulm-Systemingenieur-mit-Schwerpunkt-Radar-Control-Display-%28wmd%29-89077/1380578555/",
+   "posted": "2026-12-11",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-22T23:10:13+00:00"
+  },
+  {
+   "company": "Hensoldt",
+   "id": "https://jobs.hensoldt.net/job/Ulm-Qualit%C3%A4tsingenieur-%28wmd%29-89077/1371092355/",
+   "title": "Qualitätsingenieur (w/m/d)",
+   "location": "Ulm, DE, 89077",
+   "url": "https://jobs.hensoldt.net/job/Ulm-Qualit%C3%A4tsingenieur-%28wmd%29-89077/1371092355/",
+   "posted": "2026-11-07",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-22T23:10:13+00:00"
+  },
   {
    "company": "Dekra",
    "id": "11119-5033596191-S",
@@ -113055,5 +113088,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-22T22:38:34+00:00"
+ "updated": "2026-12-22T23:10:13+00:00"
 }
