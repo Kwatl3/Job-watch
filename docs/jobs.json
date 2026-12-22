@@ -1131,8 +1131,8 @@
   },
   "Quantum Systems": {
    "ok": true,
-   "count": 11,
-   "raw": 211
+   "count": 9,
+   "raw": 209
   },
   "Terma": {
    "ok": true,
@@ -3886,8 +3886,8 @@
   },
   "Airbus Defence and Space": {
    "ok": true,
-   "count": 56,
-   "raw": 112
+   "count": 57,
+   "raw": 113
   },
   "Dornier": {
    "ok": true,
@@ -3931,7 +3931,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
+   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
    "count": 6
   },
   "Cerebras": {
@@ -4777,7 +4777,7 @@
   "Sereact": {
    "ok": true,
    "count": 1,
-   "raw": 47
+   "raw": 48
   },
   "DeepL": {
    "ok": true,
@@ -5861,6 +5861,18 @@
   }
  },
  "jobs": [
+  {
+   "company": "Airbus Defence and Space",
+   "id": "16947-991540881-S",
+   "title": "Flight Control Law Design Engineer (d/f/m)",
+   "employer": "Airbus Defence and Space GmbH",
+   "location": "Manching, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-991540881-S",
+   "posted": "2026-12-22",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-22T08:37:21+00:00"
+  },
   {
    "company": "Isar Aerospace",
    "id": "5086315101",
@@ -88903,7 +88915,8 @@
    "posted": "2026-10-01",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-10-12T18:29:50+00:00"
+   "first_seen": "2026-10-12T18:29:50+00:00",
+   "closed_at": "2026-12-22T08:37:21+00:00"
   },
   {
    "company": "Quantum Systems",
@@ -88914,7 +88927,8 @@
    "posted": "2026-10-01",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-10-12T18:29:50+00:00"
+   "first_seen": "2026-10-12T18:29:50+00:00",
+   "closed_at": "2026-12-22T08:37:21+00:00"
   },
   {
    "company": "Quantum Systems",
@@ -110939,5 +110953,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-22T08:14:55+00:00"
+ "updated": "2026-12-22T08:37:21+00:00"
 }
