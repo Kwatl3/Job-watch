@@ -1132,7 +1132,7 @@
   "Quantum Systems": {
    "ok": true,
    "count": 9,
-   "raw": 212
+   "raw": 213
   },
   "Terma": {
    "ok": true,
@@ -1436,7 +1436,7 @@
   },
   "Akkodis": {
    "ok": true,
-   "count": 165,
+   "count": 163,
    "raw": 300
   },
   "ALB Fils Klinikum": {
@@ -2597,7 +2597,7 @@
   "Rud. Otto Meyer Technik": {
    "ok": true,
    "count": 23,
-   "raw": 95
+   "raw": 96
   },
   "Rutronik Elektronische Bauelemente": {
    "ok": true,
@@ -3817,7 +3817,7 @@
   "FFG Flensburger Fahrzeugbau": {
    "ok": true,
    "count": 16,
-   "raw": 42
+   "raw": 41
   },
   "ESG Elektroniksystem": {
    "ok": true,
@@ -3872,7 +3872,7 @@
   "The Exploration Company": {
    "ok": true,
    "count": 72,
-   "raw": 121
+   "raw": 120
   },
   "Autoflug": {
    "ok": true,
@@ -3886,8 +3886,8 @@
   },
   "Airbus Defence and Space": {
    "ok": true,
-   "count": 57,
-   "raw": 113
+   "count": 58,
+   "raw": 114
   },
   "Dornier": {
    "ok": true,
@@ -3931,7 +3931,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
+   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
    "count": 6
   },
   "Cerebras": {
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": true,
-   "count": 0,
-   "raw": 2
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "count": 0
   },
   "IONOS": {
    "ok": true,
@@ -4617,7 +4617,7 @@
   "Pure Storage": {
    "ok": true,
    "count": 3,
-   "raw": 465
+   "raw": 466
   },
   "EdgeConnex": {
    "ok": true,
@@ -4886,8 +4886,8 @@
   },
   "Databricks": {
    "ok": true,
-   "count": 3,
-   "raw": 726
+   "count": 2,
+   "raw": 725
   },
   "Anthropic": {
    "ok": true,
@@ -5861,6 +5861,42 @@
   }
  },
  "jobs": [
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-648600-7878-7203-S",
+   "title": "Senior Projektleiter TGA & HKLS (w/m/d) - Mannheim oder Rüsselsheim",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Rüsselsheim am Main, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-648600-7878-7203-S",
+   "posted": "2026-12-22",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-22T13:11:53+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-648599-7878-5595-S",
+   "title": "Projektleiter Kältetechnik (w/m/d) Berlin | Mannheim | Rüsselsheim",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Berlin, Berlin",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-648599-7878-5595-S",
+   "posted": "2026-12-22",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-22T13:11:53+00:00"
+  },
+  {
+   "company": "Airbus Defence and Space",
+   "id": "16947-991578752-S",
+   "title": "Electronic Warfare System Engineer (d/f/m)",
+   "employer": "Airbus Defence and Space GmbH",
+   "location": "Donauwörth, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-991578752-S",
+   "posted": "2026-12-22",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-22T13:11:53+00:00"
+  },
   {
    "company": "Vyoma",
    "id": "2947343",
@@ -14890,7 +14926,8 @@
    "posted": "2026-12-18",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-18T08:14:31+00:00"
+   "first_seen": "2026-12-18T08:14:31+00:00",
+   "closed_at": "2026-12-22T13:11:53+00:00"
   },
   {
    "company": "OHB (Bremen)",
@@ -17706,7 +17743,8 @@
    "posted": "2026-12-17",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-17T09:12:07+00:00"
+   "first_seen": "2026-12-17T09:12:07+00:00",
+   "closed_at": "2026-12-22T13:11:53+00:00"
   },
   {
    "company": "TKMS",
@@ -17742,7 +17780,8 @@
    "posted": "2026-12-17",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-17T08:15:04+00:00"
+   "first_seen": "2026-12-17T08:15:04+00:00",
+   "closed_at": "2026-12-22T13:11:53+00:00"
   },
   {
    "company": "Akkodis",
@@ -26966,7 +27005,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T09:17:39+00:00"
+   "first_seen": "2026-12-15T09:17:39+00:00",
+   "closed_at": "2026-12-22T13:11:53+00:00"
   },
   {
    "company": "Akkodis",
@@ -41783,7 +41823,8 @@
    "posted": "2026-12-21T04:04:06-05:00",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-12-07T16:09:14+00:00"
+   "first_seen": "2026-12-07T16:09:14+00:00",
+   "closed_at": "2026-12-22T13:11:53+00:00"
   },
   {
    "company": "Nebius",
@@ -82205,7 +82246,7 @@
   {
    "company": "Vincorion",
    "id": "20367-kf6kgsn8vx-S",
-   "title": "Industrial Engineer (all genders) | Lean Management, Industria...",
+   "title": "Industrial Engineer (uvGE) | Lean Management, Industrialisieru...",
    "location": "Wedel, Schleswig Holstein",
    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20367-kf6kgsn8vx-S",
    "posted": "2026-11-06",
@@ -88618,10 +88659,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892971002",
+   "id": "8892965002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Remote - Germany",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
+   "location": "Amsterdam, Netherlands",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
    "posted": "2026-12-21T03:47:42-05:00",
    "match": 2,
    "src": "site",
@@ -88629,10 +88670,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892965002",
+   "id": "8892971002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Amsterdam, Netherlands",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
+   "location": "Remote - Germany",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
    "posted": "2026-12-21T03:47:42-05:00",
    "match": 2,
    "src": "site",
@@ -112470,5 +112511,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-22T12:38:37+00:00"
+ "updated": "2026-12-22T13:11:53+00:00"
 }
