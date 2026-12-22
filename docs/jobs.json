@@ -3871,8 +3871,8 @@
   },
   "The Exploration Company": {
    "ok": true,
-   "count": 71,
-   "raw": 118
+   "count": 72,
+   "raw": 120
   },
   "Autoflug": {
    "ok": true,
@@ -3947,7 +3947,7 @@
   "CoreWeave": {
    "ok": true,
    "count": 0,
-   "raw": 336
+   "raw": 333
   },
   "Infineon Technologies": {
    "ok": true,
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
-   "count": 0
+   "ok": true,
+   "count": 0,
+   "raw": 2
   },
   "IONOS": {
    "ok": true,
@@ -4302,7 +4302,7 @@
   "Rocket Lab": {
    "ok": true,
    "count": 0,
-   "raw": 571
+   "raw": 575
   },
   "Lightmatter": {
    "ok": true,
@@ -4312,7 +4312,7 @@
   "Crusoe": {
    "ok": true,
    "count": 0,
-   "raw": 238
+   "raw": 237
   },
   "Etched": {
    "ok": true,
@@ -4612,12 +4612,12 @@
   "Runpod": {
    "ok": true,
    "count": 0,
-   "raw": 17
+   "raw": 16
   },
   "Pure Storage": {
    "ok": true,
    "count": 3,
-   "raw": 466
+   "raw": 465
   },
   "EdgeConnex": {
    "ok": true,
@@ -4787,7 +4787,7 @@
   "n8n": {
    "ok": true,
    "count": 2,
-   "raw": 75
+   "raw": 76
   },
   "Photoroom": {
    "ok": true,
@@ -4852,7 +4852,7 @@
   "OpenAI": {
    "ok": true,
    "count": 0,
-   "raw": 893
+   "raw": 892
   },
   "ClickHouse": {
    "ok": true,
@@ -4892,7 +4892,7 @@
   "Anthropic": {
    "ok": true,
    "count": 0,
-   "raw": 729
+   "raw": 730
   },
   "Vectara": {
    "ok": true,
@@ -4907,7 +4907,7 @@
   "Elastic": {
    "ok": true,
    "count": 0,
-   "raw": 317
+   "raw": 318
   },
   "Merantix": {
    "ok": true,
@@ -5861,6 +5861,17 @@
   }
  },
  "jobs": [
+  {
+   "company": "The Exploration Company",
+   "id": "9f301f24-71a1-462c-a999-343e2d73b674",
+   "title": "Launcher Propulsion Functional Engineer",
+   "location": "Munich, Germany",
+   "url": "https://jobs.ashbyhq.com/the-exploration-company/9f301f24-71a1-462c-a999-343e2d73b674",
+   "posted": "2026-12-22",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-22T18:13:23+00:00"
+  },
   {
    "company": "Bertrandt",
    "id": "12288-5033616757-S",
@@ -112295,5 +112306,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-22T17:36:32+00:00"
+ "updated": "2026-12-22T18:13:23+00:00"
 }
