@@ -1107,7 +1107,7 @@
   "Hensoldt": {
    "ok": true,
    "count": 232,
-   "raw": 574
+   "raw": 575
   },
   "TKMS": {
    "ok": true,
@@ -3756,8 +3756,8 @@
   },
   "Vincorion": {
    "ok": true,
-   "count": 13,
-   "raw": 27
+   "count": 12,
+   "raw": 26
   },
   "NVL Group": {
    "ok": true,
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
-   "count": 0
+   "ok": true,
+   "count": 0,
+   "raw": 2
   },
   "IONOS": {
    "ok": true,
@@ -4887,7 +4887,7 @@
   "Databricks": {
    "ok": true,
    "count": 3,
-   "raw": 730
+   "raw": 729
   },
   "Anthropic": {
    "ok": true,
@@ -4932,7 +4932,7 @@
   "Neura Robotics": {
    "ok": true,
    "count": 6,
-   "raw": 237
+   "raw": 236
   },
   "Agile Robots": {
    "ok": true,
@@ -5861,6 +5861,78 @@
   }
  },
  "jobs": [
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-646906-7878-2803-S",
+   "title": "Systemingenieur Funktionsentwicklung & MBSE (m/w/d",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Kassel, Hessen, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-646906-7878-2803-S",
+   "posted": "2026-12-23",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-23T13:11:36+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-648315-7878-6726-S",
+   "title": "Systemingenieur (m/w/d) - Systems Engineering / MBSE / Fahrzeugtechnik",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Kassel, Hessen, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-648315-7878-6726-S",
+   "posted": "2026-12-23",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-23T13:11:36+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-647120-7878-1256-S",
+   "title": "Konstrukteur Blech- & Schweißbaugruppen (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Kassel, Hessen, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647120-7878-1256-S",
+   "posted": "2026-12-23",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-23T13:11:36+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-644667-7878-7477-S",
+   "title": "Ingenieur (m/w/d) Arbeitsvorbereitung und Produktionsplanung",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Kassel, Hessen, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-644667-7878-7477-S",
+   "posted": "2026-12-23",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-23T13:11:36+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-648712-7878-9087-S",
+   "title": "Fertigungsingenieur (m/w/d) Luftfahrt",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Donauwörth, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-648712-7878-9087-S",
+   "posted": "2026-12-23",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-23T13:11:36+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-646898-7878-6770-S",
+   "title": "Cybersecurity Engineer (m/w/d) Vehicle Systems",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Kassel, Hessen, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-646898-7878-6770-S",
+   "posted": "2026-12-23",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-23T13:11:36+00:00"
+  },
   {
    "company": "BAM (Bundesanstalt für Materialforschung)",
    "id": "20354-1658389-3-S",
@@ -16419,7 +16491,8 @@
    "posted": "2026-12-18",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-18T13:10:52+00:00"
+   "first_seen": "2026-12-18T13:10:52+00:00",
+   "closed_at": "2026-12-23T13:11:36+00:00"
   },
   {
    "company": "Akkodis",
@@ -16443,7 +16516,8 @@
    "posted": "2026-12-18",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-18T13:10:52+00:00"
+   "first_seen": "2026-12-18T13:10:52+00:00",
+   "closed_at": "2026-12-23T13:11:36+00:00"
   },
   {
    "company": "Akkodis",
@@ -16480,7 +16554,8 @@
    "posted": "2026-12-18",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-18T13:10:52+00:00"
+   "first_seen": "2026-12-18T13:10:52+00:00",
+   "closed_at": "2026-12-23T13:11:36+00:00"
   },
   {
    "company": "Akkodis",
@@ -18131,7 +18206,8 @@
    "posted": "2026-12-18",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-18T11:10:36+00:00"
+   "first_seen": "2026-12-18T11:10:36+00:00",
+   "closed_at": "2026-12-23T13:11:36+00:00"
   },
   {
    "company": "Akkodis",
@@ -18156,7 +18232,8 @@
    "posted": "2026-12-18",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-18T11:10:36+00:00"
+   "first_seen": "2026-12-18T11:10:36+00:00",
+   "closed_at": "2026-12-23T13:11:36+00:00"
   },
   {
    "company": "Akkodis",
@@ -18423,7 +18500,8 @@
    "posted": "2026-12-18",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-18T10:12:57+00:00"
+   "first_seen": "2026-12-18T10:12:57+00:00",
+   "closed_at": "2026-12-23T13:11:36+00:00"
   },
   {
    "company": "Akkodis",
@@ -82859,7 +82937,8 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-09T11:16:24+00:00",
-   "employer": "VINCORION Advanced Systems GmbHWedel"
+   "employer": "VINCORION Advanced Systems GmbHWedel",
+   "closed_at": "2026-12-23T13:11:36+00:00"
   },
   {
    "company": "Mercedes",
@@ -89484,10 +89563,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892971002",
+   "id": "8892965002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Remote - Germany",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
+   "location": "Amsterdam, Netherlands",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
    "posted": "2026-12-21T03:47:42-05:00",
    "match": 2,
    "src": "site",
@@ -89495,10 +89574,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892965002",
+   "id": "8892971002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Amsterdam, Netherlands",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
+   "location": "Remote - Germany",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
    "posted": "2026-12-21T03:47:42-05:00",
    "match": 2,
    "src": "site",
@@ -112376,5 +112455,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-23T12:39:14+00:00"
+ "updated": "2026-12-23T13:11:36+00:00"
 }
