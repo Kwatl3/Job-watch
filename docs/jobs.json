@@ -1111,8 +1111,8 @@
   },
   "TKMS": {
    "ok": true,
-   "count": 119,
-   "raw": 248
+   "count": 131,
+   "raw": 275
   },
   "RENK": {
    "ok": true,
@@ -1122,7 +1122,7 @@
   "OHB": {
    "ok": true,
    "count": 147,
-   "raw": 283
+   "raw": 285
   },
   "Heckler & Koch": {
    "ok": true,
@@ -1132,7 +1132,7 @@
   "Quantum Systems": {
    "ok": true,
    "count": 9,
-   "raw": 214
+   "raw": 216
   },
   "Terma": {
    "ok": true,
@@ -3752,7 +3752,7 @@
   "Atlas Elektronik": {
    "ok": true,
    "count": 21,
-   "raw": 48
+   "raw": 49
   },
   "Vincorion": {
    "ok": true,
@@ -3842,7 +3842,7 @@
   "Helsing": {
    "ok": true,
    "count": 52,
-   "raw": 152
+   "raw": 151
   },
   "Stark Defence": {
    "ok": false,
@@ -3931,7 +3931,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
+   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
    "count": 6
   },
   "Cerebras": {
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
-   "count": 0
+   "ok": true,
+   "count": 0,
+   "raw": 2
   },
   "IONOS": {
    "ok": true,
@@ -4787,7 +4787,7 @@
   "n8n": {
    "ok": true,
    "count": 2,
-   "raw": 77
+   "raw": 76
   },
   "Photoroom": {
    "ok": true,
@@ -4867,7 +4867,7 @@
   "Celonis": {
    "ok": true,
    "count": 11,
-   "raw": 251
+   "raw": 250
   },
   "Dataiku": {
    "ok": true,
@@ -4932,7 +4932,7 @@
   "Neura Robotics": {
    "ok": true,
    "count": 6,
-   "raw": 220
+   "raw": 231
   },
   "Agile Robots": {
    "ok": true,
@@ -5672,12 +5672,12 @@
   "Airbus (Hamburg)": {
    "ok": true,
    "count": 19,
-   "raw": 38
+   "raw": 39
   },
   "Airbus (Bremen)": {
    "ok": true,
    "count": 2,
-   "raw": 9
+   "raw": 10
   },
   "Airbus (Stade/Buxtehude)": {
    "ok": true,
@@ -5861,6 +5861,150 @@
   }
  },
  "jobs": [
+  {
+   "company": "TKMS",
+   "id": "16604-980313-008-S",
+   "title": "Vorrichtungskonstrukteur (m/w/d)",
+   "employer": "TKMS Wismar GmbH",
+   "location": "Wismar, Mecklenburg, Mecklenburg Vorpommern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-980313-008-S",
+   "posted": "2026-12-23",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-23T09:12:39+00:00"
+  },
+  {
+   "company": "TKMS",
+   "id": "16604-980234-008-S",
+   "title": "Vermessungstechniker (m/w/d) Schiffbau / Schiffbauliche Vorfertigung / Druckkörperfertigung",
+   "employer": "TKMS Wismar GmbH",
+   "location": "Wismar, Mecklenburg, Mecklenburg Vorpommern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-980234-008-S",
+   "posted": "2026-12-23",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-23T09:12:39+00:00"
+  },
+  {
+   "company": "TKMS",
+   "id": "16604-980273-008-S",
+   "title": "Konstruktionsmechaniker Stahlbau Schiffbauliche Ausrüstung (m/w/d)",
+   "employer": "TKMS Wismar GmbH",
+   "location": "Wismar, Mecklenburg, Mecklenburg Vorpommern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-980273-008-S",
+   "posted": "2026-12-23",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-23T09:12:39+00:00"
+  },
+  {
+   "company": "TKMS",
+   "id": "16604-980276-008-S",
+   "title": "Konstruktionsmechaniker Schweißen Schiffbauliche Ausrüstung (m/w/d)",
+   "employer": "TKMS Wismar GmbH",
+   "location": "Wismar, Mecklenburg, Mecklenburg Vorpommern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-980276-008-S",
+   "posted": "2026-12-23",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-23T09:12:39+00:00"
+  },
+  {
+   "company": "TKMS",
+   "id": "16604-980267-008-S",
+   "title": "Konstruktionsmechaniker Schweißen (m/w/d)",
+   "employer": "TKMS Wismar GmbH",
+   "location": "Wismar, Mecklenburg, Mecklenburg Vorpommern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-980267-008-S",
+   "posted": "2026-12-23",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-23T09:12:39+00:00"
+  },
+  {
+   "company": "TKMS",
+   "id": "16604-980264-008-S",
+   "title": "Konstruktionsmechaniker Schiffbau (m/w/d)",
+   "employer": "TKMS Wismar GmbH",
+   "location": "Wismar, Mecklenburg, Mecklenburg Vorpommern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-980264-008-S",
+   "posted": "2026-12-23",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-23T09:12:39+00:00"
+  },
+  {
+   "company": "TKMS",
+   "id": "16604-979103-008-S",
+   "title": "Konfigurationsmanager (m/w/d)",
+   "employer": "TKMS GmbH",
+   "location": "Böhnhusen, Schleswig Holstein",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-979103-008-S",
+   "posted": "2026-12-23",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-23T09:12:39+00:00"
+  },
+  {
+   "company": "TKMS",
+   "id": "16604-979106-008-S",
+   "title": "Junior Projektleiter (m/w/d)",
+   "employer": "TKMS GmbH",
+   "location": "Böhnhusen, Schleswig Holstein",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-979106-008-S",
+   "posted": "2026-12-23",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-23T09:12:39+00:00"
+  },
+  {
+   "company": "TKMS",
+   "id": "16604-980270-008-S",
+   "title": "Betriebsingenieur Machine-based Shipbuilding (m/w/d)",
+   "employer": "TKMS Wismar GmbH",
+   "location": "Wismar, Mecklenburg, Mecklenburg Vorpommern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-980270-008-S",
+   "posted": "2026-12-23",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-23T09:12:39+00:00"
+  },
+  {
+   "company": "TKMS",
+   "id": "16604-980307-008-S",
+   "title": "Berechnungsingenieur Regelungstechnik (m/w/d)",
+   "employer": "TKMS GmbH",
+   "location": "Kiel, Schleswig Holstein",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-980307-008-S",
+   "posted": "2026-12-23",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-23T09:12:39+00:00"
+  },
+  {
+   "company": "TKMS",
+   "id": "16604-980280-008-S",
+   "title": "Berechnungsingenieur Hydrodynamik (m/w/d)",
+   "employer": "TKMS GmbH",
+   "location": "Kiel, Schleswig Holstein",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-980280-008-S",
+   "posted": "2026-12-23",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-23T09:12:39+00:00"
+  },
+  {
+   "company": "TKMS",
+   "id": "16604-980253-008-S",
+   "title": "1. Werker Rohrfertigung Schweißen (m/w/d)",
+   "employer": "TKMS Wismar GmbH",
+   "location": "Wismar, Mecklenburg, Mecklenburg Vorpommern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-980253-008-S",
+   "posted": "2026-12-23",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-23T09:12:39+00:00"
+  },
   {
    "company": "Dekra",
    "id": "11119-5033927039-S",
@@ -112697,5 +112841,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-23T08:37:06+00:00"
+ "updated": "2026-12-23T09:12:39+00:00"
 }
