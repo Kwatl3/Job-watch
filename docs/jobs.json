@@ -992,7 +992,7 @@
   "ESA": {
    "ok": true,
    "count": 29,
-   "raw": 44
+   "raw": 45
   },
   "EUMETSAT": {
    "ok": true,
@@ -1106,7 +1106,7 @@
   },
   "Hensoldt": {
    "ok": true,
-   "count": 232,
+   "count": 231,
    "raw": 571
   },
   "TKMS": {
@@ -1127,7 +1127,7 @@
   "Heckler & Koch": {
    "ok": true,
    "count": 20,
-   "raw": 56
+   "raw": 57
   },
   "Quantum Systems": {
    "ok": true,
@@ -1436,8 +1436,8 @@
   },
   "Akkodis": {
    "ok": true,
-   "count": 163,
-   "raw": 300
+   "count": 161,
+   "raw": 299
   },
   "ALB Fils Klinikum": {
    "ok": true,
@@ -3842,7 +3842,7 @@
   "Helsing": {
    "ok": true,
    "count": 52,
-   "raw": 151
+   "raw": 152
   },
   "Stark Defence": {
    "ok": false,
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
-   "count": 0
+   "ok": true,
+   "count": 0,
+   "raw": 2
   },
   "IONOS": {
    "ok": true,
@@ -4526,8 +4526,8 @@
   },
   "Reflex Aerospace": {
    "ok": true,
-   "count": 14,
-   "raw": 21
+   "count": 15,
+   "raw": 22
   },
   "Polaris Raumflugzeuge": {
    "ok": true,
@@ -4867,7 +4867,7 @@
   "Celonis": {
    "ok": true,
    "count": 11,
-   "raw": 250
+   "raw": 248
   },
   "Dataiku": {
    "ok": true,
@@ -4907,7 +4907,7 @@
   "Elastic": {
    "ok": true,
    "count": 0,
-   "raw": 318
+   "raw": 319
   },
   "Merantix": {
    "ok": true,
@@ -5861,6 +5861,17 @@
   }
  },
  "jobs": [
+  {
+   "company": "Reflex Aerospace",
+   "id": "2649451",
+   "title": "Systems Integration Engineer - Ottobrunn (all genders)",
+   "location": "Ottobrunn",
+   "url": "https://reflex-aerospace-gmbh.jobs.personio.de/job/2649451",
+   "posted": "2026-05-27",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-23T12:16:15+00:00"
+  },
   {
    "company": "Isar Aerospace",
    "id": "5087893101",
@@ -17732,7 +17743,8 @@
    "posted": "2026-12-18",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-18T10:12:57+00:00"
+   "first_seen": "2026-12-18T10:12:57+00:00",
+   "closed_at": "2026-12-23T12:16:15+00:00"
   },
   {
    "company": "Akkodis",
@@ -17992,7 +18004,8 @@
    "posted": "2026-12-18",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-18T10:12:57+00:00"
+   "first_seen": "2026-12-18T10:12:57+00:00",
+   "closed_at": "2026-12-23T12:16:15+00:00"
   },
   {
    "company": "Hensoldt",
@@ -63565,7 +63578,8 @@
    "posted": "2026-12-16",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-11-25T05:21:32+00:00"
+   "first_seen": "2026-11-25T05:21:32+00:00",
+   "closed_at": "2026-12-23T12:16:15+00:00"
   },
   {
    "company": "Jenoptik",
@@ -98438,6 +98452,17 @@
   },
   {
    "company": "Isar Aerospace",
+   "id": "4974349101",
+   "title": "Senior DevX Engineer (f/m/d)",
+   "location": "Parsdorf, Bavaria, Germany",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4974349101",
+   "posted": "2026-12-23T06:57:32-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
+   "company": "Isar Aerospace",
    "id": "4982831101",
    "title": "Propulsion Design Engineer, Propulsion - Engine Integration (w/m/f)",
    "location": "Parsdorf, Bavaria, Germany",
@@ -99898,17 +99923,6 @@
    "title": "Senior Engine Cycle Engineer (m/f/d)",
    "location": "Parsdorf, Bavaria, Germany",
    "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4974624101",
-   "posted": "2026-11-03T06:32:40-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
-   "company": "Isar Aerospace",
-   "id": "4974349101",
-   "title": "Senior DevX Engineer (f/m/d)",
-   "location": "Parsdorf, Bavaria, Germany",
-   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4974349101",
    "posted": "2026-11-03T06:32:40-05:00",
    "match": 1,
    "src": "site",
@@ -112935,5 +112949,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-23T11:36:37+00:00"
+ "updated": "2026-12-23T12:16:15+00:00"
 }
