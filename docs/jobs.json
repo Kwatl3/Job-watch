@@ -1106,8 +1106,8 @@
   },
   "Hensoldt": {
    "ok": true,
-   "count": 232,
-   "raw": 575
+   "count": 231,
+   "raw": 573
   },
   "TKMS": {
    "ok": true,
@@ -1121,7 +1121,7 @@
   },
   "OHB": {
    "ok": true,
-   "count": 147,
+   "count": 148,
    "raw": 285
   },
   "Heckler & Koch": {
@@ -1436,7 +1436,7 @@
   },
   "Akkodis": {
    "ok": true,
-   "count": 161,
+   "count": 159,
    "raw": 300
   },
   "ALB Fils Klinikum": {
@@ -3862,7 +3862,7 @@
   "Isar Aerospace": {
    "ok": true,
    "count": 77,
-   "raw": 178
+   "raw": 179
   },
   "Rocket Factory Augsburg": {
    "ok": true,
@@ -3872,7 +3872,7 @@
   "The Exploration Company": {
    "ok": true,
    "count": 73,
-   "raw": 120
+   "raw": 119
   },
   "Autoflug": {
    "ok": true,
@@ -3931,7 +3931,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
+   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
    "count": 6
   },
   "Cerebras": {
@@ -3947,7 +3947,7 @@
   "CoreWeave": {
    "ok": true,
    "count": 0,
-   "raw": 335
+   "raw": 334
   },
   "Infineon Technologies": {
    "ok": true,
@@ -4852,7 +4852,7 @@
   "OpenAI": {
    "ok": true,
    "count": 0,
-   "raw": 890
+   "raw": 891
   },
   "ClickHouse": {
    "ok": true,
@@ -4867,7 +4867,7 @@
   "Celonis": {
    "ok": true,
    "count": 11,
-   "raw": 248
+   "raw": 249
   },
   "Dataiku": {
    "ok": true,
@@ -5861,6 +5861,77 @@
   }
  },
  "jobs": [
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-644040-7878-2064-S",
+   "title": "Technischer Konfigurationsmanager (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Kassel, Hessen, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-644040-7878-2064-S",
+   "posted": "2026-12-23",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-23T14:11:39+00:00"
+  },
+  {
+   "company": "OHB",
+   "id": "9260",
+   "title": "Systemingenieur:in (m/w/d) IVVQ für Satellitenkommunikationssysteme",
+   "location": "Bremen, DE",
+   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9260?c=career-ohb",
+   "posted": "2026-12-23",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-23T14:11:39+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-645531-7878-2454-S",
+   "title": "Systemingenieur (m/w/d) E/E-Architektur & Fahrzeugnetzwerke",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Kassel, Hessen, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-645531-7878-2454-S",
+   "posted": "2026-12-23",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-23T14:11:39+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-644036-7878-6002-S",
+   "title": "Systemingenieur (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Kassel, Hessen, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-644036-7878-6002-S",
+   "posted": "2026-12-23",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-23T14:11:39+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-645818-7878-6935-S",
+   "title": "Industriemechatroniker (m/w/d) Instandhaltung",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Altenburg, Thüringen, Thueringen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-645818-7878-6935-S",
+   "posted": "2026-12-23",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-23T14:11:39+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-646901-7878-5392-S",
+   "title": "Fertigungssteuerer (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Kassel, Hessen, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-646901-7878-5392-S",
+   "posted": "2026-12-23",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-23T14:11:39+00:00"
+  },
   {
    "company": "Isar Aerospace",
    "id": "5088028101",
@@ -18611,7 +18682,8 @@
    "posted": "2026-12-18",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-18T10:12:57+00:00"
+   "first_seen": "2026-12-18T10:12:57+00:00",
+   "closed_at": "2026-12-23T14:11:39+00:00"
   },
   {
    "company": "Akkodis",
@@ -18636,7 +18708,8 @@
    "posted": "2026-12-18",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-18T10:12:57+00:00"
+   "first_seen": "2026-12-18T10:12:57+00:00",
+   "closed_at": "2026-12-23T14:11:39+00:00"
   },
   {
    "company": "Akkodis",
@@ -18827,7 +18900,8 @@
    "posted": "2026-12-18",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-18T08:14:31+00:00"
+   "first_seen": "2026-12-18T08:14:31+00:00",
+   "closed_at": "2026-12-23T14:11:39+00:00"
   },
   {
    "company": "Lürssen",
@@ -18851,7 +18925,8 @@
    "posted": "2026-12-18",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-18T08:14:31+00:00"
+   "first_seen": "2026-12-18T08:14:31+00:00",
+   "closed_at": "2026-12-23T14:11:39+00:00"
   },
   {
    "company": "Akkodis",
@@ -21377,7 +21452,8 @@
    "posted": "2026-12-17",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-17T12:14:32+00:00"
+   "first_seen": "2026-12-17T12:14:32+00:00",
+   "closed_at": "2026-12-23T14:11:39+00:00"
   },
   {
    "company": "Lufthansa Technik",
@@ -21424,7 +21500,8 @@
    "posted": "2026-12-17",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-17T11:10:40+00:00"
+   "first_seen": "2026-12-17T11:10:40+00:00",
+   "closed_at": "2026-12-23T14:11:39+00:00"
   },
   {
    "company": "Akkodis",
@@ -21518,7 +21595,8 @@
    "posted": "2026-12-17",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-17T10:10:59+00:00"
+   "first_seen": "2026-12-17T10:10:59+00:00",
+   "closed_at": "2026-12-23T14:11:39+00:00"
   },
   {
    "company": "Hensoldt",
@@ -66079,7 +66157,8 @@
    "posted": "2026-12-12",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-11-22T19:38:54+00:00"
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "closed_at": "2026-12-23T14:11:39+00:00"
   },
   {
    "company": "Hensoldt",
@@ -89586,10 +89665,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892965002",
+   "id": "8892971002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Amsterdam, Netherlands",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
+   "location": "Remote - Germany",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
    "posted": "2026-12-21T03:47:42-05:00",
    "match": 2,
    "src": "site",
@@ -89597,10 +89676,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892971002",
+   "id": "8892965002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Remote - Germany",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
+   "location": "Amsterdam, Netherlands",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
    "posted": "2026-12-21T03:47:42-05:00",
    "match": 2,
    "src": "site",
@@ -112478,5 +112557,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-23T13:36:43+00:00"
+ "updated": "2026-12-23T14:11:39+00:00"
 }
