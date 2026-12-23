@@ -992,7 +992,7 @@
   "ESA": {
    "ok": true,
    "count": 29,
-   "raw": 45
+   "raw": 46
   },
   "EUMETSAT": {
    "ok": true,
@@ -3656,8 +3656,8 @@
   },
   "Northrop Grumman": {
    "ok": true,
-   "count": 19,
-   "raw": 40
+   "count": 20,
+   "raw": 41
   },
   "Lockheed Martin": {
    "ok": true,
@@ -3861,8 +3861,8 @@
   },
   "Isar Aerospace": {
    "ok": true,
-   "count": 76,
-   "raw": 175
+   "count": 77,
+   "raw": 178
   },
   "Rocket Factory Augsburg": {
    "ok": true,
@@ -3931,7 +3931,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
    "count": 6
   },
   "Cerebras": {
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": true,
-   "count": 0,
-   "raw": 2
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "count": 0
   },
   "IONOS": {
    "ok": true,
@@ -4302,7 +4302,7 @@
   "Rocket Lab": {
    "ok": true,
    "count": 0,
-   "raw": 587
+   "raw": 588
   },
   "Lightmatter": {
    "ok": true,
@@ -4877,7 +4877,7 @@
   "Graphcore": {
    "ok": true,
    "count": 0,
-   "raw": 135
+   "raw": 134
   },
   "Scale AI": {
    "ok": true,
@@ -5861,6 +5861,29 @@
   }
  },
  "jobs": [
+  {
+   "company": "Isar Aerospace",
+   "id": "5088028101",
+   "title": "Product Designer (f/m/d)",
+   "location": "Parsdorf, Bavaria, Germany",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5088028101",
+   "posted": "2026-12-23T08:23:58-05:00",
+   "match": 2,
+   "src": "site",
+   "first_seen": "2026-12-23T13:36:43+00:00"
+  },
+  {
+   "company": "Northrop Grumman",
+   "id": "10001-1004202583-S",
+   "title": "Techniker (m/w/d) für Instandhaltung von Produktionsanlagen  Ref.-Nr.: 2026-0703",
+   "employer": "Northrop Grumman LITEF GmbH",
+   "location": "Freiburg im Breisgau, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004202583-S",
+   "posted": "2026-12-23",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-23T13:36:43+00:00"
+  },
   {
    "company": "Akkodis",
    "id": "12634-BB-646906-7878-2803-S",
@@ -112455,5 +112478,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-23T13:11:36+00:00"
+ "updated": "2026-12-23T13:36:43+00:00"
 }
