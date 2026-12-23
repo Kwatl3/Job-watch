@@ -985,14 +985,14 @@
    "raw": 92
   },
   "Thales (Workday, Germany)": {
-   "ok": true,
-   "count": 37,
-   "raw": 135
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='thales.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/thales/Careers/jobs (Caused by ResponseError('too many 429 error responses'))",
+   "count": 37
   },
   "ESA": {
-   "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.esa.int', port=443): Max retries exceeded with url: /search/?q=&startrow=0&sortColumn=referencedate&sortDirection=desc (Caused by ConnectTimeoutError(<HT",
-   "count": 28
+   "ok": true,
+   "count": 28,
+   "raw": 40
   },
   "EUMETSAT": {
    "ok": true,
@@ -3931,7 +3931,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
+   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
    "count": 6
   },
   "Cerebras": {
@@ -4287,12 +4287,12 @@
   "Tenstorrent": {
    "ok": true,
    "count": 3,
-   "raw": 139
+   "raw": 140
   },
   "Nebius": {
    "ok": true,
    "count": 15,
-   "raw": 315
+   "raw": 314
   },
   "Together AI": {
    "ok": true,
@@ -4312,7 +4312,7 @@
   "Crusoe": {
    "ok": true,
    "count": 0,
-   "raw": 237
+   "raw": 238
   },
   "Etched": {
    "ok": true,
@@ -4887,7 +4887,7 @@
   "Databricks": {
    "ok": true,
    "count": 3,
-   "raw": 729
+   "raw": 728
   },
   "Anthropic": {
    "ok": true,
@@ -111543,5 +111543,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-23T00:49:17+00:00"
+ "updated": "2026-12-23T01:12:43+00:00"
 }
