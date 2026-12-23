@@ -1102,12 +1102,12 @@
   "Rohde & Schwarz": {
    "ok": true,
    "count": 54,
-   "raw": 121
+   "raw": 120
   },
   "Hensoldt": {
    "ok": true,
-   "count": 233,
-   "raw": 572
+   "count": 232,
+   "raw": 571
   },
   "TKMS": {
    "ok": true,
@@ -3861,8 +3861,8 @@
   },
   "Isar Aerospace": {
    "ok": true,
-   "count": 75,
-   "raw": 174
+   "count": 76,
+   "raw": 175
   },
   "Rocket Factory Augsburg": {
    "ok": true,
@@ -3871,8 +3871,8 @@
   },
   "The Exploration Company": {
    "ok": true,
-   "count": 72,
-   "raw": 119
+   "count": 73,
+   "raw": 120
   },
   "Autoflug": {
    "ok": true,
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": true,
-   "count": 0,
-   "raw": 2
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "count": 0
   },
   "IONOS": {
    "ok": true,
@@ -5861,6 +5861,28 @@
   }
  },
  "jobs": [
+  {
+   "company": "Isar Aerospace",
+   "id": "5087893101",
+   "title": "AI Solutions Engineer, Business Automation (f/m/d)",
+   "location": "Parsdorf, Bavaria, Germany",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5087893101",
+   "posted": "2026-12-23T06:18:38-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-23T11:36:37+00:00"
+  },
+  {
+   "company": "The Exploration Company",
+   "id": "ba62b964-e183-4c3d-884c-047951f90c4f",
+   "title": "In-Orbit Services Mechanical Architect [ISOS Host]",
+   "location": "Munich, Germany",
+   "url": "https://jobs.ashbyhq.com/the-exploration-company/ba62b964-e183-4c3d-884c-047951f90c4f",
+   "posted": "2026-12-23",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-23T11:36:37+00:00"
+  },
   {
    "company": "Akkodis",
    "id": "12634-BB-647123-7878-2336-S",
@@ -62461,7 +62483,8 @@
    "posted": "2026-12-17",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-11-26T00:12:10+00:00"
+   "first_seen": "2026-11-26T00:12:10+00:00",
+   "closed_at": "2026-12-23T11:36:37+00:00"
   },
   {
    "company": "Hensoldt (Ulm/Oberkochen)",
@@ -89892,10 +89915,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892971002",
+   "id": "8892965002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Remote - Germany",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
+   "location": "Amsterdam, Netherlands",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
    "posted": "2026-12-21T03:47:42-05:00",
    "match": 2,
    "src": "site",
@@ -89903,10 +89926,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892965002",
+   "id": "8892971002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Amsterdam, Netherlands",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
+   "location": "Remote - Germany",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
    "posted": "2026-12-21T03:47:42-05:00",
    "match": 2,
    "src": "site",
@@ -103276,20 +103299,6 @@
    "employer": "FFG Flensburger Fahrzeugbau GmbH"
   },
   {
-   "company": "Jenoptik",
-   "id": "16012-44294939-76-S",
-   "title": "Feinoptiker*in (w/m/d) Rundoptik Anfertigung",
-   "location": "Jena, Thueringen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16012-44294939-76-S",
-   "posted": "2026-07-07",
-   "match": 1,
-   "first_seen": "2026-10-08T15:38:14+00:00",
-   "seed": true,
-   "src": "agency",
-   "employer": "Jenoptik AG",
-   "closed_at": "2026-12-09T11:35:52+00:00"
-  },
-  {
    "company": "Lürssen",
    "id": "10000-1207012376-S",
    "title": "Konstruktionsmechaniker - Schiffbau / Schiffbauer (m/w/d)",
@@ -112926,5 +112935,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-23T11:10:43+00:00"
+ "updated": "2026-12-23T11:36:37+00:00"
 }
