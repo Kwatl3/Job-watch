@@ -1011,8 +1011,8 @@
   },
   "KNDS": {
    "ok": true,
-   "count": 55,
-   "raw": 144
+   "count": 54,
+   "raw": 141
   },
   "John Cockerill": {
    "ok": true,
@@ -1132,7 +1132,7 @@
   "Quantum Systems": {
    "ok": true,
    "count": 8,
-   "raw": 215
+   "raw": 216
   },
   "Terma": {
    "ok": true,
@@ -1436,7 +1436,7 @@
   },
   "Akkodis": {
    "ok": true,
-   "count": 162,
+   "count": 163,
    "raw": 300
   },
   "ALB Fils Klinikum": {
@@ -3862,7 +3862,7 @@
   "Isar Aerospace": {
    "ok": true,
    "count": 75,
-   "raw": 172
+   "raw": 174
   },
   "Rocket Factory Augsburg": {
    "ok": true,
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
-   "count": 0
+   "ok": true,
+   "count": 0,
+   "raw": 2
   },
   "IONOS": {
    "ok": true,
@@ -4292,7 +4292,7 @@
   "Nebius": {
    "ok": true,
    "count": 15,
-   "raw": 312
+   "raw": 309
   },
   "Together AI": {
    "ok": true,
@@ -4526,8 +4526,8 @@
   },
   "Reflex Aerospace": {
    "ok": true,
-   "count": 13,
-   "raw": 20
+   "count": 14,
+   "raw": 21
   },
   "Polaris Raumflugzeuge": {
    "ok": true,
@@ -4617,7 +4617,7 @@
   "Pure Storage": {
    "ok": true,
    "count": 3,
-   "raw": 462
+   "raw": 461
   },
   "EdgeConnex": {
    "ok": true,
@@ -5861,6 +5861,41 @@
   }
  },
  "jobs": [
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-647123-7878-2336-S",
+   "title": "Schichtleiter Lebensmittelproduktion (m/w/d)",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Zwenkau, Sachsen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647123-7878-2336-S",
+   "posted": "2026-12-23",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-23T11:10:43+00:00"
+  },
+  {
+   "company": "Reflex Aerospace",
+   "id": "2949080",
+   "title": "Hardware Development Engineer - Payload Data Handling (all genders)",
+   "location": "München",
+   "url": "https://reflex-aerospace-gmbh.jobs.personio.de/job/2949080",
+   "posted": "2026-12-23",
+   "match": 2,
+   "src": "site",
+   "first_seen": "2026-12-23T11:10:43+00:00"
+  },
+  {
+   "company": "Akkodis",
+   "id": "12634-BB-647013-7878-3411-S",
+   "title": "Applikationsingenieur",
+   "employer": "Akkodis Germany Tech Experts GmbH",
+   "location": "Leipzig, Sachsen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647013-7878-3411-S",
+   "posted": "2026-12-23",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-23T11:10:43+00:00"
+  },
   {
    "company": "The Exploration Company",
    "id": "d8e0e6ce-c00b-48ce-963d-ab98ef9e510e",
@@ -17848,7 +17883,8 @@
    "posted": "2026-12-18",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-18T10:12:57+00:00"
+   "first_seen": "2026-12-18T10:12:57+00:00",
+   "closed_at": "2026-12-23T11:10:43+00:00"
   },
   {
    "company": "Akkodis",
@@ -49103,7 +49139,7 @@
   {
    "company": "Reflex Aerospace",
    "id": "2818699",
-   "title": "Hardware Development Engineer - Data Handling System (all genders)",
+   "title": "Hardware Development Engineer - Data Handling System, OCB (all genders)",
    "location": "München",
    "url": "https://reflex-aerospace-gmbh.jobs.personio.de/job/2818699",
    "posted": "2026-09-29",
@@ -94799,7 +94835,8 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-10-09T16:41:09+00:00",
-   "employer": "KNDS Deutschland GmbH & Co. KG"
+   "employer": "KNDS Deutschland GmbH & Co. KG",
+   "closed_at": "2026-12-23T11:10:43+00:00"
   },
   {
    "company": "KNDS",
@@ -112889,5 +112926,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-23T10:36:30+00:00"
+ "updated": "2026-12-23T11:10:43+00:00"
 }
