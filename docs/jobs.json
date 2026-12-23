@@ -3931,7 +3931,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
+   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
    "count": 6
   },
   "Cerebras": {
@@ -4312,7 +4312,7 @@
   "Crusoe": {
    "ok": true,
    "count": 0,
-   "raw": 238
+   "raw": 240
   },
   "Etched": {
    "ok": true,
@@ -62470,19 +62470,6 @@
   },
   {
    "company": "Bertrandt",
-   "id": "12288-5010795867-S",
-   "title": "Prozessingenieur Kunststofftechnik (m/w/d)",
-   "employer": "Bertrandt AG",
-   "location": "Nagold, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5010795867-S",
-   "posted": "2026-11-25",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-11-25T15:58:31+00:00",
-   "closed_at": "2026-12-09T02:53:42+00:00"
-  },
-  {
-   "company": "Bertrandt",
    "id": "12288-5010826033-S",
    "title": "Produktionsmitarbeiter (m/w/d) Montage",
    "employer": "Bertrandt AG",
@@ -62519,32 +62506,6 @@
    "src": "agency",
    "first_seen": "2026-11-25T15:58:31+00:00",
    "closed_at": "2026-12-10T06:24:25+00:00"
-  },
-  {
-   "company": "Bertrandt",
-   "id": "12288-5010795638-S",
-   "title": "Process Engineer (m/w/d) Mikrooptik",
-   "employer": "Bertrandt AG",
-   "location": "Berlin, Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5010795638-S",
-   "posted": "2026-11-25",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-11-25T15:58:31+00:00",
-   "closed_at": "2026-12-09T02:53:42+00:00"
-  },
-  {
-   "company": "Bertrandt",
-   "id": "12288-5010811083-S",
-   "title": "Process Engineer (m/w/d) Automatisierungstechnik",
-   "employer": "Bertrandt AG",
-   "location": "Berlin, Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5010811083-S",
-   "posted": "2026-11-25",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-11-25T15:58:31+00:00",
-   "closed_at": "2026-12-09T02:53:42+00:00"
   },
   {
    "company": "Bertrandt",
@@ -62987,32 +62948,6 @@
    "src": "site",
    "first_seen": "2026-11-25T05:21:32+00:00",
    "closed_at": "2026-12-11T12:15:52+00:00"
-  },
-  {
-   "company": "Bertrandt",
-   "id": "12288-5010529162-S",
-   "title": "Technischer Produktdesigner TGA / Rohrleitungsplanung (m/w/d)",
-   "employer": "Bertrandt AG",
-   "location": "Dresden, Sachsen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5010529162-S",
-   "posted": "2026-11-24",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-11-24T22:43:07+00:00",
-   "closed_at": "2026-12-09T02:53:42+00:00"
-  },
-  {
-   "company": "Bertrandt",
-   "id": "12288-5010541472-S",
-   "title": "Senior Engineer HiL-Testsysteme und Validierung (m/w/d)",
-   "employer": "Bertrandt AG",
-   "location": "Neuenstein, Württemberg, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5010541472-S",
-   "posted": "2026-11-24",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-24T22:43:07+00:00",
-   "closed_at": "2026-12-09T02:53:42+00:00"
   },
   {
    "company": "Airbus Defence and Space",
@@ -71870,20 +71805,6 @@
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00",
    "seed": true
-  },
-  {
-   "company": "OHB (Bremen)",
-   "id": "18777-969616567-S",
-   "title": "Project Manager Science, Exploration and Space Safety (m/f/d)",
-   "employer": "OHB-System AG",
-   "location": "Bremen, Bremen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18777-969616567-S",
-   "posted": "2026-09-09",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true,
-   "closed_at": "2026-12-09T02:53:42+00:00"
   },
   {
    "company": "Voith",
@@ -94758,18 +94679,6 @@
   },
   {
    "company": "OHB",
-   "id": "8846",
-   "title": "(Senior)  Mechanik Produktingenieur:in MGSE (m/w/d)",
-   "location": "Bremen, DE",
-   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8846?c=career-ohb",
-   "posted": "2026-10-08",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T13:07:35+00:00",
-   "closed_at": "2026-12-09T02:53:42+00:00"
-  },
-  {
-   "company": "OHB",
    "id": "8598",
    "title": "Project Chief Engineer (m/f/d)",
    "location": "Bremen, DE, Mainz",
@@ -112352,5 +112261,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-23T02:36:41+00:00"
+ "updated": "2026-12-23T03:14:01+00:00"
 }
