@@ -1092,7 +1092,7 @@
   "MTU Aero Engines": {
    "ok": true,
    "count": 2,
-   "raw": 70
+   "raw": 69
   },
   "Diehl": {
    "ok": false,
@@ -1436,8 +1436,8 @@
   },
   "Akkodis": {
    "ok": true,
-   "count": 158,
-   "raw": 299
+   "count": 159,
+   "raw": 300
   },
   "ALB Fils Klinikum": {
    "ok": true,
@@ -1531,7 +1531,7 @@
   },
   "Bertrandt": {
    "ok": true,
-   "count": 146,
+   "count": 148,
    "raw": 300
   },
   "Beurer": {
@@ -3626,7 +3626,7 @@
   },
   "Liebherr-Aerospace": {
    "ok": true,
-   "count": 45,
+   "count": 46,
    "raw": 91
   },
   "Collins Aerospace": {
@@ -3931,7 +3931,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
+   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
    "count": 6
   },
   "Cerebras": {
@@ -4292,7 +4292,7 @@
   "Nebius": {
    "ok": true,
    "count": 15,
-   "raw": 315
+   "raw": 316
   },
   "Together AI": {
    "ok": true,
@@ -4302,7 +4302,7 @@
   "Rocket Lab": {
    "ok": true,
    "count": 0,
-   "raw": 586
+   "raw": 588
   },
   "Lightmatter": {
    "ok": true,
@@ -4847,7 +4847,7 @@
   "Wayve": {
    "ok": true,
    "count": 0,
-   "raw": 134
+   "raw": 135
   },
   "OpenAI": {
    "ok": true,
@@ -4887,7 +4887,7 @@
   "Databricks": {
    "ok": true,
    "count": 3,
-   "raw": 728
+   "raw": 727
   },
   "Anthropic": {
    "ok": true,
@@ -5861,6 +5861,66 @@
   }
  },
  "jobs": [
+  {
+   "company": "Liebherr-Aerospace",
+   "id": "12288-5034054188-S",
+   "title": "Product Cost Analyst im Bereich Cost Engineering (m/w/d)",
+   "employer": "Liebherr-Aerospace Lindenberg GmbH",
+   "location": "Lindenberg im Allgäu, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5034054188-S",
+   "posted": "2026-12-23",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-23T17:10:46+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5034065965-S",
+   "title": "Patentingenieur (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "Amberg, Oberpfalz, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5034065965-S",
+   "posted": "2026-12-23",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-23T17:10:46+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5034064194-S",
+   "title": "Mechatroniker (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "Leipzig, Sachsen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5034064194-S",
+   "posted": "2026-12-23",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-23T17:10:46+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5034048178-S",
+   "title": "Mechaniker / Mechatroniker (m/w/d) für die Montage",
+   "employer": "Bertrandt AG",
+   "location": "Neuenstadt am Kocher, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5034048178-S",
+   "posted": "2026-12-23",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-23T17:10:46+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5034045582-S",
+   "title": "Elektrotechniker/-ingenieur Betriebstechnik (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "Wetter (Ruhr), Nordrhein Westfalen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5034045582-S",
+   "posted": "2026-12-23",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-23T17:10:46+00:00"
+  },
   {
    "company": "Isar Aerospace",
    "id": "5088191101",
@@ -20477,7 +20537,8 @@
    "posted": "2026-12-17",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-17T17:09:59+00:00"
+   "first_seen": "2026-12-17T17:09:59+00:00",
+   "closed_at": "2026-12-23T17:10:46+00:00"
   },
   {
    "company": "Bertrandt",
@@ -20489,7 +20550,8 @@
    "posted": "2026-12-17",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-17T17:09:59+00:00"
+   "first_seen": "2026-12-17T17:09:59+00:00",
+   "closed_at": "2026-12-23T17:10:46+00:00"
   },
   {
    "company": "Bertrandt",
@@ -20562,7 +20624,8 @@
    "posted": "2026-12-17",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-17T17:09:59+00:00"
+   "first_seen": "2026-12-17T17:09:59+00:00",
+   "closed_at": "2026-12-23T17:10:46+00:00"
   },
   {
    "company": "Bertrandt",
@@ -20598,7 +20661,8 @@
    "posted": "2026-12-17",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-17T17:09:59+00:00"
+   "first_seen": "2026-12-17T17:09:59+00:00",
+   "closed_at": "2026-12-23T17:10:46+00:00"
   },
   {
    "company": "Bertrandt",
@@ -20622,7 +20686,8 @@
    "posted": "2026-12-17",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-17T17:09:59+00:00"
+   "first_seen": "2026-12-17T17:09:59+00:00",
+   "closed_at": "2026-12-23T17:10:46+00:00"
   },
   {
    "company": "Akkodis",
@@ -22074,7 +22139,8 @@
    "posted": "2026-12-17",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-17T06:18:59+00:00"
+   "first_seen": "2026-12-17T06:18:59+00:00",
+   "closed_at": "2026-12-23T17:10:46+00:00"
   },
   {
    "company": "Bertrandt",
@@ -24689,7 +24755,8 @@
    "posted": "2026-12-16",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-16T06:18:31+00:00"
+   "first_seen": "2026-12-16T06:18:31+00:00",
+   "closed_at": "2026-12-23T17:10:46+00:00"
   },
   {
    "company": "Bertrandt",
@@ -26769,7 +26836,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T15:14:57+00:00"
+   "first_seen": "2026-12-15T15:14:57+00:00",
+   "closed_at": "2026-12-23T17:10:46+00:00"
   },
   {
    "company": "Bertrandt",
@@ -26942,7 +27010,8 @@
    "posted": "2026-12-15",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-15T15:14:57+00:00"
+   "first_seen": "2026-12-15T15:14:57+00:00",
+   "closed_at": "2026-12-23T17:10:46+00:00"
   },
   {
    "company": "Liebherr-Aerospace",
@@ -27254,7 +27323,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T15:14:57+00:00"
+   "first_seen": "2026-12-15T15:14:57+00:00",
+   "closed_at": "2026-12-23T17:10:46+00:00"
   },
   {
    "company": "Bertrandt",
@@ -27499,7 +27569,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00",
+   "closed_at": "2026-12-23T17:10:46+00:00"
   },
   {
    "company": "Bertrandt",
@@ -27573,8 +27644,7 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-23T06:19:36+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Airbus Defence and Space",
@@ -27622,8 +27692,7 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-22T06:19:58+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Bertrandt",
@@ -27647,8 +27716,7 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-22T06:19:58+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Bertrandt",
@@ -27684,8 +27752,7 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-23T06:19:36+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Bertrandt",
@@ -27772,7 +27839,8 @@
    "posted": "2026-12-15",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00",
+   "closed_at": "2026-12-23T17:10:46+00:00"
   },
   {
    "company": "Bertrandt",
@@ -27809,8 +27877,7 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-22T06:19:58+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Bertrandt",
@@ -27834,8 +27901,7 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-22T06:19:58+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Bertrandt",
@@ -27908,7 +27974,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00",
+   "closed_at": "2026-12-23T17:10:46+00:00"
   },
   {
    "company": "Bertrandt",
@@ -27920,8 +27987,7 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-22T06:19:58+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Bertrandt",
@@ -27957,8 +28023,7 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-23T06:19:36+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Bertrandt",
@@ -27982,8 +28047,7 @@
    "posted": "2026-12-15",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-22T06:19:58+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Bertrandt",
@@ -28020,7 +28084,8 @@
    "posted": "2026-12-15",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00",
+   "closed_at": "2026-12-23T17:10:46+00:00"
   },
   {
    "company": "Bertrandt",
@@ -28069,7 +28134,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00",
+   "closed_at": "2026-12-23T17:10:46+00:00"
   },
   {
    "company": "Bertrandt",
@@ -28081,8 +28147,7 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-23T06:19:36+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Bertrandt",
@@ -28094,8 +28159,7 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-22T06:19:58+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Bertrandt",
@@ -28834,8 +28898,7 @@
    "posted": "2026-12-15",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-15T13:15:32+00:00",
-   "closed_at": "2026-12-22T06:19:58+00:00"
+   "first_seen": "2026-12-15T13:15:32+00:00"
   },
   {
    "company": "Bertrandt",
@@ -28938,8 +29001,7 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T13:15:32+00:00",
-   "closed_at": "2026-12-22T06:19:58+00:00"
+   "first_seen": "2026-12-15T13:15:32+00:00"
   },
   {
    "company": "Bertrandt",
@@ -47739,8 +47801,7 @@
    "posted": "2026-12-04",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-04T17:51:52+00:00",
-   "closed_at": "2026-12-23T16:37:26+00:00"
+   "first_seen": "2026-12-04T17:51:52+00:00"
   },
   {
    "company": "Bertrandt",
@@ -89293,10 +89354,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892971002",
+   "id": "8892965002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Remote - Germany",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
+   "location": "Amsterdam, Netherlands",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
    "posted": "2026-12-21T03:47:42-05:00",
    "match": 2,
    "src": "site",
@@ -89304,10 +89365,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892965002",
+   "id": "8892971002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Amsterdam, Netherlands",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
+   "location": "Remote - Germany",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
    "posted": "2026-12-21T03:47:42-05:00",
    "match": 2,
    "src": "site",
@@ -112108,5 +112169,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-23T16:37:26+00:00"
+ "updated": "2026-12-23T17:10:46+00:00"
 }
