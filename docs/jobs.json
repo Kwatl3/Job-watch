@@ -1101,8 +1101,8 @@
   },
   "Rohde & Schwarz": {
    "ok": true,
-   "count": 51,
-   "raw": 117
+   "count": 54,
+   "raw": 121
   },
   "Hensoldt": {
    "ok": true,
@@ -1127,7 +1127,7 @@
   "Heckler & Koch": {
    "ok": true,
    "count": 20,
-   "raw": 54
+   "raw": 55
   },
   "Quantum Systems": {
    "ok": true,
@@ -1531,7 +1531,7 @@
   },
   "Bertrandt": {
    "ok": true,
-   "count": 142,
+   "count": 146,
    "raw": 300
   },
   "Beurer": {
@@ -1892,7 +1892,7 @@
   "Fichtner": {
    "ok": true,
    "count": 9,
-   "raw": 47
+   "raw": 48
   },
   "Firmengruppe Liebherr": {
    "ok": true,
@@ -3627,7 +3627,7 @@
   "Liebherr-Aerospace": {
    "ok": true,
    "count": 45,
-   "raw": 86
+   "raw": 91
   },
   "Collins Aerospace": {
    "ok": true,
@@ -3697,7 +3697,7 @@
   "Daher": {
    "ok": true,
    "count": 0,
-   "raw": 28
+   "raw": 29
   },
   "Latecoere": {
    "ok": true,
@@ -3931,7 +3931,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
+   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
    "count": 6
   },
   "Cerebras": {
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": true,
-   "count": 0,
-   "raw": 2
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "count": 0
   },
   "IONOS": {
    "ok": true,
@@ -4617,7 +4617,7 @@
   "Pure Storage": {
    "ok": true,
    "count": 3,
-   "raw": 465
+   "raw": 463
   },
   "EdgeConnex": {
    "ok": true,
@@ -5861,6 +5861,138 @@
   }
  },
  "jobs": [
+  {
+   "company": "Rohde & Schwarz",
+   "id": "12951-b63f87a4-90e5-49ee--S",
+   "title": "Studium mit vertiefter Praxis im Bereich Wirtschaftsingenieurwesen mit Fabriksimulation",
+   "employer": "Rohde & Schwarz Messgerätebau GmbH",
+   "location": "Memmingen, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-b63f87a4-90e5-49ee--S",
+   "posted": "2026-12-23",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-23T06:19:36+00:00"
+  },
+  {
+   "company": "Rohde & Schwarz",
+   "id": "12951-ce3a6b52-3ca2-4978--S",
+   "title": "Specialist Process Engineering (m/w/d)",
+   "employer": "Rohde & Schwarz Messgerätebau GmbH",
+   "location": "Memmingen, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-ce3a6b52-3ca2-4978--S",
+   "posted": "2026-12-23",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-23T06:19:36+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5033644010-S",
+   "title": "Servicetechniker / KFZ-Mechatroniker (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "Berlin, Berlin",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5033644010-S",
+   "posted": "2026-12-23",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-23T06:19:36+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5033663970-S",
+   "title": "Safety PLC Engineer (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "Oberkochen, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5033663970-S",
+   "posted": "2026-12-23",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-23T06:19:36+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5033623881-S",
+   "title": "Projektmanager Beschaffung & Lieferantenmanagement (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "Oberkochen, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5033623881-S",
+   "posted": "2026-12-23",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-23T06:19:36+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5033653339-S",
+   "title": "Ingenieur Prozessentwicklung Metallätzen (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "Dresden, Sachsen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5033653339-S",
+   "posted": "2026-12-23",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-23T06:19:36+00:00"
+  },
+  {
+   "company": "Rohde & Schwarz",
+   "id": "12951-30ffb878-032f-41e0--S",
+   "title": "Hardwareentwickler Hochfrequenztechnik / HF-Entwicklung Flugfunk (m/w/d)",
+   "employer": "Rohde & Schwarz Messgerätebau GmbH",
+   "location": "Memmingen, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-30ffb878-032f-41e0--S",
+   "posted": "2026-12-23",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-23T06:19:36+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5033643472-S",
+   "title": "Entwicklungsingenieur Transport- und Versandprozesse (m/w/d",
+   "employer": "Bertrandt AG",
+   "location": "Oberkochen, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5033643472-S",
+   "posted": "2026-12-23",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-23T06:19:36+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5033678255-S",
+   "title": "Entwicklungsingenieur Systemarchitektur (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "Reutlingen, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5033678255-S",
+   "posted": "2026-12-23",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-23T06:19:36+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5033655225-S",
+   "title": "Entwicklungsingenieur Medienversorgung & Infrastruktur (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "Oberkochen, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5033655225-S",
+   "posted": "2026-12-23",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-23T06:19:36+00:00"
+  },
+  {
+   "company": "Bertrandt",
+   "id": "12288-5033644780-S",
+   "title": "Entwicklungsingenieur (m/w/d) Fahrzeugprototypen",
+   "employer": "Bertrandt AG",
+   "location": "Leipzig, Sachsen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5033644780-S",
+   "posted": "2026-12-23",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-23T06:19:36+00:00"
+  },
   {
    "company": "Airbus (Workday, Germany)",
    "id": "/job/Bremen/VIE-2027--d-f-m----GERMANY---Maintenance-Program-Engineer_JR10461018",
@@ -26111,7 +26243,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00",
+   "closed_at": "2026-12-23T06:19:36+00:00"
   },
   {
    "company": "Airbus Defence and Space",
@@ -26221,7 +26354,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00",
+   "closed_at": "2026-12-23T06:19:36+00:00"
   },
   {
    "company": "Bertrandt",
@@ -26493,7 +26627,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00",
+   "closed_at": "2026-12-23T06:19:36+00:00"
   },
   {
    "company": "Bertrandt",
@@ -26616,7 +26751,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00",
+   "closed_at": "2026-12-23T06:19:36+00:00"
   },
   {
    "company": "Bertrandt",
@@ -112261,5 +112397,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-23T05:36:53+00:00"
+ "updated": "2026-12-23T06:19:36+00:00"
 }
