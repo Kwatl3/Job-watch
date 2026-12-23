@@ -3931,7 +3931,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
    "count": 6
   },
   "Cerebras": {
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": true,
-   "count": 0,
-   "raw": 2
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "count": 0
   },
   "IONOS": {
    "ok": true,
@@ -4292,7 +4292,7 @@
   "Nebius": {
    "ok": true,
    "count": 15,
-   "raw": 313
+   "raw": 312
   },
   "Together AI": {
    "ok": true,
@@ -4787,7 +4787,7 @@
   "n8n": {
    "ok": true,
    "count": 2,
-   "raw": 76
+   "raw": 77
   },
   "Photoroom": {
    "ok": true,
@@ -4907,7 +4907,7 @@
   "Elastic": {
    "ok": true,
    "count": 0,
-   "raw": 319
+   "raw": 318
   },
   "Merantix": {
    "ok": true,
@@ -8918,7 +8918,7 @@
   {
    "company": "Vyoma",
    "id": "2947343",
-   "title": "Space Segment Operations Engineer (f/m/d)",
+   "title": "Senior Space Segment Operations Engineer (f/m/d)",
    "location": "Munich",
    "url": "https://vyoma-gmbh.jobs.personio.de/job/2947343",
    "posted": "2026-12-22",
@@ -112697,5 +112697,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-23T08:15:09+00:00"
+ "updated": "2026-12-23T08:37:06+00:00"
 }
