@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": true,
-   "count": 0,
-   "raw": 2
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "count": 0
   },
   "IONOS": {
    "ok": true,
@@ -4287,7 +4287,7 @@
   "Tenstorrent": {
    "ok": true,
    "count": 3,
-   "raw": 140
+   "raw": 139
   },
   "Nebius": {
    "ok": true,
@@ -4302,7 +4302,7 @@
   "Rocket Lab": {
    "ok": true,
    "count": 0,
-   "raw": 583
+   "raw": 582
   },
   "Lightmatter": {
    "ok": true,
@@ -4327,7 +4327,7 @@
   "Saronic": {
    "ok": true,
    "count": 0,
-   "raw": 344
+   "raw": 343
   },
   "Siemens Energy": {
    "ok": true,
@@ -112610,5 +112610,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-23T20:11:27+00:00"
+ "updated": "2026-12-23T20:37:11+00:00"
 }
