@@ -992,7 +992,7 @@
   "ESA": {
    "ok": true,
    "count": 28,
-   "raw": 40
+   "raw": 41
   },
   "EUMETSAT": {
    "ok": true,
@@ -1107,17 +1107,17 @@
   "Hensoldt": {
    "ok": true,
    "count": 233,
-   "raw": 571
+   "raw": 572
   },
   "TKMS": {
    "ok": true,
-   "count": 131,
-   "raw": 275
+   "count": 122,
+   "raw": 258
   },
   "RENK": {
    "ok": true,
-   "count": 29,
-   "raw": 56
+   "count": 30,
+   "raw": 57
   },
   "OHB": {
    "ok": true,
@@ -1436,8 +1436,8 @@
   },
   "Akkodis": {
    "ok": true,
-   "count": 162,
-   "raw": 300
+   "count": 161,
+   "raw": 299
   },
   "ALB Fils Klinikum": {
    "ok": true,
@@ -3751,8 +3751,8 @@
   },
   "Atlas Elektronik": {
    "ok": true,
-   "count": 21,
-   "raw": 49
+   "count": 20,
+   "raw": 46
   },
   "Vincorion": {
    "ok": true,
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": true,
-   "count": 0,
-   "raw": 2
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "count": 0
   },
   "IONOS": {
    "ok": true,
@@ -4162,7 +4162,7 @@
   "Formlabs": {
    "ok": true,
    "count": 5,
-   "raw": 301
+   "raw": 302
   },
   "Carbon": {
    "ok": false,
@@ -5861,6 +5861,18 @@
   }
  },
  "jobs": [
+  {
+   "company": "RENK",
+   "id": "18121-0069583938-S",
+   "title": "Werkstoffprüfer / Fachkraft zerstörungsfreie Prüfung (ZfP) (m/w/d)",
+   "employer": "RENK GmbH",
+   "location": "Augsburg, Bayern, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18121-0069583938-S",
+   "posted": "2026-12-23",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-23T09:36:36+00:00"
+  },
   {
    "company": "TKMS",
    "id": "16604-980313-008-S",
@@ -20911,7 +20923,8 @@
    "posted": "2026-12-17",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-17T09:12:07+00:00"
+   "first_seen": "2026-12-17T09:12:07+00:00",
+   "closed_at": "2026-12-23T09:36:36+00:00"
   },
   {
    "company": "TKMS",
@@ -45102,7 +45115,8 @@
    "posted": "2026-12-07",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-07T16:09:14+00:00"
+   "first_seen": "2026-12-07T16:09:14+00:00",
+   "closed_at": "2026-12-23T09:36:36+00:00"
   },
   {
    "company": "TKMS",
@@ -47328,7 +47342,8 @@
    "posted": "2026-12-04",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-04T17:51:52+00:00"
+   "first_seen": "2026-12-04T17:51:52+00:00",
+   "closed_at": "2026-12-23T09:36:36+00:00"
   },
   {
    "company": "Bertrandt",
@@ -53745,7 +53760,8 @@
    "posted": "2026-12-02",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-02T11:13:44+00:00"
+   "first_seen": "2026-12-02T11:13:44+00:00",
+   "closed_at": "2026-12-23T09:36:36+00:00"
   },
   {
    "company": "Akkodis",
@@ -54073,7 +54089,8 @@
    "posted": "2026-12-02",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-02T11:13:44+00:00"
+   "first_seen": "2026-12-02T11:13:44+00:00",
+   "closed_at": "2026-12-23T09:36:36+00:00"
   },
   {
    "company": "TKMS",
@@ -54085,7 +54102,8 @@
    "posted": "2026-12-02",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-02T11:13:44+00:00"
+   "first_seen": "2026-12-02T11:13:44+00:00",
+   "closed_at": "2026-12-23T09:36:36+00:00"
   },
   {
    "company": "TKMS",
@@ -54110,7 +54128,8 @@
    "posted": "2026-12-02",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-02T11:13:44+00:00"
+   "first_seen": "2026-12-02T11:13:44+00:00",
+   "closed_at": "2026-12-23T09:36:36+00:00"
   },
   {
    "company": "TKMS",
@@ -54134,7 +54153,8 @@
    "posted": "2026-12-02",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-02T11:13:44+00:00"
+   "first_seen": "2026-12-02T11:13:44+00:00",
+   "closed_at": "2026-12-23T09:36:36+00:00"
   },
   {
    "company": "TKMS",
@@ -54301,7 +54321,8 @@
    "posted": "2026-12-02",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-02T11:13:44+00:00"
+   "first_seen": "2026-12-02T11:13:44+00:00",
+   "closed_at": "2026-12-23T09:36:36+00:00"
   },
   {
    "company": "Akkodis",
@@ -62938,7 +62959,8 @@
    "posted": "2026-11-25",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-25T15:58:31+00:00"
+   "first_seen": "2026-11-25T15:58:31+00:00",
+   "closed_at": "2026-12-23T09:36:36+00:00"
   },
   {
    "company": "Atlas Elektronik",
@@ -62950,7 +62972,8 @@
    "posted": "2026-11-25",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-25T15:58:31+00:00"
+   "first_seen": "2026-11-25T15:58:31+00:00",
+   "closed_at": "2026-12-23T09:36:36+00:00"
   },
   {
    "company": "Bertrandt",
@@ -112841,5 +112864,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-23T09:12:39+00:00"
+ "updated": "2026-12-23T09:36:36+00:00"
 }
