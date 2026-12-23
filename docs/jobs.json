@@ -3862,7 +3862,7 @@
   "Isar Aerospace": {
    "ok": true,
    "count": 77,
-   "raw": 179
+   "raw": 181
   },
   "Rocket Factory Augsburg": {
    "ok": true,
@@ -3931,7 +3931,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
+   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
    "count": 6
   },
   "Cerebras": {
@@ -3947,7 +3947,7 @@
   "CoreWeave": {
    "ok": true,
    "count": 0,
-   "raw": 334
+   "raw": 335
   },
   "Infineon Technologies": {
    "ok": true,
@@ -4292,7 +4292,7 @@
   "Nebius": {
    "ok": true,
    "count": 15,
-   "raw": 309
+   "raw": 312
   },
   "Together AI": {
    "ok": true,
@@ -4302,7 +4302,7 @@
   "Rocket Lab": {
    "ok": true,
    "count": 0,
-   "raw": 588
+   "raw": 585
   },
   "Lightmatter": {
    "ok": true,
@@ -4526,8 +4526,8 @@
   },
   "Reflex Aerospace": {
    "ok": true,
-   "count": 16,
-   "raw": 23
+   "count": 15,
+   "raw": 22
   },
   "Polaris Raumflugzeuge": {
    "ok": true,
@@ -4537,7 +4537,7 @@
   "HyImpulse": {
    "ok": true,
    "count": 22,
-   "raw": 32
+   "raw": 31
   },
   "Auterion": {
    "ok": true,
@@ -4867,7 +4867,7 @@
   "Celonis": {
    "ok": true,
    "count": 11,
-   "raw": 249
+   "raw": 248
   },
   "Dataiku": {
    "ok": true,
@@ -4932,7 +4932,7 @@
   "Neura Robotics": {
    "ok": true,
    "count": 6,
-   "raw": 236
+   "raw": 235
   },
   "Agile Robots": {
    "ok": true,
@@ -49367,7 +49367,8 @@
    "posted": "2026-10-14",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-12-04T13:59:00+00:00"
+   "first_seen": "2026-12-04T13:59:00+00:00",
+   "closed_at": "2026-12-23T15:11:06+00:00"
   },
   {
    "company": "IABG",
@@ -89721,10 +89722,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892965002",
+   "id": "8892971002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Amsterdam, Netherlands",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
+   "location": "Remote - Germany",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
    "posted": "2026-12-21T03:47:42-05:00",
    "match": 2,
    "src": "site",
@@ -89732,10 +89733,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892971002",
+   "id": "8892965002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Remote - Germany",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
+   "location": "Amsterdam, Netherlands",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
    "posted": "2026-12-21T03:47:42-05:00",
    "match": 2,
    "src": "site",
@@ -112613,5 +112614,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-23T14:37:07+00:00"
+ "updated": "2026-12-23T15:11:06+00:00"
 }
