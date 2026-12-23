@@ -3942,12 +3942,12 @@
   "Lambda": {
    "ok": true,
    "count": 0,
-   "raw": 117
+   "raw": 116
   },
   "CoreWeave": {
    "ok": true,
    "count": 0,
-   "raw": 336
+   "raw": 335
   },
   "Infineon Technologies": {
    "ok": true,
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
-   "count": 0
+   "ok": true,
+   "count": 0,
+   "raw": 2
   },
   "IONOS": {
    "ok": true,
@@ -4302,7 +4302,7 @@
   "Rocket Lab": {
    "ok": true,
    "count": 0,
-   "raw": 582
+   "raw": 583
   },
   "Lightmatter": {
    "ok": true,
@@ -4312,7 +4312,7 @@
   "Crusoe": {
    "ok": true,
    "count": 0,
-   "raw": 242
+   "raw": 243
   },
   "Etched": {
    "ok": true,
@@ -4327,7 +4327,7 @@
   "Saronic": {
    "ok": true,
    "count": 0,
-   "raw": 341
+   "raw": 342
   },
   "Siemens Energy": {
    "ok": true,
@@ -4597,7 +4597,7 @@
   "Vast Data": {
    "ok": true,
    "count": 0,
-   "raw": 202
+   "raw": 203
   },
   "Vantage Data Centers": {
    "ok": true,
@@ -4827,7 +4827,7 @@
   "Krea": {
    "ok": true,
    "count": 0,
-   "raw": 14
+   "raw": 7
   },
   "Tractable": {
    "ok": true,
@@ -4852,7 +4852,7 @@
   "OpenAI": {
    "ok": true,
    "count": 0,
-   "raw": 887
+   "raw": 888
   },
   "ClickHouse": {
    "ok": true,
@@ -13432,7 +13432,8 @@
    "posted": "2026-12-21",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-21T14:12:34+00:00"
+   "first_seen": "2026-12-21T14:12:34+00:00",
+   "closed_at": "2026-12-23T19:36:48+00:00"
   },
   {
    "company": "Akkodis",
@@ -13456,8 +13457,7 @@
    "posted": "2026-12-21",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-21T14:12:34+00:00",
-   "closed_at": "2026-12-23T19:10:08+00:00"
+   "first_seen": "2026-12-21T14:12:34+00:00"
   },
   {
    "company": "Isar Aerospace",
@@ -112611,5 +112611,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-23T19:10:08+00:00"
+ "updated": "2026-12-23T19:36:48+00:00"
 }
