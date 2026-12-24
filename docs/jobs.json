@@ -982,7 +982,7 @@
   "CERN": {
    "ok": true,
    "count": 29,
-   "raw": 92
+   "raw": 93
   },
   "Thales (Workday, Germany)": {
    "ok": false,
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
-   "count": 0
+   "ok": true,
+   "count": 0,
+   "raw": 2
   },
   "IONOS": {
    "ok": true,
@@ -4617,7 +4617,7 @@
   "Pure Storage": {
    "ok": true,
    "count": 3,
-   "raw": 455
+   "raw": 454
   },
   "EdgeConnex": {
    "ok": true,
@@ -108840,5 +108840,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-24T06:43:32+00:00"
+ "updated": "2026-12-24T07:36:54+00:00"
 }
