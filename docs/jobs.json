@@ -1111,8 +1111,8 @@
   },
   "TKMS": {
    "ok": true,
-   "count": 122,
-   "raw": 258
+   "count": 128,
+   "raw": 268
   },
   "RENK": {
    "ok": true,
@@ -3751,8 +3751,8 @@
   },
   "Atlas Elektronik": {
    "ok": true,
-   "count": 20,
-   "raw": 46
+   "count": 23,
+   "raw": 50
   },
   "Vincorion": {
    "ok": true,
@@ -3931,7 +3931,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
    "count": 6
   },
   "Cerebras": {
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
-   "count": 0
+   "ok": true,
+   "count": 0,
+   "raw": 2
   },
   "IONOS": {
    "ok": true,
@@ -5861,6 +5861,138 @@
   }
  },
  "jobs": [
+  {
+   "company": "TKMS",
+   "id": "16604-980491-008-S",
+   "title": "Sammelstelle Maschinenbediener mit Praktischer Schweißer Erfahrung (m/w/d) Shipbuilding Assembly",
+   "employer": "TKMS GmbH",
+   "location": "Kiel, Schleswig Holstein",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-980491-008-S",
+   "posted": "2026-12-24",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-24T09:12:35+00:00"
+  },
+  {
+   "company": "TKMS",
+   "id": "16604-980495-008-S",
+   "title": "Sammelstelle Konstruktionsmechaniker Metall- und Schiffbau (m/w/d) Shipbuilding Assembly",
+   "employer": "TKMS GmbH",
+   "location": "Kiel, Schleswig Holstein",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-980495-008-S",
+   "posted": "2026-12-24",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-24T09:12:35+00:00"
+  },
+  {
+   "company": "TKMS",
+   "id": "16604-980432-008-S",
+   "title": "Project Manager (m/w/d)",
+   "employer": "TKMS ATLAS ELEKTRONIK GmbH",
+   "location": "Wedel, Schleswig Holstein",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-980432-008-S",
+   "posted": "2026-12-24",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-24T09:12:35+00:00"
+  },
+  {
+   "company": "TKMS",
+   "id": "16604-980435-008-S",
+   "title": "Project Manager (m/w/d)",
+   "employer": "TKMS ATLAS ELEKTRONIK GmbH",
+   "location": "Wedel, Schleswig Holstein",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-980435-008-S",
+   "posted": "2026-12-24",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-24T09:12:35+00:00"
+  },
+  {
+   "company": "Atlas Elektronik",
+   "id": "16604-980432-008-S",
+   "title": "Project Manager (m/w/d)",
+   "employer": "TKMS ATLAS ELEKTRONIK GmbH",
+   "location": "Wedel, Schleswig Holstein",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-980432-008-S",
+   "posted": "2026-12-24",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-24T09:12:35+00:00"
+  },
+  {
+   "company": "Atlas Elektronik",
+   "id": "16604-980435-008-S",
+   "title": "Project Manager (m/w/d)",
+   "employer": "TKMS ATLAS ELEKTRONIK GmbH",
+   "location": "Wedel, Schleswig Holstein",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-980435-008-S",
+   "posted": "2026-12-24",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-24T09:12:35+00:00"
+  },
+  {
+   "company": "TKMS",
+   "id": "16604-980469-008-S",
+   "title": "Konstruktionsmechaniker (m/w/d) Shipbuilding Outfitting",
+   "employer": "TKMS GmbH",
+   "location": "Kiel, Schleswig Holstein",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-980469-008-S",
+   "posted": "2026-12-24",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-24T09:12:35+00:00"
+  },
+  {
+   "company": "TKMS",
+   "id": "16604-980426-008-S",
+   "title": "Konfigurationsmanager Produkt (m/w/d)",
+   "employer": "TKMS ATLAS ELEKTRONIK GmbH",
+   "location": "Wedel, Schleswig Holstein",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-980426-008-S",
+   "posted": "2026-12-24",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-24T09:12:35+00:00"
+  },
+  {
+   "company": "Atlas Elektronik",
+   "id": "16604-980426-008-S",
+   "title": "Konfigurationsmanager Produkt (m/w/d)",
+   "employer": "TKMS ATLAS ELEKTRONIK GmbH",
+   "location": "Wedel, Schleswig Holstein",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-980426-008-S",
+   "posted": "2026-12-24",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-24T09:12:35+00:00"
+  },
+  {
+   "company": "TKMS",
+   "id": "16604-980481-008-S",
+   "title": "IT System Specialist – Automation Platform Engineer (m/w/d)",
+   "employer": "TKMS GmbH",
+   "location": "Kiel, Schleswig Holstein",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-980481-008-S",
+   "posted": "2026-12-24",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-24T09:12:35+00:00"
+  },
+  {
+   "company": "TKMS",
+   "id": "16604-980478-008-S",
+   "title": "IT System Specialist – Agentic AI und Knowledge Solutions Engineer (m/w/d)",
+   "employer": "TKMS GmbH",
+   "location": "Kiel, Schleswig Holstein",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-980478-008-S",
+   "posted": "2026-12-24",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-24T09:12:35+00:00"
+  },
   {
    "company": "Dekra",
    "id": "11119-5034308072-S",
@@ -83805,7 +83937,8 @@
    "match": 2,
    "src": "agency",
    "first_seen": "2026-10-26T15:06:17+00:00",
-   "employer": "TKMS GmbH"
+   "employer": "TKMS GmbH",
+   "closed_at": "2026-12-24T09:12:35+00:00"
   },
   {
    "company": "TKMS",
@@ -83817,7 +83950,8 @@
    "match": 2,
    "src": "agency",
    "first_seen": "2026-10-26T15:06:17+00:00",
-   "employer": "TKMS GmbH"
+   "employer": "TKMS GmbH",
+   "closed_at": "2026-12-24T09:12:35+00:00"
   },
   {
    "company": "TKMS",
@@ -108840,5 +108974,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-24T08:36:48+00:00"
+ "updated": "2026-12-24T09:12:35+00:00"
 }
