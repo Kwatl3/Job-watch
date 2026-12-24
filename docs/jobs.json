@@ -1106,13 +1106,13 @@
   },
   "Hensoldt": {
    "ok": true,
-   "count": 231,
-   "raw": 580
+   "count": 232,
+   "raw": 583
   },
   "TKMS": {
    "ok": true,
    "count": 122,
-   "raw": 257
+   "raw": 258
   },
   "RENK": {
    "ok": true,
@@ -3931,7 +3931,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
+   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
    "count": 6
   },
   "Cerebras": {
@@ -39620,7 +39620,7 @@
    "company": "Hensoldt",
    "id": "https://jobs.hensoldt.net/job/Koblenz-Projektleiter-Medizintechnik-%28wmd%29-56073/1380322455/",
    "title": "Projektleiter Medizintechnik (w/m/d)",
-   "location": "Wilhelmshaven, DE, 26389 • Bonn, DE, 53175 • Fürstenfeldbruck, DE, 82256 • Koblenz, DE, 56073",
+   "location": "Bonn, DE, 53175 • Fürstenfeldbruck, DE, 82256 • Wilhelmshaven, DE, 26389 • Koblenz, DE, 56073",
    "url": "https://jobs.hensoldt.net/job/Koblenz-Projektleiter-Medizintechnik-%28wmd%29-56073/1380322455/",
    "posted": "2026-12-09",
    "match": 1,
@@ -66333,7 +66333,7 @@
    "company": "Hensoldt",
    "id": "https://jobs.hensoldt.net/job/Wilhelmshaven-Techn_-Projektleiter-Maritime-%28Technische-Systemintegration%29-%28wmd%29-26389/1374371155/",
    "title": "Techn. Projektleiter Maritime (Technische Systemintegration) (w/m/d)",
-   "location": "Fürstenfeldbruck, DE, 82256 • Kiel, DE, 24114 • Kiel, DE, 24145 • Fürstenfeldbruck, DE, 82256 • Fürstenfeldbruck, DE, 82256 • Fürstenfeldbruck, DE, 82256 • Rostock, DE, 18057 • Hamburg, DE, 22335 • Wilhelmshaven, DE, 26389",
+   "location": "Kiel, DE, 24114 • Kiel, DE, 24145 • Fürstenfeldbruck, DE, 82256 • Fürstenfeldbruck, DE, 82256 • Fürstenfeldbruck, DE, 82256 • Rostock, DE, 18057 • Fürstenfeldbruck, DE, 82256 • Hamburg, DE, 22335 • Wilhelmshaven, DE, 26389",
    "url": "https://jobs.hensoldt.net/job/Wilhelmshaven-Techn_-Projektleiter-Maritime-%28Technische-Systemintegration%29-%28wmd%29-26389/1374371155/",
    "posted": "2026-12-23",
    "match": 1,
@@ -66443,7 +66443,7 @@
    "company": "Hensoldt",
    "id": "https://jobs.hensoldt.net/job/Ulm-Projektleiter-Exportkontrolle-compliance-%28wmd%29-89077/1350684755/",
    "title": "Projektleiter Exportkontrolle/-compliance (w/m/d)",
-   "location": "Taufkirchen, DE, 82024 • Oberkochen, DE, 73447 • Ulm, DE, 89077",
+   "location": "Oberkochen, DE, 73447 • Taufkirchen, DE, 82024 • Ulm, DE, 89077",
    "url": "https://jobs.hensoldt.net/job/Ulm-Projektleiter-Exportkontrolle-compliance-%28wmd%29-89077/1350684755/",
    "posted": "2026-12-18",
    "match": 1,
@@ -98919,8 +98919,7 @@
    "posted": "2026-12-08",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00",
-   "closed_at": "2026-12-24T03:13:35+00:00"
+   "first_seen": "2026-10-09T06:06:52+00:00"
   },
   {
    "company": "Helsing",
@@ -112748,5 +112747,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-24T03:13:35+00:00"
+ "updated": "2026-12-24T03:36:33+00:00"
 }
