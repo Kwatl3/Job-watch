@@ -985,9 +985,9 @@
    "raw": 92
   },
   "Thales (Workday, Germany)": {
-   "ok": true,
-   "count": 38,
-   "raw": 140
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='thales.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/thales/Careers/jobs (Caused by ResponseError('too many 429 error responses'))",
+   "count": 38
   },
   "ESA": {
    "ok": true,
@@ -1121,8 +1121,8 @@
   },
   "OHB": {
    "ok": true,
-   "count": 150,
-   "raw": 289
+   "count": 149,
+   "raw": 288
   },
   "Heckler & Koch": {
    "ok": true,
@@ -3731,8 +3731,8 @@
   },
   "Jenoptik": {
    "ok": true,
-   "count": 39,
-   "raw": 72
+   "count": 40,
+   "raw": 74
   },
   "Carl Zeiss Optronics": {
    "ok": true,
@@ -3947,7 +3947,7 @@
   "CoreWeave": {
    "ok": true,
    "count": 0,
-   "raw": 334
+   "raw": 335
   },
   "Infineon Technologies": {
    "ok": true,
@@ -4597,7 +4597,7 @@
   "Vast Data": {
    "ok": true,
    "count": 0,
-   "raw": 203
+   "raw": 205
   },
   "Vantage Data Centers": {
    "ok": true,
@@ -4822,7 +4822,7 @@
   "ElevenLabs": {
    "ok": true,
    "count": 0,
-   "raw": 72
+   "raw": 70
   },
   "Krea": {
    "ok": true,
@@ -5741,8 +5741,8 @@
   },
   "Hensoldt (Ulm/Oberkochen)": {
    "ok": true,
-   "count": 30,
-   "raw": 65
+   "count": 31,
+   "raw": 66
   },
   "OHB (Bremen)": {
    "ok": true,
@@ -5861,6 +5861,30 @@
   }
  },
  "jobs": [
+  {
+   "company": "Hensoldt (Ulm/Oberkochen)",
+   "id": "19627-44642312-1223-S",
+   "title": "Zerspanungsmechaniker (m/w/d) Fräsen",
+   "employer": "Hensoldt Holding Germany GmbH",
+   "location": "Ulm, Donau, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19627-44642312-1223-S",
+   "posted": "2026-12-24",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-24T00:28:05+00:00"
+  },
+  {
+   "company": "Jenoptik",
+   "id": "16012-44638772-1223-S",
+   "title": "Lead Production Inj. Molding & Tooling (m/w/d)",
+   "employer": "Jenoptik AG",
+   "location": "Triptis, Thueringen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16012-44638772-1223-S",
+   "posted": "2026-12-24",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-24T00:28:05+00:00"
+  },
   {
    "company": "Thales (Workday, Germany)",
    "id": "/job/Stuttgart/Private-Cloud-Engineer--w-m-d-_R0352065-1",
@@ -81100,7 +81124,8 @@
    "posted": "2026-11-13",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-11-13T17:06:47+00:00"
+   "first_seen": "2026-11-13T17:06:47+00:00",
+   "closed_at": "2026-12-24T00:28:05+00:00"
   },
   {
    "company": "TKMS",
@@ -112634,5 +112659,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-23T23:36:29+00:00"
+ "updated": "2026-12-24T00:28:05+00:00"
 }
