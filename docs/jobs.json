@@ -3931,7 +3931,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
+   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
    "count": 6
   },
   "Cerebras": {
@@ -4292,7 +4292,7 @@
   "Nebius": {
    "ok": true,
    "count": 15,
-   "raw": 316
+   "raw": 317
   },
   "Together AI": {
    "ok": true,
@@ -4922,7 +4922,7 @@
   "Alice & Bob": {
    "ok": true,
    "count": 0,
-   "raw": 37
+   "raw": 36
   },
   "Scaleway": {
    "ok": true,
@@ -109249,5 +109249,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-24T13:11:24+00:00"
+ "updated": "2026-12-24T13:37:08+00:00"
 }
