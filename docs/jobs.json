@@ -3931,7 +3931,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
    "count": 6
   },
   "Cerebras": {
@@ -4322,7 +4322,7 @@
   "Fluidstack": {
    "ok": true,
    "count": 0,
-   "raw": 216
+   "raw": 215
   },
   "Saronic": {
    "ok": true,
@@ -4597,7 +4597,7 @@
   "Vast Data": {
    "ok": true,
    "count": 0,
-   "raw": 204
+   "raw": 205
   },
   "Vantage Data Centers": {
    "ok": true,
@@ -4887,7 +4887,7 @@
   "Databricks": {
    "ok": true,
    "count": 3,
-   "raw": 720
+   "raw": 719
   },
   "Anthropic": {
    "ok": true,
@@ -109508,5 +109508,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-24T21:36:21+00:00"
+ "updated": "2026-12-24T22:10:18+00:00"
 }
