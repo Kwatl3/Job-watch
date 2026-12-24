@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": true,
-   "count": 0,
-   "raw": 2
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "count": 0
   },
   "IONOS": {
    "ok": true,
@@ -4857,7 +4857,7 @@
   "ClickHouse": {
    "ok": true,
    "count": 4,
-   "raw": 229
+   "raw": 228
   },
   "Parloa": {
    "ok": false,
@@ -108840,5 +108840,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-24T07:36:54+00:00"
+ "updated": "2026-12-24T08:15:17+00:00"
 }
