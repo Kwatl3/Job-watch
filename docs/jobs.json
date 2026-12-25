@@ -985,9 +985,9 @@
    "raw": 92
   },
   "Thales (Workday, Germany)": {
-   "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='thales.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/thales/Careers/jobs (Caused by ResponseError('too many 429 error responses'))",
-   "count": 38
+   "ok": true,
+   "count": 38,
+   "raw": 140
   },
   "ESA": {
    "ok": true,
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
-   "count": 0
+   "ok": true,
+   "count": 0,
+   "raw": 2
   },
   "IONOS": {
    "ok": true,
@@ -106573,5 +106573,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-25T12:37:25+00:00"
+ "updated": "2026-12-25T13:11:07+00:00"
 }
