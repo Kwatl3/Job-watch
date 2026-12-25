@@ -985,9 +985,9 @@
    "raw": 92
   },
   "Thales (Workday, Germany)": {
-   "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='thales.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/thales/Careers/jobs (Caused by ResponseError('too many 429 error responses'))",
-   "count": 38
+   "ok": true,
+   "count": 38,
+   "raw": 140
   },
   "ESA": {
    "ok": true,
@@ -1111,8 +1111,8 @@
   },
   "TKMS": {
    "ok": true,
-   "count": 128,
-   "raw": 268
+   "count": 127,
+   "raw": 266
   },
   "RENK": {
    "ok": true,
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
-   "count": 0
+   "ok": true,
+   "count": 0,
+   "raw": 2
   },
   "IONOS": {
    "ok": true,
@@ -5862,6 +5862,18 @@
  },
  "jobs": [
   {
+   "company": "TKMS",
+   "id": "16604-980416-008-S",
+   "title": "Konstruktionsmechaniker Ausrüstungstechnik (m/w/d)",
+   "employer": "TKMS GmbH",
+   "location": "Kiel, Schleswig Holstein",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-980416-008-S",
+   "posted": "2026-12-25",
+   "match": 2,
+   "src": "agency",
+   "first_seen": "2026-12-25T09:12:25+00:00"
+  },
+  {
    "company": "Dekra",
    "id": "11119-5034559214-S",
    "title": "Zerspanungsmechaniker (m/w/d)",
@@ -7113,7 +7125,7 @@
    "title": "Private Cloud Engineer (w/m/d)",
    "location": "Stuttgart",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Stuttgart/Private-Cloud-Engineer--w-m-d-_R0352065-1",
-   "posted": "Posted Today",
+   "posted": "Posted 2 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-23T23:36:29+00:00"
@@ -10424,55 +10436,11 @@
   },
   {
    "company": "Thales (Workday, Germany)",
-   "id": "/job/Ulm-UMS/UMS-GmbH-Ulm---Anlagen--Prozessingenieur--m-w-d-_R0352490",
-   "title": "UMS GmbH Ulm - Anlagen-/Prozessingenieur (m/w/d)",
-   "location": "Ulm-UMS",
-   "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Ulm-UMS/UMS-GmbH-Ulm---Anlagen--Prozessingenieur--m-w-d-_R0352490",
-   "posted": "Posted Yesterday",
-   "match": 2,
-   "src": "site",
-   "first_seen": "2026-12-23T00:49:17+00:00"
-  },
-  {
-   "company": "Thales (Workday, Germany)",
-   "id": "/job/Hengelo/System-Engineering-Team-Manager_R0349383-1",
-   "title": "System Engineering Team Manager",
-   "location": "Hengelo",
-   "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Hengelo/System-Engineering-Team-Manager_R0349383-1",
-   "posted": "Posted Yesterday",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-12-23T00:49:17+00:00"
-  },
-  {
-   "company": "Thales (Workday, Germany)",
-   "id": "/job/Gorgonzola/System-Engineer--Open-also-to-Protected-Categories--Law-68-99-_R0352716",
-   "title": "System Engineer (Open also to Protected Categories, Law 68/99)",
-   "location": "Gorgonzola",
-   "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Gorgonzola/System-Engineer--Open-also-to-Protected-Categories--Law-68-99-_R0352716",
-   "posted": "Posted Yesterday",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-12-23T00:49:17+00:00"
-  },
-  {
-   "company": "Thales (Workday, Germany)",
-   "id": "/job/Stuttgart/Product-Owner--Engineering-Environment--w-m-d-_R0351709",
-   "title": "Product Owner, Engineering Environment (w/m/d)",
-   "location": "Stuttgart",
-   "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Stuttgart/Product-Owner--Engineering-Environment--w-m-d-_R0351709",
-   "posted": "Posted Yesterday",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-12-23T00:49:17+00:00"
-  },
-  {
-   "company": "Thales (Workday, Germany)",
    "id": "/job/Kiel/Head-of-Engineering-NIS--m-w-d-_R0352379",
    "title": "Head of Engineering NIS (m/w/d)",
    "location": "Kiel",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Kiel/Head-of-Engineering-NIS--m-w-d-_R0352379",
-   "posted": "Posted 5 Days Ago",
+   "posted": "Posted 7 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-23T00:49:17+00:00"
@@ -10483,7 +10451,7 @@
    "title": "Engineering Delivery Manager",
    "location": "Bern-Stauffacherstrasse",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Bern-Stauffacherstrasse/Engineering-Delivery-Manager_R0349904",
-   "posted": "Posted 5 Days Ago",
+   "posted": "Posted 7 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-23T00:49:17+00:00"
@@ -10494,7 +10462,51 @@
    "title": "FPGA Engineer (m/f/d)",
    "location": "DITZINGEN SRA OME",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/DITZINGEN-SRA-OME/FPGA-Engineer--m-f-d----Digital-Front-End---Real-Time-Waveform-Generation_R0332177-1",
-   "posted": "Posted 2 Days Ago",
+   "posted": "Posted 4 Days Ago",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-23T00:49:17+00:00"
+  },
+  {
+   "company": "Thales (Workday, Germany)",
+   "id": "/job/Ulm-UMS/UMS-GmbH-Ulm---Anlagen--Prozessingenieur--m-w-d-_R0352490",
+   "title": "UMS GmbH Ulm - Anlagen-/Prozessingenieur (m/w/d)",
+   "location": "Ulm-UMS",
+   "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Ulm-UMS/UMS-GmbH-Ulm---Anlagen--Prozessingenieur--m-w-d-_R0352490",
+   "posted": "Posted 3 Days Ago",
+   "match": 2,
+   "src": "site",
+   "first_seen": "2026-12-23T00:49:17+00:00"
+  },
+  {
+   "company": "Thales (Workday, Germany)",
+   "id": "/job/Hengelo/System-Engineering-Team-Manager_R0349383-1",
+   "title": "System Engineering Team Manager",
+   "location": "Hengelo",
+   "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Hengelo/System-Engineering-Team-Manager_R0349383-1",
+   "posted": "Posted 3 Days Ago",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-23T00:49:17+00:00"
+  },
+  {
+   "company": "Thales (Workday, Germany)",
+   "id": "/job/Gorgonzola/System-Engineer--Open-also-to-Protected-Categories--Law-68-99-_R0352716",
+   "title": "System Engineer (Open also to Protected Categories, Law 68/99)",
+   "location": "Gorgonzola",
+   "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Gorgonzola/System-Engineer--Open-also-to-Protected-Categories--Law-68-99-_R0352716",
+   "posted": "Posted 3 Days Ago",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-23T00:49:17+00:00"
+  },
+  {
+   "company": "Thales (Workday, Germany)",
+   "id": "/job/Stuttgart/Product-Owner--Engineering-Environment--w-m-d-_R0351709",
+   "title": "Product Owner, Engineering Environment (w/m/d)",
+   "location": "Stuttgart",
+   "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Stuttgart/Product-Owner--Engineering-Environment--w-m-d-_R0351709",
+   "posted": "Posted 3 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-23T00:49:17+00:00"
@@ -24228,7 +24240,7 @@
    "title": "Fachkraft für mechanische Fertigung / CNC-Bearbeitung (m/w/d)",
    "location": "Ulm",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Ulm/Fachkraft-fr-mechanische-Fertigung---CNC-Bearbeitung--m-w-d-_R0351840",
-   "posted": "Posted 8 Days Ago",
+   "posted": "Posted 10 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-16T23:09:15+00:00"
@@ -33449,7 +33461,7 @@
    "title": "Engineering Processes, Methods & Digitalization Manager (m/f/d)",
    "location": "DITZINGEN SRA OME",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/DITZINGEN-SRA-OME/Engineering-Processes--Methods---Digitalization-Manager--m-f-d-_R0351656",
-   "posted": "Posted 9 Days Ago",
+   "posted": "Posted 11 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-15T02:44:05+00:00"
@@ -33460,7 +33472,7 @@
    "title": "Engineering Operations & Performance Manager (m/f/d)",
    "location": "DITZINGEN SRA OME",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/DITZINGEN-SRA-OME/Engineering-Operations---Performance-Manager--m-f-d-_R0351643",
-   "posted": "Posted 9 Days Ago",
+   "posted": "Posted 11 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-15T02:44:05+00:00"
@@ -33471,7 +33483,7 @@
    "title": "Engineering Cyber Security & AI Deployment Manager (m/f/d)",
    "location": "DITZINGEN SRA OME",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/DITZINGEN-SRA-OME/Engineering-Cyber-Security---AI-Deployment-Manager--m-f-d-_R0351636",
-   "posted": "Posted 9 Days Ago",
+   "posted": "Posted 11 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-15T02:44:05+00:00"
@@ -35886,7 +35898,7 @@
    "title": "Systems Engineer (m/w/d)",
    "location": "Wedel",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Wedel/Systems-Engineer--m-w-d-_R0348769",
-   "posted": "Posted 15 Days Ago",
+   "posted": "Posted 17 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-13T09:57:20+00:00"
@@ -35897,7 +35909,7 @@
    "title": "Lagerfachkraft (m/w/d)  Produktionslager & Transporte",
    "location": "Ulm",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Ulm/Lagerfachkraft--m-w-d---Produktionslager---Transporte_R0350024-1",
-   "posted": "Posted 15 Days Ago",
+   "posted": "Posted 17 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-13T09:57:20+00:00"
@@ -35908,7 +35920,7 @@
    "title": "Analogue and Digital Circuit Technology Engineer (w/m/d)",
    "location": "DITZINGEN SRA OME",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/DITZINGEN-SRA-OME/Analogue-and-Digital-Circuit-Technology-Engineer--w-m-d-_R0349499",
-   "posted": "Posted 14 Days Ago",
+   "posted": "Posted 16 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-13T09:57:20+00:00"
@@ -35919,7 +35931,7 @@
    "title": "Technical Consultant & Project Manager",
    "location": "Stuttgart",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Stuttgart/Technical-Consultant---Project-Manager_R0350257-1",
-   "posted": "Posted 12 Days Ago",
+   "posted": "Posted 14 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-13T09:57:20+00:00"
@@ -51294,12 +51306,12 @@
   },
   {
    "company": "Thales (Workday, Germany)",
-   "id": "/job/Ulm-UMS/UMS-GmbH-Ulm---Prozessingenieur--m-w-d-_R0349016",
-   "title": "UMS GmbH Ulm - Prozessingenieur (m/w/d) Cu-Galvanik",
-   "location": "Ulm-UMS",
-   "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Ulm-UMS/UMS-GmbH-Ulm---Prozessingenieur--m-w-d-_R0349016",
-   "posted": "Posted Yesterday",
-   "match": 2,
+   "id": "/job/Ulm/Zerspanungsmechaniker--m-w-d--CNC-Drehen_R0348345",
+   "title": "Zerspanungsmechaniker (m/w/d) CNC-Drehen",
+   "location": "Ulm",
+   "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Ulm/Zerspanungsmechaniker--m-w-d--CNC-Drehen_R0348345",
+   "posted": "Posted 30+ Days Ago",
+   "match": 1,
    "src": "site",
    "first_seen": "2026-12-03T13:46:12+00:00"
   },
@@ -51320,6 +51332,17 @@
    "title": "Senior Projektleiter",
    "location": "Bern-Stauffacherstrasse",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Bern-Stauffacherstrasse/Senior-Projektleiter_R0347032",
+   "posted": "Posted 30+ Days Ago",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-12-03T13:46:12+00:00"
+  },
+  {
+   "company": "Thales (Workday, Germany)",
+   "id": "/job/Kiel/Principal-Project-Manager--w-m-d-_R0349404",
+   "title": "Principal Project Manager (w/m/d)",
+   "location": "Kiel",
+   "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Kiel/Principal-Project-Manager--w-m-d-_R0349404",
    "posted": "Posted 30+ Days Ago",
    "match": 1,
    "src": "site",
@@ -51350,23 +51373,12 @@
   },
   {
    "company": "Thales (Workday, Germany)",
-   "id": "/job/Ulm/Zerspanungsmechaniker--m-w-d--CNC-Drehen_R0348345",
-   "title": "Zerspanungsmechaniker (m/w/d) CNC-Drehen",
-   "location": "Ulm",
-   "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Ulm/Zerspanungsmechaniker--m-w-d--CNC-Drehen_R0348345",
-   "posted": "Posted 29 Days Ago",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-12-03T13:46:12+00:00"
-  },
-  {
-   "company": "Thales (Workday, Germany)",
-   "id": "/job/Kiel/Principal-Project-Manager--w-m-d-_R0349404",
-   "title": "Principal Project Manager (w/m/d)",
-   "location": "Kiel",
-   "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Kiel/Principal-Project-Manager--w-m-d-_R0349404",
-   "posted": "Posted 29 Days Ago",
-   "match": 1,
+   "id": "/job/Ulm-UMS/UMS-GmbH-Ulm---Prozessingenieur--m-w-d-_R0349016",
+   "title": "UMS GmbH Ulm - Prozessingenieur (m/w/d) Cu-Galvanik",
+   "location": "Ulm-UMS",
+   "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Ulm-UMS/UMS-GmbH-Ulm---Prozessingenieur--m-w-d-_R0349016",
+   "posted": "Posted 3 Days Ago",
+   "match": 2,
    "src": "site",
    "first_seen": "2026-12-03T13:46:12+00:00"
   },
@@ -51376,7 +51388,7 @@
    "title": "Technical Publication Engineer (m/w/d)",
    "location": "DITZINGEN SRA OME",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/DITZINGEN-SRA-OME/Technical-Publication-Engineer--m-w-d-_R0349712",
-   "posted": "Posted 26 Days Ago",
+   "posted": "Posted 28 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-03T13:46:12+00:00"
@@ -51387,7 +51399,7 @@
    "title": "System Radar Engineer (m/f/d)",
    "location": "DITZINGEN SRA OME",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/DITZINGEN-SRA-OME/System-Radar-Engineer_R0349119",
-   "posted": "Posted 26 Days Ago",
+   "posted": "Posted 28 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-03T13:46:12+00:00"
@@ -51398,7 +51410,7 @@
    "title": "Prozessingenieur (m/w/d) Hardware",
    "location": "Ulm",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Ulm/Prozessingenieur--m-w-d--Hardware_R0348907",
-   "posted": "Posted 22 Days Ago",
+   "posted": "Posted 24 Days Ago",
    "match": 2,
    "src": "site",
    "first_seen": "2026-12-03T13:46:12+00:00"
@@ -58817,7 +58829,8 @@
    "posted": "2026-11-27",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-11-27T11:18:58+00:00"
+   "first_seen": "2026-11-27T11:18:58+00:00",
+   "closed_at": "2026-12-25T09:12:25+00:00"
   },
   {
    "company": "Hensoldt (Ulm/Oberkochen)",
@@ -59630,7 +59643,8 @@
    "posted": "2026-11-26",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-26T18:56:31+00:00"
+   "first_seen": "2026-11-26T18:56:31+00:00",
+   "closed_at": "2026-12-25T09:12:25+00:00"
   },
   {
    "company": "Black Semiconductor",
@@ -84898,10 +84912,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892965002",
+   "id": "8892971002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Amsterdam, Netherlands",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
+   "location": "Remote - Germany",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
    "posted": "2026-12-21T03:47:42-05:00",
    "match": 2,
    "src": "site",
@@ -84909,10 +84923,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892971002",
+   "id": "8892965002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Remote - Germany",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
+   "location": "Amsterdam, Netherlands",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
    "posted": "2026-12-21T03:47:42-05:00",
    "match": 2,
    "src": "site",
@@ -107181,5 +107195,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-25T08:36:27+00:00"
+ "updated": "2026-12-25T09:12:25+00:00"
 }
