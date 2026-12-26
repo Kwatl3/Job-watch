@@ -3931,7 +3931,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
+   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
    "count": 6
   },
   "Cerebras": {
@@ -5677,7 +5677,7 @@
   "Airbus (Bremen)": {
    "ok": true,
    "count": 2,
-   "raw": 10
+   "raw": 9
   },
   "Airbus (Stade/Buxtehude)": {
    "ok": true,
@@ -46721,19 +46721,6 @@
    "first_seen": "2026-12-07T16:09:14+00:00"
   },
   {
-   "company": "Dornier",
-   "id": "13635-7c51c965_JB5303572-S",
-   "title": "Mechatroniker / Industriemechaniker (Feinmechaniker) / Optomechaniker (m/w/d) in der Metropolregion",
-   "employer": "Dornier MedTech Systems GmbH",
-   "location": "Weßling, Oberbayern, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-7c51c965_JB5303572-S",
-   "posted": "2026-12-07",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-07T16:09:14+00:00",
-   "closed_at": "2026-12-12T06:06:11+00:00"
-  },
-  {
    "company": "CERN",
    "id": "744000165706309",
    "title": "Mechanical Technician  (TE-VSC-SCC-2026-212-GRAE)",
@@ -50100,19 +50087,6 @@
    "first_seen": "2026-12-04T08:31:21+00:00"
   },
   {
-   "company": "Airbus Defence and Space",
-   "id": "16947-988230413-S",
-   "title": "Junior Flight Dynamics Engineer (d/f/m)",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "Manching, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-988230413-S",
-   "posted": "2026-12-03",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-04T08:31:21+00:00",
-   "closed_at": "2026-12-12T06:06:11+00:00"
-  },
-  {
    "company": "Akkodis",
    "id": "12634-BB-647891-7878-7032-S",
    "title": "Ingenieur Produktzulassung & Zertifizierung (m/w/d)",
@@ -50174,32 +50148,6 @@
    "src": "agency",
    "first_seen": "2026-12-04T08:31:21+00:00",
    "closed_at": "2026-12-16T15:10:37+00:00"
-  },
-  {
-   "company": "Akkodis",
-   "id": "12634-BB-647885-7878-9674-S",
-   "title": "Avionic Systems - Safety & Reliability Engineer (m/w/d)",
-   "employer": "Akkodis Germany Tech Experts GmbH",
-   "location": "Friedrichshafen, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647885-7878-9674-S",
-   "posted": "2026-12-03",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-04T08:31:21+00:00",
-   "closed_at": "2026-12-12T06:06:11+00:00"
-  },
-  {
-   "company": "Akkodis",
-   "id": "12634-BB-647889-7878-2504-S",
-   "title": "AOCS/GNC Engineer (m/w/d)",
-   "employer": "Akkodis Germany Tech Experts GmbH",
-   "location": "Friedrichshafen, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647889-7878-2504-S",
-   "posted": "2026-12-03",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-04T08:31:21+00:00",
-   "closed_at": "2026-12-12T06:06:11+00:00"
   },
   {
    "company": "Hensoldt",
@@ -51665,19 +51613,6 @@
    "src": "agency",
    "first_seen": "2026-12-03T13:46:12+00:00",
    "closed_at": "2026-12-16T15:10:37+00:00"
-  },
-  {
-   "company": "Akkodis",
-   "id": "12634-BB-647870-7878-9357-S",
-   "title": "Konstrukteur Motor- und Systemkomponenten (m/w/d)",
-   "employer": "Akkodis Germany Tech Experts GmbH",
-   "location": "Friedrichshafen, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647870-7878-9357-S",
-   "posted": "2026-12-03",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-12-03T13:46:12+00:00",
-   "closed_at": "2026-12-12T06:06:11+00:00"
   },
   {
    "company": "Akkodis",
@@ -62016,18 +61951,6 @@
    "closed_at": "2026-12-13T21:48:20+00:00"
   },
   {
-   "company": "Jenoptik",
-   "id": "https://careers.jenoptik.com/job/Triptis-Leiter-Prozessentwicklung-%28wmd%29-Schwerpunkt-Produktion-&-Lean-Management-POS-Th%C3%BCr/1378028655/",
-   "title": "Leiter Prozessentwicklung (w/m/d) - Schwerpunkt Produktion & Lean Management POS",
-   "location": "Triptis, Thüringen, DE",
-   "url": "https://careers.jenoptik.com/job/Triptis-Leiter-Prozessentwicklung-%28wmd%29-Schwerpunkt-Produktion-&-Lean-Management-POS-Th%C3%BCr/1378028655/",
-   "posted": "2026-11-23",
-   "match": 2,
-   "src": "site",
-   "first_seen": "2026-11-24T00:00:15+00:00",
-   "closed_at": "2026-12-12T06:06:11+00:00"
-  },
-  {
    "company": "Infineon Technologies",
    "id": "12874-1656801-1-S",
    "title": "Lead Principal Engineer MLCC Materials & Technology Development (f/m/div) HRC1858796",
@@ -64758,20 +64681,6 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00"
-  },
-  {
-   "company": "Airbus (Hamburg)",
-   "id": "16947-982849173-S",
-   "title": "MODEL BASED SYSTEMS ENGINEER (D/F/M)",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "Hamburg, Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-982849173-S",
-   "posted": "2026-11-12",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true,
-   "closed_at": "2026-12-12T06:06:11+00:00"
   },
   {
    "company": "WB",
@@ -76059,19 +75968,6 @@
    "closed_at": "2026-12-15T15:14:57+00:00"
   },
   {
-   "company": "Airbus Defence and Space",
-   "id": "16947-982849173-S",
-   "title": "MODEL BASED SYSTEMS ENGINEER (D/F/M)",
-   "location": "Hamburg, Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-982849173-S",
-   "posted": "2026-11-12",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-12T20:23:46+00:00",
-   "employer": "Airbus Defence and Space GmbH",
-   "closed_at": "2026-12-12T06:06:11+00:00"
-  },
-  {
    "company": "Neura Robotics",
    "id": "https://jobs.neura-robotics.com/offer-redirect/?offerApiId=ODBkOTBlZDgtYjdjMi00NTA5LWE5Y2EtZDQ3OGZiZmNkM2Rh&showApplicationForm=false",
    "title": "Structural Parts Design Engineer (human)",
@@ -82517,18 +82413,6 @@
    "closed_at": "2026-12-22T20:11:31+00:00"
   },
   {
-   "company": "The Exploration Company",
-   "id": "5b1b1345-65f3-478b-835f-961b566c9a42",
-   "title": "Composite CAD Design Engineer",
-   "location": "Munich, Germany",
-   "url": "https://jobs.ashbyhq.com/the-exploration-company/5b1b1345-65f3-478b-835f-961b566c9a42",
-   "posted": "2026-10-21",
-   "match": 2,
-   "src": "site",
-   "first_seen": "2026-10-21T19:32:06+00:00",
-   "closed_at": "2026-12-12T06:06:11+00:00"
-  },
-  {
    "company": "Waldner",
    "id": "12811-2361575-S",
    "title": "Schweißer (m/w/d) / Konstruktionsmechaniker (m/w/d), Wangen im Allgäu",
@@ -83756,17 +83640,6 @@
   },
   {
    "company": "Databricks",
-   "id": "8892965002",
-   "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Amsterdam, Netherlands",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
-   "posted": "2026-12-21T03:47:42-05:00",
-   "match": 2,
-   "src": "site",
-   "first_seen": "2026-10-15T19:21:55+00:00"
-  },
-  {
-   "company": "Databricks",
    "id": "8892971002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
    "location": "Remote - Germany",
@@ -83777,16 +83650,15 @@
    "first_seen": "2026-10-15T19:21:55+00:00"
   },
   {
-   "company": "The Exploration Company",
-   "id": "9182c472-88c7-4c8d-9e64-3364d59f82dc",
-   "title": "HIL Engineer — Huracan Rocket Engine",
-   "location": "Bordeaux, France",
-   "url": "https://jobs.ashbyhq.com/the-exploration-company/9182c472-88c7-4c8d-9e64-3364d59f82dc",
-   "posted": "2026-10-15",
-   "match": 1,
+   "company": "Databricks",
+   "id": "8892965002",
+   "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
+   "location": "Amsterdam, Netherlands",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
+   "posted": "2026-12-21T03:47:42-05:00",
+   "match": 2,
    "src": "site",
-   "first_seen": "2026-10-15T19:21:55+00:00",
-   "closed_at": "2026-12-12T06:06:11+00:00"
+   "first_seen": "2026-10-15T19:21:55+00:00"
   },
   {
    "company": "The Exploration Company",
@@ -105758,5 +105630,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-26T05:37:07+00:00"
+ "updated": "2026-12-26T06:17:34+00:00"
 }
