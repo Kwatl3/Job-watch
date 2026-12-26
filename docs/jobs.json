@@ -1436,7 +1436,7 @@
   },
   "Akkodis": {
    "ok": true,
-   "count": 158,
+   "count": 159,
    "raw": 299
   },
   "ALB Fils Klinikum": {
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
-   "count": 0
+   "ok": true,
+   "count": 0,
+   "raw": 2
   },
   "IONOS": {
    "ok": true,
@@ -12536,8 +12536,7 @@
    "posted": "2026-12-22",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-22T16:12:29+00:00",
-   "closed_at": "2026-12-26T22:09:18+00:00"
+   "first_seen": "2026-12-22T16:12:29+00:00"
   },
   {
    "company": "Akkodis",
@@ -72712,18 +72711,6 @@
    "first_seen": "2026-11-20T17:58:37+00:00"
   },
   {
-   "company": "ESA",
-   "id": "https://jobs.esa.int/job/Noordwijk-RF-Payload-Principal-Engineer/1459295033/",
-   "title": "RF Payload Principal Engineer",
-   "location": "Madrid, ES • Noordwijk, NL",
-   "url": "https://jobs.esa.int/job/Noordwijk-RF-Payload-Principal-Engineer/1459295033/",
-   "posted": "",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-11-20T17:58:37+00:00",
-   "closed_at": "2026-12-12T22:39:24+00:00"
-  },
-  {
    "company": "Moog",
    "id": "12688-REG-47452-RJA-S",
    "title": "Test- und Qualifizierungsingenieur (m/w/d)",
@@ -83719,10 +83706,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892965002",
+   "id": "8892971002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Amsterdam, Netherlands",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
+   "location": "Remote - Germany",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
    "posted": "2026-12-21T03:47:42-05:00",
    "match": 2,
    "src": "site",
@@ -83730,10 +83717,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892971002",
+   "id": "8892965002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Remote - Germany",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
+   "location": "Amsterdam, Netherlands",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
    "posted": "2026-12-21T03:47:42-05:00",
    "match": 2,
    "src": "site",
@@ -105719,5 +105706,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-26T22:36:13+00:00"
+ "updated": "2026-12-26T23:09:11+00:00"
 }
