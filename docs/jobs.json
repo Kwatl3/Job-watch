@@ -1111,8 +1111,8 @@
   },
   "TKMS": {
    "ok": true,
-   "count": 127,
-   "raw": 266
+   "count": 126,
+   "raw": 264
   },
   "RENK": {
    "ok": true,
@@ -1437,7 +1437,7 @@
   "Akkodis": {
    "ok": true,
    "count": 159,
-   "raw": 299
+   "raw": 300
   },
   "ALB Fils Klinikum": {
    "ok": true,
@@ -3812,7 +3812,7 @@
   "Mauser": {
    "ok": true,
    "count": 2,
-   "raw": 12
+   "raw": 11
   },
   "FFG Flensburger Fahrzeugbau": {
    "ok": true,
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": true,
-   "count": 0,
-   "raw": 2
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "count": 0
   },
   "IONOS": {
    "ok": true,
@@ -45497,7 +45497,8 @@
    "posted": "2026-12-08",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-08T17:04:25+00:00"
+   "first_seen": "2026-12-08T17:04:25+00:00",
+   "closed_at": "2026-12-26T23:36:03+00:00"
   },
   {
    "company": "TKMS",
@@ -48348,10 +48349,10 @@
   },
   {
    "company": "ESA",
-   "id": "https://jobs.esa.int/job/Noordwijk-Optoelectronics-Engineer/1463522333/",
+   "id": "https://jobs.esa.int/job/Noordwijk-Optoelectronics-Engineer/1463524233/",
    "title": "Optoelectronics Engineer",
    "location": "Noordwijk, NL",
-   "url": "https://jobs.esa.int/job/Noordwijk-Optoelectronics-Engineer/1463522333/",
+   "url": "https://jobs.esa.int/job/Noordwijk-Optoelectronics-Engineer/1463524233/",
    "posted": "",
    "match": 1,
    "src": "site",
@@ -48359,10 +48360,10 @@
   },
   {
    "company": "ESA",
-   "id": "https://jobs.esa.int/job/Noordwijk-Optoelectronics-Engineer/1463524233/",
+   "id": "https://jobs.esa.int/job/Noordwijk-Optoelectronics-Engineer/1463522333/",
    "title": "Optoelectronics Engineer",
    "location": "Noordwijk, NL",
-   "url": "https://jobs.esa.int/job/Noordwijk-Optoelectronics-Engineer/1463524233/",
+   "url": "https://jobs.esa.int/job/Noordwijk-Optoelectronics-Engineer/1463522333/",
    "posted": "",
    "match": 1,
    "src": "site",
@@ -105706,5 +105707,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-26T23:09:11+00:00"
+ "updated": "2026-12-26T23:36:03+00:00"
 }
