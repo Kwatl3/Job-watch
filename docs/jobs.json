@@ -1086,8 +1086,8 @@
   },
   "Rheinmetall": {
    "ok": true,
-   "count": 197,
-   "raw": 1099
+   "count": 195,
+   "raw": 1024
   },
   "MTU Aero Engines": {
    "ok": true,
@@ -1096,7 +1096,7 @@
   },
   "Diehl": {
    "ok": false,
-   "error": "HTTPError: 404 Client Error: Not Found for url: https://new.diehl.com/career/de/jobs-bewerbung/stellenboerse?p=49",
+   "error": "RetryError: HTTPSConnectionPool(host='new.diehl.com', port=443): Max retries exceeded with url: /career/de/jobs-bewerbung/stellenboerse?p=41 (Caused by ResponseError('too many 503 error responses'))",
    "count": 111
   },
   "Rohde & Schwarz": {
@@ -1521,8 +1521,8 @@
   },
   "Bechtle": {
    "ok": true,
-   "count": 64,
-   "raw": 424
+   "count": 62,
+   "raw": 419
   },
   "Berner": {
    "ok": true,
@@ -1552,7 +1552,7 @@
   "Bizerba": {
    "ok": true,
    "count": 10,
-   "raw": 32
+   "raw": 30
   },
   "Blanc & Fischer Familienholding": {
    "ok": true,
@@ -1697,11 +1697,11 @@
   "Dekra": {
    "ok": true,
    "count": 116,
-   "raw": 298
+   "raw": 299
   },
   "Deutsche Bahn": {
    "ok": true,
-   "count": 104,
+   "count": 105,
    "raw": 300
   },
   "Deutsche Bausparkasse Badenia": {
@@ -1752,7 +1752,7 @@
   "DSV": {
    "ok": true,
    "count": 18,
-   "raw": 237
+   "raw": 236
   },
   "Dunkermotoren": {
    "ok": true,
@@ -1872,7 +1872,7 @@
   "Exyte": {
    "ok": true,
    "count": 39,
-   "raw": 131
+   "raw": 130
   },
   "EY": {
    "ok": true,
@@ -2181,8 +2181,8 @@
   },
   "Klinikum Esslingen": {
    "ok": true,
-   "count": 0,
-   "raw": 17
+   "count": 1,
+   "raw": 28
   },
   "Klinikum Mittelbaden gGmbH": {
    "ok": true,
@@ -2631,7 +2631,7 @@
   },
   "Schwäbisch Hall": {
    "ok": true,
-   "count": 32,
+   "count": 33,
    "raw": 300
   },
   "SchwörerHaus": {
@@ -2962,7 +2962,7 @@
   "Waldburg-Zeil Kliniken": {
    "ok": true,
    "count": 0,
-   "raw": 26
+   "raw": 25
   },
   "Waldner": {
    "ok": true,
@@ -2971,8 +2971,8 @@
   },
   "Walter": {
    "ok": true,
-   "count": 37,
-   "raw": 293
+   "count": 36,
+   "raw": 292
   },
   "Weishaupt": {
    "ok": true,
@@ -3102,7 +3102,7 @@
   "Alfred Kärcher": {
    "ok": true,
    "count": 0,
-   "raw": 13
+   "raw": 12
   },
   "Andreas Stihl": {
    "ok": true,
@@ -3731,8 +3731,8 @@
   },
   "Jenoptik": {
    "ok": true,
-   "count": 40,
-   "raw": 74
+   "count": 9,
+   "raw": 188
   },
   "Carl Zeiss Optronics": {
    "ok": true,
@@ -4072,7 +4072,7 @@
   "Northern Data": {
    "ok": true,
    "count": 0,
-   "raw": 2
+   "raw": 0
   },
   "IONOS": {
    "ok": true,
@@ -4272,7 +4272,7 @@
   "Bosch": {
    "ok": true,
    "count": 107,
-   "raw": 4015
+   "raw": 4002
   },
   "Aumovio": {
    "ok": true,
@@ -4656,8 +4656,8 @@
   },
   "Q.ANT": {
    "ok": true,
-   "count": 1,
-   "raw": 12
+   "count": 0,
+   "raw": 0
   },
   "Smart Photonics": {
    "ok": true,
@@ -4982,7 +4982,7 @@
   "Kärcher (Stuttgart region)": {
    "ok": true,
    "count": 1,
-   "raw": 13
+   "raw": 12
   },
   "STIHL (Stuttgart region)": {
    "ok": true,
@@ -5606,8 +5606,8 @@
   },
   "Airbus Defence and Space Friedrichshafen": {
    "ok": true,
-   "count": 55,
-   "raw": 110
+   "count": 54,
+   "raw": 109
   },
   "Hensoldt Sensors": {
    "ok": true,
@@ -5861,6 +5861,66 @@
   }
  },
  "jobs": [
+  {
+   "company": "Stadler",
+   "id": "14459-LJ0OZOV2J5GUTQ1D-S",
+   "title": "Produktionsmitarbeiter Lebensmittelindustrie (m/w/d)",
+   "employer": "Stadler Personalmanagement GmbH",
+   "location": "Waging a. See, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14459-LJ0OZOV2J5GUTQ1D-S",
+   "posted": "2026-12-26",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-26T12:29:13+00:00"
+  },
+  {
+   "company": "Klinikum Esslingen",
+   "id": "18024-100aR0001U909-S",
+   "title": "Medizinischer Technologe für Radiologie (MTR) (m/w/d)",
+   "employer": "Klinikum Esslingen GmbH",
+   "location": "Esslingen am Neckar, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18024-100aR0001U909-S",
+   "posted": "2026-12-26",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-26T12:29:13+00:00"
+  },
+  {
+   "company": "GlobalFoundries",
+   "id": "11956-2868681798239601-S",
+   "title": "GlobalFoundries Management Services GmbH & Co. KG: Wartungstechniker*in in der Halbleiterproduktion",
+   "employer": "GlobalFoundries Management Services GmbH & Co. KG",
+   "location": "Dresden, Sachsen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-2868681798239601-S",
+   "posted": "2026-12-26",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-26T12:29:13+00:00"
+  },
+  {
+   "company": "GlobalFoundries",
+   "id": "11956-2868641798239601-S",
+   "title": "GlobalFoundries Management Services GmbH & Co. KG: Instandhalter*in in der Halbleiterproduktion",
+   "employer": "GlobalFoundries Management Services GmbH & Co. KG",
+   "location": "Dresden, Sachsen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-2868641798239601-S",
+   "posted": "2026-12-26",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-26T12:29:13+00:00"
+  },
+  {
+   "company": "GlobalFoundries",
+   "id": "11956-3021931798239601-S",
+   "title": "GlobalFoundries Management Services GmbH & Co. KG: Elektronikingenieur*in für Reparaturwerkstatt",
+   "employer": "GlobalFoundries Management Services GmbH & Co. KG",
+   "location": "Dresden, Sachsen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-3021931798239601-S",
+   "posted": "2026-12-26",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-26T12:29:13+00:00"
+  },
   {
    "company": "Akkodis",
    "id": "12634-BB-648760-7878-3102-S",
@@ -7047,7 +7107,8 @@
    "posted": "",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-12-25T00:44:00+00:00"
+   "first_seen": "2026-12-25T00:44:00+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Bertrandt (Stuttgart region)",
@@ -8067,7 +8128,8 @@
    "posted": "2026-12-24",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-24T00:28:05+00:00"
+   "first_seen": "2026-12-24T00:28:05+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Thales (Workday, Germany)",
@@ -11544,8 +11606,7 @@
    "posted": "2026-12-11",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-12-23T00:42:17+00:00",
-   "closed_at": "2026-12-26T06:41:26+00:00"
+   "first_seen": "2026-12-23T00:42:17+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -12377,8 +12438,7 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-12-22T18:27:51+00:00",
-   "closed_at": "2026-12-26T00:42:48+00:00"
+   "first_seen": "2026-12-22T18:27:51+00:00"
   },
   {
    "company": "The Exploration Company",
@@ -16297,7 +16357,8 @@
    "posted": "2026-12-21",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-21T12:29:47+00:00"
+   "first_seen": "2026-12-21T12:29:47+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Ferchau (Stuttgart region)",
@@ -20060,7 +20121,8 @@
    "posted": "2026-12-18",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-18T12:29:12+00:00"
+   "first_seen": "2026-12-18T12:29:12+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Landeshauptstadt Stuttgart",
@@ -20788,8 +20850,7 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-12-18T12:29:12+00:00",
-   "closed_at": "2026-12-26T00:42:48+00:00"
+   "first_seen": "2026-12-18T12:29:12+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -22335,7 +22396,8 @@
    "posted": "2026-12-18",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-18T00:27:36+00:00"
+   "first_seen": "2026-12-18T00:27:36+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Jenoptik",
@@ -22347,7 +22409,8 @@
    "posted": "2026-12-18",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-18T00:27:36+00:00"
+   "first_seen": "2026-12-18T00:27:36+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Jenoptik",
@@ -22359,7 +22422,8 @@
    "posted": "2026-12-18",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-18T00:27:36+00:00"
+   "first_seen": "2026-12-18T00:27:36+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Jenoptik",
@@ -22371,7 +22435,8 @@
    "posted": "2026-12-18",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-18T00:27:36+00:00"
+   "first_seen": "2026-12-18T00:27:36+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Jenoptik",
@@ -22383,7 +22448,8 @@
    "posted": "2026-12-18",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-18T00:27:36+00:00"
+   "first_seen": "2026-12-18T00:27:36+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Jenoptik",
@@ -22395,7 +22461,8 @@
    "posted": "2026-12-18",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-18T00:27:36+00:00"
+   "first_seen": "2026-12-18T00:27:36+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Jenoptik",
@@ -22407,7 +22474,8 @@
    "posted": "2026-12-18",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-18T00:27:36+00:00"
+   "first_seen": "2026-12-18T00:27:36+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Jenoptik",
@@ -22419,7 +22487,8 @@
    "posted": "2026-12-18",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-18T00:27:36+00:00"
+   "first_seen": "2026-12-18T00:27:36+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Jenoptik",
@@ -22431,7 +22500,8 @@
    "posted": "2026-12-18",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-18T00:27:36+00:00"
+   "first_seen": "2026-12-18T00:27:36+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Jenoptik",
@@ -22443,7 +22513,8 @@
    "posted": "2026-12-18",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-18T00:27:36+00:00"
+   "first_seen": "2026-12-18T00:27:36+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Jenoptik",
@@ -22455,7 +22526,8 @@
    "posted": "2026-12-18",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-18T00:27:36+00:00"
+   "first_seen": "2026-12-18T00:27:36+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Hensoldt",
@@ -22933,8 +23005,7 @@
    "posted": "2026-12-17",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-12-17T18:25:11+00:00",
-   "closed_at": "2026-12-26T06:41:26+00:00"
+   "first_seen": "2026-12-17T18:25:11+00:00"
   },
   {
    "company": "Schuler",
@@ -23203,7 +23274,8 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-12-17T18:25:11+00:00"
+   "first_seen": "2026-12-17T18:25:11+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Siemens",
@@ -24126,8 +24198,7 @@
    "posted": "2026-12-17",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-12-17T12:28:29+00:00",
-   "closed_at": "2026-12-26T06:41:26+00:00"
+   "first_seen": "2026-12-17T12:28:29+00:00"
   },
   {
    "company": "Dekra",
@@ -25664,8 +25735,7 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-12-16T18:25:01+00:00",
-   "closed_at": "2026-12-26T06:30:59+00:00"
+   "first_seen": "2026-12-16T18:25:01+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -25676,8 +25746,7 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-12-16T18:25:01+00:00",
-   "closed_at": "2026-12-26T06:30:59+00:00"
+   "first_seen": "2026-12-16T18:25:01+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -25688,8 +25757,7 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-12-16T18:25:01+00:00",
-   "closed_at": "2026-12-26T06:30:59+00:00"
+   "first_seen": "2026-12-16T18:25:01+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -26698,8 +26766,7 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-12-16T12:29:27+00:00",
-   "closed_at": "2026-12-25T18:27:11+00:00"
+   "first_seen": "2026-12-16T12:29:27+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -26710,8 +26777,7 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-12-16T12:29:27+00:00",
-   "closed_at": "2026-12-25T18:27:11+00:00"
+   "first_seen": "2026-12-16T12:29:27+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -26722,8 +26788,7 @@
    "posted": "",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-12-16T12:29:27+00:00",
-   "closed_at": "2026-12-25T12:28:27+00:00"
+   "first_seen": "2026-12-16T12:29:27+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -29345,7 +29410,8 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-12-15T18:33:15+00:00"
+   "first_seen": "2026-12-15T18:33:15+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Siemens",
@@ -36738,7 +36804,8 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-12-14T14:21:02+00:00"
+   "first_seen": "2026-12-14T14:21:02+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Siemens",
@@ -36760,7 +36827,8 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-12-14T14:21:02+00:00"
+   "first_seen": "2026-12-14T14:21:02+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Siemens",
@@ -37498,8 +37566,7 @@
    "posted": "2026-12-11",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-12-12T09:43:00+00:00",
-   "closed_at": "2026-12-26T06:41:26+00:00"
+   "first_seen": "2026-12-12T09:43:00+00:00"
   },
   {
    "company": "Mercedes",
@@ -37658,7 +37725,8 @@
    "posted": "2026-12-12",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-12T06:06:11+00:00"
+   "first_seen": "2026-12-12T06:06:11+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "The Exploration Company",
@@ -38549,19 +38617,6 @@
    "closed_at": "2026-12-16T12:29:27+00:00"
   },
   {
-   "company": "Walter",
-   "id": "12322-UUJLIK7Y4QQGLN8V-S",
-   "title": "Mechatroniker (m/w/d) Siemens AG",
-   "employer": "Walter-Fach-Kraft GmbH & Co. KG",
-   "location": "Frankfurt am Main, Hessen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12322-UUJLIK7Y4QQGLN8V-S",
-   "posted": "2026-12-11",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-11T15:17:49+00:00",
-   "closed_at": "2026-12-12T09:43:00+00:00"
-  },
-  {
    "company": "SYNERGIE Personal",
    "id": "12704-THIAWLPLTWFYYITX-S",
    "title": "Mechatroniker (m/w/d) Schiffbau",
@@ -39368,8 +39423,7 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-12-11T15:17:49+00:00",
-   "closed_at": "2026-12-26T00:42:48+00:00"
+   "first_seen": "2026-12-11T15:17:49+00:00"
   },
   {
    "company": "Siemens",
@@ -39402,7 +39456,8 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-12-11T15:17:49+00:00"
+   "first_seen": "2026-12-11T15:17:49+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Siemens",
@@ -41564,7 +41619,8 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-12-10T22:56:58+00:00"
+   "first_seen": "2026-12-10T22:56:58+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -41690,7 +41746,8 @@
    "posted": "2026-12-10",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-10T06:24:25+00:00"
+   "first_seen": "2026-12-10T06:24:25+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Heckler & Koch",
@@ -42072,19 +42129,6 @@
    "closed_at": "2026-12-14T14:21:02+00:00"
   },
   {
-   "company": "SYNERGIE Personal",
-   "id": "11949-17442554-S",
-   "title": "Zerspanungsmechaniker/in",
-   "employer": "SYNERGIE Personal Austria GmbH",
-   "location": "Weiz, Steiermark",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11949-17442554-S",
-   "posted": "2026-12-09",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-10T03:14:41+00:00",
-   "closed_at": "2026-12-12T09:43:00+00:00"
-  },
-  {
    "company": "Bundeswehr (Bundeswehr-Karriere)",
    "id": "14225-ae181d97c8414c68-S",
    "title": "Versorgungstechniker (m/w/d)",
@@ -42236,32 +42280,6 @@
    "closed_at": "2026-12-18T18:26:59+00:00"
   },
   {
-   "company": "SYNERGIE Personal",
-   "id": "11949-17443307-S",
-   "title": "Produktionstechnologe/-technologin",
-   "employer": "SYNERGIE Personal Austria GmbH",
-   "location": "Schwanenstadt, Oberoesterreich",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11949-17443307-S",
-   "posted": "2026-12-09",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-10T03:14:41+00:00",
-   "closed_at": "2026-12-12T09:43:00+00:00"
-  },
-  {
-   "company": "SYNERGIE Personal",
-   "id": "11949-17438767-S",
-   "title": "Produktionstechnologe/-technologin",
-   "employer": "SYNERGIE Personal Austria GmbH",
-   "location": "Linz, Oberoesterreich",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11949-17438767-S",
-   "posted": "2026-12-09",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-10T03:14:41+00:00",
-   "closed_at": "2026-12-12T09:43:00+00:00"
-  },
-  {
    "company": "Impact",
    "id": "10001-1004134656-S",
    "title": "Produktionsmitarbeiter in der Kunststofftechnik (m/w/d) - 15,56 € / Stunde",
@@ -42296,8 +42314,7 @@
    "posted": "2026-12-09",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-10T03:14:41+00:00",
-   "closed_at": "2026-12-25T06:33:08+00:00"
+   "first_seen": "2026-12-10T03:14:41+00:00"
   },
   {
    "company": "Walter",
@@ -43585,19 +43602,6 @@
    "closed_at": "2026-12-13T04:35:05+00:00"
   },
   {
-   "company": "Dekra",
-   "id": "11119-5020450758-S",
-   "title": "Integration Test Engineer (w/m/d)",
-   "employer": "DEKRA Arbeit GmbH",
-   "location": "Bremen, Bremen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11119-5020450758-S",
-   "posted": "2026-12-09",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-09T11:35:52+00:00",
-   "closed_at": "2026-12-12T09:43:00+00:00"
-  },
-  {
    "company": "Bundesagentur für Arbeit (technical posts)",
    "id": "12814-13836299-S",
    "title": "Ingenieur*in (w/m/d) für den Technischen Beratungsdienst (",
@@ -43868,8 +43872,7 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-12-09T11:35:52+00:00",
-   "closed_at": "2026-12-26T00:42:48+00:00"
+   "first_seen": "2026-12-09T11:35:52+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -46074,19 +46077,6 @@
    "closed_at": "2026-12-21T12:29:47+00:00"
   },
   {
-   "company": "Deutsche Bahn",
-   "id": "12456-1661600-1-S",
-   "title": "Projektleiter:in HLS",
-   "employer": "Deutsche Bahn AG",
-   "location": "Frankfurt am Main, Hessen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12456-1661600-1-S",
-   "posted": "2026-12-07",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-08T02:11:26+00:00",
-   "closed_at": "2026-12-12T09:43:00+00:00"
-  },
-  {
    "company": "Robert Bosch",
    "id": "15986-REF302639E-6a829ea-S",
    "title": "Projektleiter/in (w/m/div.) Volkswagen Group",
@@ -46159,19 +46149,6 @@
    "src": "agency",
    "first_seen": "2026-12-08T02:11:26+00:00",
    "closed_at": "2026-12-21T18:26:34+00:00"
-  },
-  {
-   "company": "Deutsche Bahn",
-   "id": "12456-1661608-1-S",
-   "title": "Projektingenieur:in Projektmanagement Leit- und Sicherungstechnik und Telekommunikation",
-   "employer": "Deutsche Bahn AG",
-   "location": "Karlsruhe, Baden, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12456-1661608-1-S",
-   "posted": "2026-12-07",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-08T02:11:26+00:00",
-   "closed_at": "2026-12-12T09:43:00+00:00"
   },
   {
    "company": "Haufe",
@@ -46285,19 +46262,6 @@
   },
   {
    "company": "Deutsche Bahn",
-   "id": "12456-1661440-1-S",
-   "title": "Planungsingenieur:in Spezialist:in Elektrotechnik (w/m/d)",
-   "employer": "Deutsche Bahn AG",
-   "location": "Hannover, Niedersachsen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12456-1661440-1-S",
-   "posted": "2026-12-07",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-08T02:11:26+00:00",
-   "closed_at": "2026-12-12T09:43:00+00:00"
-  },
-  {
-   "company": "Deutsche Bahn",
    "id": "12456-1661431-1-S",
    "title": "Planungsingenieur:in Spezialist Leit- und Sicherungstechnik",
    "employer": "Deutsche Bahn AG",
@@ -46357,19 +46321,6 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-12-08T02:11:26+00:00"
-  },
-  {
-   "company": "Deutsche Bahn",
-   "id": "12456-1661601-1-S",
-   "title": "Mechatroniker:in Instandhaltung Fahrzeuge",
-   "employer": "Deutsche Bahn AG",
-   "location": "Neubrandenburg, Mecklenburg, Mecklenburg Vorpommern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12456-1661601-1-S",
-   "posted": "2026-12-07",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-08T02:11:26+00:00",
-   "closed_at": "2026-12-12T09:43:00+00:00"
   },
   {
    "company": "Leonhard Weiss",
@@ -46504,19 +46455,6 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-12-08T02:11:26+00:00"
-  },
-  {
-   "company": "Deutsche Bahn",
-   "id": "12456-1661611-1-S",
-   "title": "Elektroniker:in / Elektriker:in / Mechatroniker:in für eine Qualifizierung als Signalmechaniker:in",
-   "employer": "Deutsche Bahn AG",
-   "location": "Bremerhaven, Bremen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12456-1661611-1-S",
-   "posted": "2026-12-07",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-08T02:11:26+00:00",
-   "closed_at": "2026-12-12T09:43:00+00:00"
   },
   {
    "company": "EY",
@@ -47704,7 +47642,8 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-12-06T20:39:44+00:00"
+   "first_seen": "2026-12-06T20:39:44+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "GlobalFoundries",
@@ -47716,7 +47655,8 @@
    "posted": "2026-12-06",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-06T07:42:44+00:00"
+   "first_seen": "2026-12-06T07:42:44+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "GlobalFoundries",
@@ -47728,7 +47668,8 @@
    "posted": "2026-12-06",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-06T07:42:44+00:00"
+   "first_seen": "2026-12-06T07:42:44+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "GlobalFoundries",
@@ -47740,7 +47681,8 @@
    "posted": "2026-12-06",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-06T07:42:44+00:00"
+   "first_seen": "2026-12-06T07:42:44+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "CERN",
@@ -48639,7 +48581,7 @@
    "first_seen": "2026-12-04T13:59:00+00:00"
   },
   {
-   "company": "Airbus Defence and Space Friedrichshafen",
+   "company": "Airbus Defence and Space",
    "id": "16947-988358004-S",
    "title": "New Connectivity Design Hub Engineer (d/f/m)",
    "employer": "Airbus Defence and Space GmbH",
@@ -48651,7 +48593,7 @@
    "first_seen": "2026-12-04T13:59:00+00:00"
   },
   {
-   "company": "Airbus Defence and Space",
+   "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-988358004-S",
    "title": "New Connectivity Design Hub Engineer (d/f/m)",
    "employer": "Airbus Defence and Space GmbH",
@@ -48685,19 +48627,6 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-12-04T13:59:00+00:00"
-  },
-  {
-   "company": "Walter",
-   "id": "12322-FHTXPNMGYAT2ROWW-S",
-   "title": "Mitarbeiter (m/w/d) Lebensmittelproduktion",
-   "employer": "Walter-Fach-Kraft Industrie GmbH",
-   "location": "Reinsdorf bei Zwickau, Sachsen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12322-FHTXPNMGYAT2ROWW-S",
-   "posted": "2026-12-04",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-04T13:59:00+00:00",
-   "closed_at": "2026-12-12T09:43:00+00:00"
   },
   {
    "company": "Bundeswehr (Bundeswehr-Karriere)",
@@ -48859,19 +48788,6 @@
    "closed_at": "2026-12-13T04:35:05+00:00"
   },
   {
-   "company": "Airbus Operations",
-   "id": "16947-988389080-S",
-   "title": "Maler, Lackierer und Verfahrensmechaniker für die A320 Single Aisle / Final Assembly Line  (d/m/w)",
-   "employer": "Airbus Operations GmbH Werk Bremen",
-   "location": "Hamburg, Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-988389080-S",
-   "posted": "2026-12-04",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-04T13:59:00+00:00",
-   "closed_at": "2026-12-21T12:29:47+00:00"
-  },
-  {
    "company": "Airbus (Hamburg)",
    "id": "16947-988389080-S",
    "title": "Maler, Lackierer und Verfahrensmechaniker für die A320 Single Aisle / Final Assembly Line  (d/m/w)",
@@ -48883,6 +48799,19 @@
    "src": "agency",
    "first_seen": "2026-12-04T13:59:00+00:00",
    "closed_at": "2026-12-21T10:38:04+00:00"
+  },
+  {
+   "company": "Airbus Operations",
+   "id": "16947-988389080-S",
+   "title": "Maler, Lackierer und Verfahrensmechaniker für die A320 Single Aisle / Final Assembly Line  (d/m/w)",
+   "employer": "Airbus Operations GmbH Werk Bremen",
+   "location": "Hamburg, Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-988389080-S",
+   "posted": "2026-12-04",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-04T13:59:00+00:00",
+   "closed_at": "2026-12-21T12:29:47+00:00"
   },
   {
    "company": "Franz & Wach Personalservice",
@@ -49793,20 +49722,6 @@
    "closed_at": "2026-12-23T00:42:17+00:00"
   },
   {
-   "company": "IABG",
-   "id": "10001-1003743464-S",
-   "title": "Mechatroniker / Industriemechaniker / Mechaniker (m/w/d) im Raumfahrttestzentrum",
-   "employer": "IABG Industrieanlagen Betriebs-GmbH",
-   "location": "Ottobrunn, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003743464-S",
-   "posted": "2026-09-22",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-04T13:59:00+00:00",
-   "seed": true,
-   "closed_at": "2026-12-12T09:43:00+00:00"
-  },
-  {
    "company": "PLATH",
    "id": "16483-0067490382-S",
    "title": "Strategischer Einkäufer (d/m/w) – Elektronik Produktion",
@@ -50079,8 +49994,7 @@
    "posted": "",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-12-04T13:59:00+00:00",
-   "closed_at": "2026-12-26T00:42:48+00:00"
+   "first_seen": "2026-12-04T13:59:00+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -50091,8 +50005,7 @@
    "posted": "",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-12-04T13:59:00+00:00",
-   "closed_at": "2026-12-26T00:42:48+00:00"
+   "first_seen": "2026-12-04T13:59:00+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -50115,8 +50028,7 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-12-04T13:59:00+00:00",
-   "closed_at": "2026-12-26T00:42:48+00:00"
+   "first_seen": "2026-12-04T13:59:00+00:00"
   },
   {
    "company": "Siemens",
@@ -51461,7 +51373,8 @@
    "posted": "",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-12-04T08:02:21+00:00"
+   "first_seen": "2026-12-04T08:02:21+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Siemens",
@@ -51483,7 +51396,8 @@
    "posted": "",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-12-04T08:02:21+00:00"
+   "first_seen": "2026-12-04T08:02:21+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Siemens",
@@ -53436,7 +53350,8 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-12-03T07:35:40+00:00"
+   "first_seen": "2026-12-03T07:35:40+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Siemens",
@@ -54321,19 +54236,6 @@
    "first_seen": "2026-12-02T02:46:44+00:00"
   },
   {
-   "company": "Deutsche Bahn",
-   "id": "12456-1659576-1-S",
-   "title": "Teamleiter:in im Konstruktiven Ingenieurbau",
-   "employer": "Deutsche Bahn AG",
-   "location": "Osnabrück, Niedersachsen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12456-1659576-1-S",
-   "posted": "2026-12-01",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-02T02:46:44+00:00",
-   "closed_at": "2026-12-12T09:43:00+00:00"
-  },
-  {
    "company": "Testo",
    "id": "10001-1004095427-S",
    "title": "Servicetechniker Kalibrierung Pharma- und Biotechnologie (m/w/d)",
@@ -54743,8 +54645,7 @@
    "posted": "2026-12-01",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-12-02T02:46:44+00:00",
-   "closed_at": "2026-12-26T06:41:26+00:00"
+   "first_seen": "2026-12-02T02:46:44+00:00"
   },
   {
    "company": "Jenoptik",
@@ -55135,8 +55036,7 @@
    "posted": "",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-12-02T02:46:44+00:00",
-   "closed_at": "2026-12-26T00:42:48+00:00"
+   "first_seen": "2026-12-02T02:46:44+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -55147,7 +55047,8 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-12-02T02:46:44+00:00"
+   "first_seen": "2026-12-02T02:46:44+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -55170,8 +55071,7 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-12-02T02:46:44+00:00",
-   "closed_at": "2026-12-25T18:27:11+00:00"
+   "first_seen": "2026-12-02T02:46:44+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -55182,8 +55082,7 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-12-02T02:46:44+00:00",
-   "closed_at": "2026-12-25T18:27:11+00:00"
+   "first_seen": "2026-12-02T02:46:44+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -55194,8 +55093,7 @@
    "posted": "",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-12-02T02:46:44+00:00",
-   "closed_at": "2026-12-26T00:42:48+00:00"
+   "first_seen": "2026-12-02T02:46:44+00:00"
   },
   {
    "company": "Siemens",
@@ -55507,7 +55405,8 @@
    "posted": "2026-12-01",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-01T12:05:59+00:00"
+   "first_seen": "2026-12-01T12:05:59+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "TKMS",
@@ -56894,8 +56793,7 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-12-01T02:19:36+00:00",
-   "closed_at": "2026-12-25T18:27:11+00:00"
+   "first_seen": "2026-12-01T02:19:36+00:00"
   },
   {
    "company": "Siemens",
@@ -56928,8 +56826,7 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-12-01T02:19:36+00:00",
-   "closed_at": "2026-12-25T18:27:11+00:00"
+   "first_seen": "2026-12-01T02:19:36+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -56952,8 +56849,7 @@
    "posted": "",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-12-01T02:19:36+00:00",
-   "closed_at": "2026-12-25T18:27:11+00:00"
+   "first_seen": "2026-12-01T02:19:36+00:00"
   },
   {
    "company": "Siemens",
@@ -57862,7 +57758,8 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-11-28T07:57:36+00:00"
+   "first_seen": "2026-11-28T07:57:36+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -57885,7 +57782,8 @@
    "posted": "2026-11-28",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-28T02:55:28+00:00"
+   "first_seen": "2026-11-28T02:55:28+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "ESA",
@@ -59559,8 +59457,7 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-11-26T21:41:27+00:00",
-   "closed_at": "2026-12-26T00:42:48+00:00"
+   "first_seen": "2026-11-26T21:41:27+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -59594,8 +59491,7 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-11-26T21:41:27+00:00",
-   "closed_at": "2026-12-25T18:27:11+00:00"
+   "first_seen": "2026-11-26T21:41:27+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -59606,7 +59502,8 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-11-26T21:41:27+00:00"
+   "first_seen": "2026-11-26T21:41:27+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Hensoldt",
@@ -59912,7 +59809,8 @@
    "posted": "2026-11-26",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-26T08:29:55+00:00"
+   "first_seen": "2026-11-26T08:29:55+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Bosch",
@@ -60961,7 +60859,8 @@
    "posted": "",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-11-25T08:45:55+00:00"
+   "first_seen": "2026-11-25T08:45:55+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Hensoldt",
@@ -61018,7 +60917,8 @@
    "posted": "2026-11-25",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-11-25T05:21:32+00:00"
+   "first_seen": "2026-11-25T05:21:32+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Jenoptik",
@@ -61030,7 +60930,8 @@
    "posted": "2026-11-25",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-25T05:21:32+00:00"
+   "first_seen": "2026-11-25T05:21:32+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Hensoldt (Ulm/Oberkochen)",
@@ -61124,8 +61025,7 @@
    "posted": "2026-12-23",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-11-24T22:32:38+00:00",
-   "closed_at": "2026-12-26T06:41:26+00:00"
+   "first_seen": "2026-11-24T22:32:38+00:00"
   },
   {
    "company": "Bürkert Fluid Control Systems",
@@ -61405,8 +61305,7 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-11-24T22:32:38+00:00",
-   "closed_at": "2026-12-26T00:42:48+00:00"
+   "first_seen": "2026-11-24T22:32:38+00:00"
   },
   {
    "company": "Isar Aerospace",
@@ -62797,7 +62696,8 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-11-23T07:48:00+00:00"
+   "first_seen": "2026-11-23T07:48:00+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -62898,7 +62798,8 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-11-23T07:48:00+00:00"
+   "first_seen": "2026-11-23T07:48:00+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -62944,7 +62845,8 @@
    "posted": "2026-10-30",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-22T23:30:31+00:00"
+   "first_seen": "2026-11-22T23:30:31+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Jenoptik",
@@ -62956,7 +62858,8 @@
    "posted": "2026-10-21",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-22T23:30:31+00:00"
+   "first_seen": "2026-11-22T23:30:31+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Jenoptik",
@@ -62968,7 +62871,8 @@
    "posted": "2026-09-17",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-22T23:30:31+00:00"
+   "first_seen": "2026-11-22T23:30:31+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Jenoptik",
@@ -62980,7 +62884,8 @@
    "posted": "2026-09-03",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-22T23:30:31+00:00"
+   "first_seen": "2026-11-22T23:30:31+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Hensoldt",
@@ -63648,7 +63553,7 @@
    "closed_at": "2026-12-15T12:36:55+00:00"
   },
   {
-   "company": "Airbus Defence and Space Friedrichshafen",
+   "company": "Airbus (Hamburg)",
    "id": "16947-985059618-S",
    "title": "System Safety Engineer (d/f/m)",
    "employer": "Airbus Defence and Space GmbH",
@@ -63661,7 +63566,7 @@
    "seed": true
   },
   {
-   "company": "Airbus (Hamburg)",
+   "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-985059618-S",
    "title": "System Safety Engineer (d/f/m)",
    "employer": "Airbus Defence and Space GmbH",
@@ -63901,6 +63806,18 @@
    "closed_at": "2026-12-17T09:12:07+00:00"
   },
   {
+   "company": "FACC",
+   "id": "11949-17407876-S",
+   "title": "Projektleiter/in",
+   "employer": "FACC Operations GmbH",
+   "location": "Ried im Innkreis, Oberoesterreich",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11949-17407876-S",
+   "posted": "2026-11-19",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00"
+  },
+  {
    "company": "Bilfinger",
    "id": "11949-17426402-S",
    "title": "Projektleiter/in",
@@ -63943,18 +63860,6 @@
    "employer": "Wacker Neuson Linz GmbH",
    "location": "Hörsching, Oberoesterreich",
    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11949-17366496-S",
-   "posted": "2026-11-19",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00"
-  },
-  {
-   "company": "FACC",
-   "id": "11949-17407876-S",
-   "title": "Projektleiter/in",
-   "employer": "FACC Operations GmbH",
-   "location": "Ried im Innkreis, Oberoesterreich",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11949-17407876-S",
    "posted": "2026-11-19",
    "match": 1,
    "src": "agency",
@@ -64027,20 +63932,6 @@
    "closed_at": "2026-12-18T12:29:12+00:00"
   },
   {
-   "company": "Airbus Operations",
-   "id": "16947-984751367-S",
-   "title": "Electromagnetic Hazards Lightning Direct Effects Engineer (d/f/m)",
-   "employer": "Airbus Operations GmbH Werk Bremen",
-   "location": "Hamburg, Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-984751367-S",
-   "posted": "2026-11-19",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true,
-   "closed_at": "2026-12-18T12:29:12+00:00"
-  },
-  {
    "company": "Airbus (Hamburg)",
    "id": "16947-984751367-S",
    "title": "Electromagnetic Hazards Lightning Direct Effects Engineer (d/f/m)",
@@ -64053,6 +63944,20 @@
    "first_seen": "2026-11-22T19:38:54+00:00",
    "seed": true,
    "closed_at": "2026-12-18T10:36:17+00:00"
+  },
+  {
+   "company": "Airbus Operations",
+   "id": "16947-984751367-S",
+   "title": "Electromagnetic Hazards Lightning Direct Effects Engineer (d/f/m)",
+   "employer": "Airbus Operations GmbH Werk Bremen",
+   "location": "Hamburg, Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-984751367-S",
+   "posted": "2026-11-19",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "seed": true,
+   "closed_at": "2026-12-18T12:29:12+00:00"
   },
   {
    "company": "Fraunhofer (Luft- und Raumfahrt)",
@@ -64639,6 +64544,19 @@
    "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
+   "company": "Airbus Defence and Space",
+   "id": "16947-983955180-S",
+   "title": "RISK & PERFORMANCE PROJECT MANAGER (D/M/F)",
+   "employer": "Airbus Defence and Space GmbH",
+   "location": "Donauwörth, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-983955180-S",
+   "posted": "2026-11-16",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "closed_at": "2026-12-22T06:42:35+00:00"
+  },
+  {
    "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-983955180-S",
    "title": "RISK & PERFORMANCE PROJECT MANAGER (D/M/F)",
@@ -64651,19 +64569,6 @@
    "first_seen": "2026-11-22T19:38:54+00:00",
    "seed": true,
    "closed_at": "2026-12-22T06:33:49+00:00"
-  },
-  {
-   "company": "Airbus Defence and Space",
-   "id": "16947-983955180-S",
-   "title": "RISK & PERFORMANCE PROJECT MANAGER (D/M/F)",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "Donauwörth, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-983955180-S",
-   "posted": "2026-11-16",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "closed_at": "2026-12-22T06:42:35+00:00"
   },
   {
    "company": "Brunel (Stuttgart region)",
@@ -65988,7 +65893,7 @@
    "seed": true
   },
   {
-   "company": "Airbus Defence and Space Friedrichshafen",
+   "company": "Airbus Defence and Space (Munich/Ottobrunn)",
    "id": "16947-979710724-S",
    "title": "IT Cloud Engineer  (d/m/w)",
    "employer": "Airbus Defence and Space GmbH",
@@ -66001,7 +65906,7 @@
    "seed": true
   },
   {
-   "company": "Airbus Defence and Space (Munich/Ottobrunn)",
+   "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-979710724-S",
    "title": "IT Cloud Engineer  (d/m/w)",
    "employer": "Airbus Defence and Space GmbH",
@@ -66452,6 +66357,18 @@
    "seed": true
   },
   {
+   "company": "Airbus Defence and Space",
+   "id": "16947-977798221-S",
+   "title": "Project Manager Electronic Warfare Ground Systems (m/f/d)",
+   "employer": "Airbus Defence and Space GmbH",
+   "location": "Manching, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-977798221-S",
+   "posted": "2026-10-19",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00"
+  },
+  {
    "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-977798221-S",
    "title": "Project Manager Electronic Warfare Ground Systems (m/f/d)",
@@ -66463,18 +66380,6 @@
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00",
    "seed": true
-  },
-  {
-   "company": "Airbus Defence and Space",
-   "id": "16947-977798221-S",
-   "title": "Project Manager Electronic Warfare Ground Systems (m/f/d)",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "Manching, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-977798221-S",
-   "posted": "2026-10-19",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
    "company": "OHB (Bremen)",
@@ -66839,19 +66744,6 @@
    "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
-   "company": "Airbus Defence and Space Friedrichshafen",
-   "id": "16947-976249940-S",
-   "title": "Qualitätsprüfer (D/M/W)",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "Hamburg, Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-976249940-S",
-   "posted": "2026-10-12",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true
-  },
-  {
    "company": "Airbus (Hamburg)",
    "id": "16947-976249940-S",
    "title": "Qualitätsprüfer (D/M/W)",
@@ -66866,17 +66758,16 @@
   },
   {
    "company": "Airbus Defence and Space Friedrichshafen",
-   "id": "16947-976237853-S",
-   "title": "Project Manager (d/m/w) Integrated Air and Missile Defence",
+   "id": "16947-976249940-S",
+   "title": "Qualitätsprüfer (D/M/W)",
    "employer": "Airbus Defence and Space GmbH",
-   "location": "Ulm, Donau, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-976237853-S",
+   "location": "Hamburg, Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-976249940-S",
    "posted": "2026-10-12",
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true,
-   "closed_at": "2026-12-22T18:27:51+00:00"
+   "seed": true
   },
   {
    "company": "Airbus Defence and Space",
@@ -66890,6 +66781,20 @@
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00",
    "closed_at": "2026-12-22T14:36:23+00:00"
+  },
+  {
+   "company": "Airbus Defence and Space Friedrichshafen",
+   "id": "16947-976237853-S",
+   "title": "Project Manager (d/m/w) Integrated Air and Missile Defence",
+   "employer": "Airbus Defence and Space GmbH",
+   "location": "Ulm, Donau, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-976237853-S",
+   "posted": "2026-10-12",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "seed": true,
+   "closed_at": "2026-12-22T18:27:51+00:00"
   },
   {
    "company": "Lufthansa Technik",
@@ -67153,6 +67058,18 @@
    "seed": true
   },
   {
+   "company": "Airbus Defence and Space",
+   "id": "16947-975633461-S",
+   "title": "Senior Project Manager Defence - Air C2 (d/f/m)",
+   "employer": "Airbus Defence and Space GmbH",
+   "location": "Immenstaad am Bodensee, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-975633461-S",
+   "posted": "2026-10-08",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00"
+  },
+  {
    "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-975633461-S",
    "title": "Senior Project Manager Defence - Air C2 (d/f/m)",
@@ -67164,18 +67081,6 @@
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00",
    "seed": true
-  },
-  {
-   "company": "Airbus Defence and Space",
-   "id": "16947-975633461-S",
-   "title": "Senior Project Manager Defence - Air C2 (d/f/m)",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "Immenstaad am Bodensee, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-975633461-S",
-   "posted": "2026-10-08",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
    "company": "OHB (Bremen)",
@@ -67318,19 +67223,6 @@
    "seed": true
   },
   {
-   "company": "Rolls-Royce Deutschland",
-   "id": "10001-1003820316-S",
-   "title": "Mitarbeiter Motorenmontage BR 4000 - unbefristet und befristet (m/w/d)",
-   "employer": "Rolls-Royce Deutschland Ltd & Co. KG",
-   "location": "Friedrichshafen, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003820316-S",
-   "posted": "2026-10-07",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true
-  },
-  {
    "company": "Rolls-Royce",
    "id": "10001-1003820316-S",
    "title": "Mitarbeiter Motorenmontage BR 4000 - unbefristet und befristet (m/w/d)",
@@ -67344,11 +67236,11 @@
   },
   {
    "company": "Rolls-Royce Deutschland",
-   "id": "10001-1003819893-S",
-   "title": "Mitarbeiter (m/w/d) für unsere Motoren und Boxenmontage BR 4000",
+   "id": "10001-1003820316-S",
+   "title": "Mitarbeiter Motorenmontage BR 4000 - unbefristet und befristet (m/w/d)",
    "employer": "Rolls-Royce Deutschland Ltd & Co. KG",
    "location": "Friedrichshafen, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003819893-S",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003820316-S",
    "posted": "2026-10-07",
    "match": 1,
    "src": "agency",
@@ -67366,6 +67258,19 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00"
+  },
+  {
+   "company": "Rolls-Royce Deutschland",
+   "id": "10001-1003819893-S",
+   "title": "Mitarbeiter (m/w/d) für unsere Motoren und Boxenmontage BR 4000",
+   "employer": "Rolls-Royce Deutschland Ltd & Co. KG",
+   "location": "Friedrichshafen, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003819893-S",
+   "posted": "2026-10-07",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "seed": true
   },
   {
    "company": "Würth",
@@ -68335,7 +68240,7 @@
    "closed_at": "2026-12-18T18:26:59+00:00"
   },
   {
-   "company": "Airbus Operations",
+   "company": "Airbus (Hamburg)",
    "id": "16947-971063638-S",
    "title": "Process & Performance Manager - Technical Integration & SAP S/4HANA (d/f/m)",
    "employer": "Airbus Operations GmbH Werk Bremen",
@@ -68348,7 +68253,7 @@
    "seed": true
   },
   {
-   "company": "Airbus (Hamburg)",
+   "company": "Airbus Operations",
    "id": "16947-971063638-S",
    "title": "Process & Performance Manager - Technical Integration & SAP S/4HANA (d/f/m)",
    "employer": "Airbus Operations GmbH Werk Bremen",
@@ -68494,19 +68399,6 @@
    "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
-   "company": "Rolls-Royce Deutschland",
-   "id": "10001-1003682985-S",
-   "title": "Mitarbeiter Motorenmontage BR 4000 - unbefristet und befristet (m/w/d)",
-   "employer": "Rolls-Royce Deutschland Ltd & Co. KG",
-   "location": "Friedrichshafen, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003682985-S",
-   "posted": "2026-09-10",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true
-  },
-  {
    "company": "Rolls-Royce",
    "id": "10001-1003682985-S",
    "title": "Mitarbeiter Motorenmontage BR 4000 - unbefristet und befristet (m/w/d)",
@@ -68520,11 +68412,11 @@
   },
   {
    "company": "Rolls-Royce Deutschland",
-   "id": "10001-1003682948-S",
-   "title": "Mitarbeiter (m/w/d) für unsere Motoren und Boxenmontage BR 4000",
+   "id": "10001-1003682985-S",
+   "title": "Mitarbeiter Motorenmontage BR 4000 - unbefristet und befristet (m/w/d)",
    "employer": "Rolls-Royce Deutschland Ltd & Co. KG",
    "location": "Friedrichshafen, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003682948-S",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003682985-S",
    "posted": "2026-09-10",
    "match": 1,
    "src": "agency",
@@ -68542,6 +68434,19 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00"
+  },
+  {
+   "company": "Rolls-Royce Deutschland",
+   "id": "10001-1003682948-S",
+   "title": "Mitarbeiter (m/w/d) für unsere Motoren und Boxenmontage BR 4000",
+   "employer": "Rolls-Royce Deutschland Ltd & Co. KG",
+   "location": "Friedrichshafen, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003682948-S",
+   "posted": "2026-09-10",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "seed": true
   },
   {
    "company": "Alten (Stuttgart region)",
@@ -68617,6 +68522,18 @@
    "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
+   "company": "Airbus Defence and Space",
+   "id": "16947-969063803-S",
+   "title": "Project Manager (d/m/w) Ground Based Air Defence",
+   "employer": "Airbus Defence and Space GmbH",
+   "location": "Ulm, Donau, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-969063803-S",
+   "posted": "2026-09-07",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00"
+  },
+  {
    "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-969063803-S",
    "title": "Project Manager (d/m/w) Ground Based Air Defence",
@@ -68628,18 +68545,6 @@
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00",
    "seed": true
-  },
-  {
-   "company": "Airbus Defence and Space",
-   "id": "16947-969063803-S",
-   "title": "Project Manager (d/m/w) Ground Based Air Defence",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "Ulm, Donau, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-969063803-S",
-   "posted": "2026-09-07",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
    "company": "Hoffmann",
@@ -68971,7 +68876,7 @@
    "closed_at": "2026-12-18T12:29:12+00:00"
   },
   {
-   "company": "Airbus Defence and Space Friedrichshafen",
+   "company": "Airbus Defence and Space (Munich/Ottobrunn)",
    "id": "16947-966127702-S",
    "title": "SAP BI Technology Specialist in Germany  (d/f/m)",
    "employer": "Airbus Defence and Space GmbH",
@@ -68984,7 +68889,7 @@
    "seed": true
   },
   {
-   "company": "Airbus Defence and Space (Munich/Ottobrunn)",
+   "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-966127702-S",
    "title": "SAP BI Technology Specialist in Germany  (d/f/m)",
    "employer": "Airbus Defence and Space GmbH",
@@ -69063,6 +68968,18 @@
    "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
+   "company": "Airbus Defence and Space",
+   "id": "16947-965827395-S",
+   "title": "Projektleiter Ground Support Equipment (d/w/m)",
+   "employer": "Airbus Defence and Space GmbH",
+   "location": "Manching, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-965827395-S",
+   "posted": "2026-08-24",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00"
+  },
+  {
    "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-965827395-S",
    "title": "Projektleiter Ground Support Equipment (d/w/m)",
@@ -69074,18 +68991,6 @@
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00",
    "seed": true
-  },
-  {
-   "company": "Airbus Defence and Space",
-   "id": "16947-965827395-S",
-   "title": "Projektleiter Ground Support Equipment (d/w/m)",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "Manching, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-965827395-S",
-   "posted": "2026-08-24",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
    "company": "Dynamit Nobel Defence",
@@ -69201,7 +69106,7 @@
    "seed": true
   },
   {
-   "company": "Airbus Defence and Space Friedrichshafen",
+   "company": "Airbus (Hamburg)",
    "id": "16947-963958075-S",
    "title": "F&DT Structural Analysis Engineer (d/f/m)",
    "employer": "Airbus Defence and Space GmbH",
@@ -69214,7 +69119,7 @@
    "seed": true
   },
   {
-   "company": "Airbus (Hamburg)",
+   "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-963958075-S",
    "title": "F&DT Structural Analysis Engineer (d/f/m)",
    "employer": "Airbus Defence and Space GmbH",
@@ -69253,19 +69158,6 @@
    "seed": true
   },
   {
-   "company": "Airbus Defence and Space Friedrichshafen",
-   "id": "16947-963094831-S",
-   "title": "Ausrüstungselektriker (d/m/w) für die Ausrüstungsmontage in Hamburg",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "Hamburg, Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-963094831-S",
-   "posted": "2026-08-11",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true
-  },
-  {
    "company": "Airbus Defence and Space",
    "id": "16947-963094831-S",
    "title": "Ausrüstungselektriker (d/m/w) für die Ausrüstungsmontage in Hamburg",
@@ -69279,6 +69171,19 @@
   },
   {
    "company": "Airbus (Hamburg)",
+   "id": "16947-963094831-S",
+   "title": "Ausrüstungselektriker (d/m/w) für die Ausrüstungsmontage in Hamburg",
+   "employer": "Airbus Defence and Space GmbH",
+   "location": "Hamburg, Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-963094831-S",
+   "posted": "2026-08-11",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "seed": true
+  },
+  {
+   "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-963094831-S",
    "title": "Ausrüstungselektriker (d/m/w) für die Ausrüstungsmontage in Hamburg",
    "employer": "Airbus Defence and Space GmbH",
@@ -69367,19 +69272,6 @@
    "closed_at": "2026-12-14T14:21:02+00:00"
   },
   {
-   "company": "Airbus Operations",
-   "id": "16947-962176442-S",
-   "title": "Prüfer (D/M/W) für Funktionstests Final Assembly Line",
-   "employer": "Airbus Operations GmbH Werk Bremen",
-   "location": "Hamburg, Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-962176442-S",
-   "posted": "2026-08-06",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true
-  },
-  {
    "company": "Airbus (Hamburg)",
    "id": "16947-962176442-S",
    "title": "Prüfer (D/M/W) für Funktionstests Final Assembly Line",
@@ -69394,17 +69286,16 @@
   },
   {
    "company": "Airbus Operations",
-   "id": "16947-962168090-S",
-   "title": "Maler, Lackierer und Verfahrensmechaniker für die A320 Single Aisle / Final Assembly Line  (d/m/w)",
+   "id": "16947-962176442-S",
+   "title": "Prüfer (D/M/W) für Funktionstests Final Assembly Line",
    "employer": "Airbus Operations GmbH Werk Bremen",
    "location": "Hamburg, Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-962168090-S",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-962176442-S",
    "posted": "2026-08-06",
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true,
-   "closed_at": "2026-12-14T14:21:02+00:00"
+   "seed": true
   },
   {
    "company": "Airbus (Hamburg)",
@@ -69421,6 +69312,20 @@
    "closed_at": "2026-12-14T17:10:56+00:00"
   },
   {
+   "company": "Airbus Operations",
+   "id": "16947-962168090-S",
+   "title": "Maler, Lackierer und Verfahrensmechaniker für die A320 Single Aisle / Final Assembly Line  (d/m/w)",
+   "employer": "Airbus Operations GmbH Werk Bremen",
+   "location": "Hamburg, Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-962168090-S",
+   "posted": "2026-08-06",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "seed": true,
+   "closed_at": "2026-12-14T14:21:02+00:00"
+  },
+  {
    "company": "Bosch",
    "id": "744000141647154",
    "title": "Projektleiter/-in in der Sicherheitstechnik (w/m/div.)",
@@ -69431,19 +69336,6 @@
    "src": "site",
    "first_seen": "2026-11-22T19:38:54+00:00",
    "closed_at": "2026-12-16T18:25:01+00:00"
-  },
-  {
-   "company": "Airbus Defence and Space Friedrichshafen",
-   "id": "16947-961564511-S",
-   "title": "Strukturmechaniker (d/m/w) für die Strukturmontage in Hamburg (Generische)",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "Hamburg, Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-961564511-S",
-   "posted": "2026-08-04",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true
   },
   {
    "company": "Airbus Defence and Space",
@@ -69459,6 +69351,19 @@
   },
   {
    "company": "Airbus (Hamburg)",
+   "id": "16947-961564511-S",
+   "title": "Strukturmechaniker (d/m/w) für die Strukturmontage in Hamburg (Generische)",
+   "employer": "Airbus Defence and Space GmbH",
+   "location": "Hamburg, Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-961564511-S",
+   "posted": "2026-08-04",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "seed": true
+  },
+  {
+   "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-961564511-S",
    "title": "Strukturmechaniker (d/m/w) für die Strukturmontage in Hamburg (Generische)",
    "employer": "Airbus Defence and Space GmbH",
@@ -69893,19 +69798,6 @@
    "seed": true
   },
   {
-   "company": "Airbus Defence and Space Friedrichshafen",
-   "id": "16947-957312658-S",
-   "title": "Zerspanungsmechaniker (m/w/d)",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "Donauwörth, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-957312658-S",
-   "posted": "2026-07-14",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true
-  },
-  {
    "company": "Airbus Defence and Space",
    "id": "16947-957312658-S",
    "title": "Zerspanungsmechaniker (m/w/d)",
@@ -69919,6 +69811,19 @@
   },
   {
    "company": "Airbus Defence and Space Friedrichshafen",
+   "id": "16947-957312658-S",
+   "title": "Zerspanungsmechaniker (m/w/d)",
+   "employer": "Airbus Defence and Space GmbH",
+   "location": "Donauwörth, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-957312658-S",
+   "posted": "2026-07-14",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "seed": true
+  },
+  {
+   "company": "Airbus Defence and Space (Munich/Ottobrunn)",
    "id": "16947-956959207-S",
    "title": "Lead Engineer Network Systems for Satellite Communication Systems (m/f/d)",
    "employer": "Airbus Defence and Space GmbH",
@@ -69931,7 +69836,7 @@
    "seed": true
   },
   {
-   "company": "Airbus Defence and Space (Munich/Ottobrunn)",
+   "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-956959207-S",
    "title": "Lead Engineer Network Systems for Satellite Communication Systems (m/f/d)",
    "employer": "Airbus Defence and Space GmbH",
@@ -69994,19 +69899,6 @@
    "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
-   "company": "Airbus Defence and Space Friedrichshafen",
-   "id": "16947-956112533-S",
-   "title": "Ausrüstungsmechaniker (d/m/w) für die Ausrüstungsmontage in Hamburg",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "Hamburg, Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-956112533-S",
-   "posted": "2026-07-08",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true
-  },
-  {
    "company": "Airbus Defence and Space",
    "id": "16947-956112533-S",
    "title": "Ausrüstungsmechaniker (d/m/w) für die Ausrüstungsmontage in Hamburg",
@@ -70020,6 +69912,19 @@
   },
   {
    "company": "Airbus (Hamburg)",
+   "id": "16947-956112533-S",
+   "title": "Ausrüstungsmechaniker (d/m/w) für die Ausrüstungsmontage in Hamburg",
+   "employer": "Airbus Defence and Space GmbH",
+   "location": "Hamburg, Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-956112533-S",
+   "posted": "2026-07-08",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "seed": true
+  },
+  {
+   "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-956112533-S",
    "title": "Ausrüstungsmechaniker (d/m/w) für die Ausrüstungsmontage in Hamburg",
    "employer": "Airbus Defence and Space GmbH",
@@ -70475,7 +70380,7 @@
    "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
-   "company": "Airbus Operations",
+   "company": "Airbus (Hamburg)",
    "id": "16947-941111555-S",
    "title": "Digital SAP Business Analyst - Quality (QM) (d/f/m)",
    "employer": "Airbus Operations GmbH Werk Bremen",
@@ -70488,7 +70393,7 @@
    "seed": true
   },
   {
-   "company": "Airbus (Hamburg)",
+   "company": "Airbus Operations",
    "id": "16947-941111555-S",
    "title": "Digital SAP Business Analyst - Quality (QM) (d/f/m)",
    "employer": "Airbus Operations GmbH Werk Bremen",
@@ -70636,6 +70541,19 @@
    "seed": true
   },
   {
+   "company": "Hensoldt (Ulm/Oberkochen)",
+   "id": "10000-1206067891-S",
+   "title": "Mitarbeiter Produktion Elektronikmontage (w/m/d) - Laichingen",
+   "employer": "HENSOLDT Sensors GmbH",
+   "location": "Laichingen, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1206067891-S",
+   "posted": "2026-04-02",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "seed": true
+  },
+  {
    "company": "Hensoldt (Stuttgart region)",
    "id": "10000-1206067891-S",
    "title": "Mitarbeiter Produktion Elektronikmontage (w/m/d) - Laichingen",
@@ -70650,19 +70568,6 @@
   },
   {
    "company": "Hensoldt Sensors",
-   "id": "10000-1206067891-S",
-   "title": "Mitarbeiter Produktion Elektronikmontage (w/m/d) - Laichingen",
-   "employer": "HENSOLDT Sensors GmbH",
-   "location": "Laichingen, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1206067891-S",
-   "posted": "2026-04-02",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true
-  },
-  {
-   "company": "Hensoldt (Ulm/Oberkochen)",
    "id": "10000-1206067891-S",
    "title": "Mitarbeiter Produktion Elektronikmontage (w/m/d) - Laichingen",
    "employer": "HENSOLDT Sensors GmbH",
@@ -71679,7 +71584,8 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-11-22T19:38:54+00:00"
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -71701,7 +71607,8 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-11-22T19:38:54+00:00"
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -71756,8 +71663,7 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "closed_at": "2026-12-25T18:27:11+00:00"
+   "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
    "company": "Siemens",
@@ -71779,7 +71685,8 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-11-22T19:38:54+00:00"
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Neura Robotics",
@@ -71813,7 +71720,8 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-11-22T19:38:54+00:00"
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -71824,8 +71732,7 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "closed_at": "2026-12-25T18:27:11+00:00"
+   "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -71958,8 +71865,7 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "closed_at": "2026-12-25T12:28:27+00:00"
+   "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
    "company": "Siemens",
@@ -71981,7 +71887,8 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-11-22T19:38:54+00:00"
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -72016,7 +71923,8 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-11-22T19:38:54+00:00"
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -72127,8 +72035,7 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-11-21T07:18:46+00:00",
-   "closed_at": "2026-12-25T18:27:11+00:00"
+   "first_seen": "2026-11-21T07:18:46+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -72139,8 +72046,7 @@
    "posted": "",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-11-21T07:18:46+00:00",
-   "closed_at": "2026-12-26T00:42:48+00:00"
+   "first_seen": "2026-11-21T07:18:46+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -72164,7 +72070,8 @@
    "posted": "2026-11-21",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-21T06:54:46+00:00"
+   "first_seen": "2026-11-21T06:54:46+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Formlabs",
@@ -72872,8 +72779,7 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-11-20T07:25:40+00:00",
-   "closed_at": "2026-12-26T00:42:48+00:00"
+   "first_seen": "2026-11-20T07:25:40+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -72884,8 +72790,7 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-11-20T07:25:40+00:00",
-   "closed_at": "2026-12-26T00:42:48+00:00"
+   "first_seen": "2026-11-20T07:25:40+00:00"
   },
   {
    "company": "Hensoldt",
@@ -76064,7 +75969,8 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-11-13T06:53:24+00:00"
+   "first_seen": "2026-11-13T06:53:24+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -76075,7 +75981,8 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-11-13T06:53:24+00:00"
+   "first_seen": "2026-11-13T06:53:24+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -76086,7 +75993,8 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-11-13T06:53:24+00:00"
+   "first_seen": "2026-11-13T06:53:24+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -76097,7 +76005,8 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-11-13T06:53:24+00:00"
+   "first_seen": "2026-11-13T06:53:24+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Hensoldt",
@@ -76180,18 +76089,6 @@
    "src": "agency",
    "first_seen": "2026-11-12T20:02:12+00:00",
    "employer": "Heraeus Quarzglas GmbH & Co. KG (Heraeus Covantics)"
-  },
-  {
-   "company": "Wabtec",
-   "id": "3743990016814946",
-   "title": "System Project Engineer (m/w/d)",
-   "location": "Munich, DE",
-   "url": "https://jobs.smartrecruiters.com/Wabtec/3743990016814946",
-   "posted": "2026-11-12",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-11-12T20:02:12+00:00",
-   "closed_at": "2026-12-12T09:43:00+00:00"
   },
   {
    "company": "Dussmann Service",
@@ -76383,7 +76280,8 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-11-12T20:02:12+00:00"
+   "first_seen": "2026-11-12T20:02:12+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Siemens",
@@ -76597,7 +76495,8 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-12T03:45:18+00:00",
-   "employer": "Jenoptik AG"
+   "employer": "Jenoptik AG",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Jenoptik",
@@ -76609,7 +76508,8 @@
    "match": 2,
    "src": "agency",
    "first_seen": "2026-11-12T03:45:18+00:00",
-   "employer": "Jenoptik AG"
+   "employer": "Jenoptik AG",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Airbus (Workday, Germany)",
@@ -76656,8 +76556,7 @@
    "posted": "2026-12-10",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-11-11T19:42:05+00:00",
-   "closed_at": "2026-12-26T06:41:26+00:00"
+   "first_seen": "2026-11-11T19:42:05+00:00"
   },
   {
    "company": "Robert Bosch",
@@ -77167,8 +77066,7 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-11-10T19:50:09+00:00",
-   "closed_at": "2026-12-26T00:42:48+00:00"
+   "first_seen": "2026-11-10T19:50:09+00:00"
   },
   {
    "company": "Siemens",
@@ -77330,8 +77228,7 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-11-10T07:27:31+00:00",
-   "closed_at": "2026-12-25T18:27:11+00:00"
+   "first_seen": "2026-11-10T07:27:31+00:00"
   },
   {
    "company": "Hensoldt",
@@ -77354,7 +77251,8 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-10T04:02:36+00:00",
-   "employer": "Jenoptik AG"
+   "employer": "Jenoptik AG",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Vishay",
@@ -77774,7 +77672,8 @@
    "posted": "",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-11-07T06:06:59+00:00"
+   "first_seen": "2026-11-07T06:06:59+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -77797,7 +77696,8 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-11-07T06:06:59+00:00"
+   "first_seen": "2026-11-07T06:06:59+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "KNDS",
@@ -77821,7 +77721,8 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-07T03:07:00+00:00",
-   "employer": "Jenoptik AG"
+   "employer": "Jenoptik AG",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Helsing",
@@ -78529,7 +78430,8 @@
    "posted": "",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-11-05T20:03:28+00:00"
+   "first_seen": "2026-11-05T20:03:28+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Thales (Workday, Germany)",
@@ -78914,19 +78816,6 @@
    "src": "agency",
    "first_seen": "2026-11-04T19:52:59+00:00",
    "employer": "Sopra Steria SE"
-  },
-  {
-   "company": "Neue Pressegesellschaft",
-   "id": "16968-k31469.4210-S",
-   "title": "Produktionsmitarbeiter*innen (m/w/d) für unser Briefzentrum",
-   "location": "Cottbus, Brandenburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16968-k31469.4210-S",
-   "posted": "2026-11-04",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-04T19:52:59+00:00",
-   "employer": "Neue Pressegesellschaft mbH & Co KG",
-   "closed_at": "2026-12-12T09:43:00+00:00"
   },
   {
    "company": "ZF Friedrichshafen",
@@ -80419,8 +80308,7 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-10-30T05:59:20+00:00",
-   "closed_at": "2026-12-26T00:42:48+00:00"
+   "first_seen": "2026-10-30T05:59:20+00:00"
   },
   {
    "company": "Jenoptik",
@@ -80480,8 +80368,7 @@
    "posted": "",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-10-29T22:51:16+00:00",
-   "closed_at": "2026-12-25T00:44:00+00:00"
+   "first_seen": "2026-10-29T22:51:16+00:00"
   },
   {
    "company": "The Exploration Company",
@@ -80690,8 +80577,7 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-10-29T13:15:41+00:00",
-   "closed_at": "2026-12-26T06:30:59+00:00"
+   "first_seen": "2026-10-29T13:15:41+00:00"
   },
   {
    "company": "Endress + Hauser",
@@ -81500,7 +81386,8 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-10-26T22:46:07+00:00"
+   "first_seen": "2026-10-26T22:46:07+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Isar Aerospace",
@@ -82024,8 +81911,7 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-10-23T04:59:58+00:00",
-   "closed_at": "2026-12-25T18:27:11+00:00"
+   "first_seen": "2026-10-23T04:59:58+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -82448,7 +82334,8 @@
    "posted": "",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-10-22T12:02:03+00:00"
+   "first_seen": "2026-10-22T12:02:03+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -82459,8 +82346,7 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-10-22T12:02:03+00:00",
-   "closed_at": "2026-12-25T18:27:11+00:00"
+   "first_seen": "2026-10-22T12:02:03+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -82471,7 +82357,8 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-10-22T12:02:03+00:00"
+   "first_seen": "2026-10-22T12:02:03+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Siemens",
@@ -82493,8 +82380,7 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-10-22T12:02:03+00:00",
-   "closed_at": "2026-12-26T00:42:48+00:00"
+   "first_seen": "2026-10-22T12:02:03+00:00"
   },
   {
    "company": "Bechtle",
@@ -82566,7 +82452,8 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-10-22T01:44:54+00:00",
-   "employer": "Jenoptik AG"
+   "employer": "Jenoptik AG",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Jenoptik",
@@ -82578,7 +82465,8 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-10-22T01:44:54+00:00",
-   "employer": "Jenoptik AG"
+   "employer": "Jenoptik AG",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Isar Aerospace",
@@ -82797,7 +82685,8 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-10-21T04:58:06+00:00"
+   "first_seen": "2026-10-21T04:58:06+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "OHB",
@@ -83204,7 +83093,8 @@
    "posted": "",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-10-20T04:58:50+00:00"
+   "first_seen": "2026-10-20T04:58:50+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -83657,7 +83547,8 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-10-16T16:45:47+00:00"
+   "first_seen": "2026-10-16T16:45:47+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Siemens",
@@ -83827,7 +83718,8 @@
    "match": 2,
    "src": "agency",
    "first_seen": "2026-10-16T01:10:20+00:00",
-   "employer": "Jenoptik AG"
+   "employer": "Jenoptik AG",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Databricks",
@@ -83871,8 +83763,7 @@
    "posted": "2026-12-12",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-10-15T17:08:24+00:00",
-   "closed_at": "2026-12-26T06:41:26+00:00"
+   "first_seen": "2026-10-15T17:08:24+00:00"
   },
   {
    "company": "ACPS Automotive",
@@ -84050,8 +83941,7 @@
    "posted": "",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-10-15T11:38:46+00:00",
-   "closed_at": "2026-12-26T00:42:48+00:00"
+   "first_seen": "2026-10-15T11:38:46+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -84697,7 +84587,8 @@
    "posted": "",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-10-13T14:20:49+00:00"
+   "first_seen": "2026-10-13T14:20:49+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "NXP Semiconductors",
@@ -85234,8 +85125,7 @@
    "posted": "2026-11-30",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-10-12T18:29:50+00:00",
-   "closed_at": "2026-12-26T06:41:26+00:00"
+   "first_seen": "2026-10-12T18:29:50+00:00"
   },
   {
    "company": "Agile Robots",
@@ -85352,7 +85242,8 @@
    "posted": "2026-03-12",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-10-12T18:29:50+00:00"
+   "first_seen": "2026-10-12T18:29:50+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Neura Robotics",
@@ -86308,7 +86199,8 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-10-10T06:00:48+00:00",
-   "employer": "Bechtle AG"
+   "employer": "Bechtle AG",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -89354,7 +89246,8 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-10-09T13:05:57+00:00"
+   "first_seen": "2026-10-09T13:05:57+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -90970,8 +90863,7 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-10-09T12:10:16+00:00",
-   "closed_at": "2026-12-26T00:42:48+00:00"
+   "first_seen": "2026-10-09T12:10:16+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -90993,8 +90885,7 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-10-09T12:10:16+00:00",
-   "closed_at": "2026-12-25T18:27:11+00:00"
+   "first_seen": "2026-10-09T12:10:16+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -91005,7 +90896,8 @@
    "posted": "",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-10-09T12:10:16+00:00"
+   "first_seen": "2026-10-09T12:10:16+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -91016,8 +90908,7 @@
    "posted": "",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-10-09T12:10:16+00:00",
-   "closed_at": "2026-12-25T12:28:27+00:00"
+   "first_seen": "2026-10-09T12:10:16+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -91028,8 +90919,7 @@
    "posted": "",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-10-09T12:10:16+00:00",
-   "closed_at": "2026-12-25T12:28:27+00:00"
+   "first_seen": "2026-10-09T12:10:16+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -91051,8 +90941,7 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-10-09T12:10:16+00:00",
-   "closed_at": "2026-12-25T18:27:11+00:00"
+   "first_seen": "2026-10-09T12:10:16+00:00"
   },
   {
    "company": "Airbus (Workday, Germany)",
@@ -91307,7 +91196,8 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-10-09T06:46:00+00:00"
+   "first_seen": "2026-10-09T06:46:00+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -91318,7 +91208,8 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-10-09T06:46:00+00:00"
+   "first_seen": "2026-10-09T06:46:00+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -91407,7 +91298,8 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-10-09T06:46:00+00:00"
+   "first_seen": "2026-10-09T06:46:00+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -91535,8 +91427,7 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-10-09T06:15:45+00:00",
-   "closed_at": "2026-12-26T00:42:48+00:00"
+   "first_seen": "2026-10-09T06:15:45+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -91559,8 +91450,7 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-10-09T06:15:45+00:00",
-   "closed_at": "2026-12-26T00:42:48+00:00"
+   "first_seen": "2026-10-09T06:15:45+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -91582,7 +91472,8 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-10-09T06:15:45+00:00"
+   "first_seen": "2026-10-09T06:15:45+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -91615,7 +91506,8 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-10-09T06:15:45+00:00"
+   "first_seen": "2026-10-09T06:15:45+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -91670,8 +91562,7 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-10-09T06:15:45+00:00",
-   "closed_at": "2026-12-26T00:42:48+00:00"
+   "first_seen": "2026-10-09T06:15:45+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -91682,8 +91573,7 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-10-09T06:15:45+00:00",
-   "closed_at": "2026-12-26T00:42:48+00:00"
+   "first_seen": "2026-10-09T06:15:45+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -91728,8 +91618,7 @@
    "posted": "",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-10-09T06:15:45+00:00",
-   "closed_at": "2026-12-25T12:28:27+00:00"
+   "first_seen": "2026-10-09T06:15:45+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -91751,7 +91640,8 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-10-09T06:15:45+00:00"
+   "first_seen": "2026-10-09T06:15:45+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -91762,8 +91652,7 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-10-09T06:15:45+00:00",
-   "closed_at": "2026-12-26T00:42:48+00:00"
+   "first_seen": "2026-10-09T06:15:45+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -91798,7 +91687,8 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-10-09T06:15:45+00:00"
+   "first_seen": "2026-10-09T06:15:45+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -91820,7 +91710,8 @@
    "posted": "",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-10-09T06:15:45+00:00"
+   "first_seen": "2026-10-09T06:15:45+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -91944,8 +91835,7 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-10-09T06:15:45+00:00",
-   "closed_at": "2026-12-26T00:42:48+00:00"
+   "first_seen": "2026-10-09T06:15:45+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -95052,7 +94942,8 @@
    "posted": "",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
+   "first_seen": "2026-10-09T06:06:52+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -95096,7 +94987,8 @@
    "posted": "",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
+   "first_seen": "2026-10-09T06:06:52+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -95118,7 +95010,8 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
+   "first_seen": "2026-10-09T06:06:52+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -95230,7 +95123,8 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
+   "first_seen": "2026-10-09T06:06:52+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Astos Solutions",
@@ -95310,7 +95204,8 @@
    "posted": "",
    "match": 1,
    "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
+   "first_seen": "2026-10-09T06:06:52+00:00",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -95536,7 +95431,8 @@
    "first_seen": "2026-10-08T15:38:14+00:00",
    "seed": true,
    "src": "agency",
-   "employer": "Jenoptik AG"
+   "employer": "Jenoptik AG",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Atlas Elektronik",
@@ -95575,7 +95471,8 @@
    "first_seen": "2026-10-08T15:38:14+00:00",
    "seed": true,
    "src": "agency",
-   "employer": "Jenoptik AG"
+   "employer": "Jenoptik AG",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Jenoptik",
@@ -95588,7 +95485,8 @@
    "first_seen": "2026-10-08T15:38:14+00:00",
    "seed": true,
    "src": "agency",
-   "employer": "Jenoptik AG"
+   "employer": "Jenoptik AG",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Jenoptik",
@@ -95601,7 +95499,8 @@
    "first_seen": "2026-10-08T15:38:14+00:00",
    "seed": true,
    "src": "agency",
-   "employer": "Jenoptik AG"
+   "employer": "Jenoptik AG",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "General Dynamics",
@@ -95640,7 +95539,8 @@
    "first_seen": "2026-10-08T15:38:14+00:00",
    "seed": true,
    "src": "agency",
-   "employer": "Jenoptik AG"
+   "employer": "Jenoptik AG",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Vincorion",
@@ -95718,7 +95618,8 @@
    "first_seen": "2026-10-08T15:38:14+00:00",
    "seed": true,
    "src": "agency",
-   "employer": "Jenoptik AG"
+   "employer": "Jenoptik AG",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Lürssen",
@@ -96022,7 +95923,8 @@
    "first_seen": "2026-10-08T15:38:14+00:00",
    "seed": true,
    "src": "agency",
-   "employer": "Jenoptik AG"
+   "employer": "Jenoptik AG",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Airbus Defence and Space",
@@ -96048,7 +95950,8 @@
    "first_seen": "2026-10-08T15:38:14+00:00",
    "seed": true,
    "src": "agency",
-   "employer": "Jenoptik AG"
+   "employer": "Jenoptik AG",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Moog",
@@ -96100,7 +96003,8 @@
    "first_seen": "2026-10-08T15:38:14+00:00",
    "seed": true,
    "src": "agency",
-   "employer": "Jenoptik AG"
+   "employer": "Jenoptik AG",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Dynamit Nobel Defence",
@@ -96300,7 +96204,8 @@
    "first_seen": "2026-10-08T15:38:14+00:00",
    "seed": true,
    "src": "agency",
-   "employer": "Jenoptik AG"
+   "employer": "Jenoptik AG",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "Airbus Defence and Space",
@@ -99412,7 +99317,8 @@
    "first_seen": "2026-10-08T13:38:18+00:00",
    "seed": true,
    "src": "agency",
-   "employer": "Bechtle AG"
+   "employer": "Bechtle AG",
+   "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
    "company": "EY",
@@ -103527,19 +103433,6 @@
    "employer": "Varta Aktiengesellschaft"
   },
   {
-   "company": "Telegärtner Karl Gärtner",
-   "id": "10000-1205751782-S",
-   "title": "Produktionsmitarbeiter (m/w/d)",
-   "location": "Steinenbronn, Württemberg, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1205751782-S",
-   "posted": "2026-03-06",
-   "match": 1,
-   "first_seen": "2026-10-08T13:38:18+00:00",
-   "seed": true,
-   "src": "agency",
-   "employer": "Telegärtner Karl Gärtner GmbH Fernmeldetechnik"
-  },
-  {
    "company": "Leonardo",
    "id": "10001-1002419245-S",
    "title": "Produktionsmitarbeiter (m/w/d)",
@@ -103564,6 +103457,19 @@
    "seed": true,
    "src": "agency",
    "employer": "Leonardo PersonalKonzept GmbH"
+  },
+  {
+   "company": "Telegärtner Karl Gärtner",
+   "id": "10000-1205751782-S",
+   "title": "Produktionsmitarbeiter (m/w/d)",
+   "location": "Steinenbronn, Württemberg, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1205751782-S",
+   "posted": "2026-03-06",
+   "match": 1,
+   "first_seen": "2026-10-08T13:38:18+00:00",
+   "seed": true,
+   "src": "agency",
+   "employer": "Telegärtner Karl Gärtner GmbH Fernmeldetechnik"
   },
   {
    "company": "SH",
@@ -105219,8 +105125,7 @@
    "first_seen": "2026-10-08T13:38:18+00:00",
    "seed": true,
    "src": "agency",
-   "employer": "Stadtbus Schwäbisch Hall GmbH",
-   "closed_at": "2026-12-25T06:33:08+00:00"
+   "employer": "Stadtbus Schwäbisch Hall GmbH"
   },
   {
    "company": "EY",
@@ -105821,5 +105726,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-26T12:14:31+00:00"
+ "updated": "2026-12-26T12:29:13+00:00"
 }
