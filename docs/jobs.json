@@ -1436,8 +1436,8 @@
   },
   "Akkodis": {
    "ok": true,
-   "count": 159,
-   "raw": 300
+   "count": 158,
+   "raw": 299
   },
   "ALB Fils Klinikum": {
    "ok": true,
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": true,
-   "count": 0,
-   "raw": 2
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "count": 0
   },
   "IONOS": {
    "ok": true,
@@ -15729,7 +15729,8 @@
    "posted": "2026-12-21",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-21T14:12:34+00:00"
+   "first_seen": "2026-12-21T14:12:34+00:00",
+   "closed_at": "2026-12-26T15:09:28+00:00"
   },
   {
    "company": "Akkodis",
@@ -105694,5 +105695,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-26T14:36:16+00:00"
+ "updated": "2026-12-26T15:09:28+00:00"
 }
