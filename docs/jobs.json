@@ -985,9 +985,9 @@
    "raw": 92
   },
   "Thales (Workday, Germany)": {
-   "ok": true,
-   "count": 38,
-   "raw": 140
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='thales.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/thales/Careers/jobs (Caused by ResponseError('too many 429 error responses'))",
+   "count": 38
   },
   "ESA": {
    "ok": true,
@@ -3931,7 +3931,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
    "count": 6
   },
   "Cerebras": {
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": true,
-   "count": 0,
-   "raw": 2
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "count": 0
   },
   "IONOS": {
    "ok": true,
@@ -5676,8 +5676,8 @@
   },
   "Airbus (Bremen)": {
    "ok": true,
-   "count": 2,
-   "raw": 10
+   "count": 1,
+   "raw": 9
   },
   "Airbus (Stade/Buxtehude)": {
    "ok": true,
@@ -62210,7 +62210,8 @@
    "posted": "2026-11-23",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-23T14:26:24+00:00"
+   "first_seen": "2026-11-23T14:26:24+00:00",
+   "closed_at": "2026-12-27T13:09:47+00:00"
   },
   {
    "company": "Airbus Defence and Space (Bremen)",
@@ -62632,6 +62633,28 @@
    "first_seen": "2026-11-22T23:30:31+00:00"
   },
   {
+   "company": "Celonis",
+   "id": "8026747003",
+   "title": "Senior Process Optimisation Consultant - Growth & Scale Accounts",
+   "location": "Munich, Germany",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8026747003?gh_jid=8026747003",
+   "posted": "2026-12-27T08:05:16-05:00",
+   "match": 2,
+   "src": "site",
+   "first_seen": "2026-11-22T19:38:54+00:00"
+  },
+  {
+   "company": "Celonis",
+   "id": "7826212003",
+   "title": "Senior Digital Transformation & Process Optimisation Consultant - Growth and Scale Accounts",
+   "location": "Munich, Germany",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/7826212003?gh_jid=7826212003",
+   "posted": "2026-12-27T08:05:13-05:00",
+   "match": 2,
+   "src": "site",
+   "first_seen": "2026-11-22T19:38:54+00:00"
+  },
+  {
    "company": "Hensoldt",
    "id": "https://jobs.hensoldt.net/job/Ulm-Projektleiter-Weather-and-Detect-&-Avoid-Radar-%28wmd%29-89077/1374739055/",
    "title": "Projektleiter Weather and Detect & Avoid Radar (w/m/d)",
@@ -62740,28 +62763,6 @@
    "location": "Munich, Germany",
    "url": "https://job-boards.greenhouse.io/celonis/jobs/8016417003?gh_jid=8016417003",
    "posted": "2026-12-21T07:49:20-05:00",
-   "match": 2,
-   "src": "site",
-   "first_seen": "2026-11-22T19:38:54+00:00"
-  },
-  {
-   "company": "Celonis",
-   "id": "8026747003",
-   "title": "Senior Process Optimisation Consultant - Growth & Scale Accounts",
-   "location": "Munich, Germany",
-   "url": "https://job-boards.greenhouse.io/celonis/jobs/8026747003?gh_jid=8026747003",
-   "posted": "2026-12-21T07:34:33-05:00",
-   "match": 2,
-   "src": "site",
-   "first_seen": "2026-11-22T19:38:54+00:00"
-  },
-  {
-   "company": "Celonis",
-   "id": "7826212003",
-   "title": "Senior Digital Transformation & Process Optimisation Consultant - Growth and Scale Accounts",
-   "location": "Munich, Germany",
-   "url": "https://job-boards.greenhouse.io/celonis/jobs/7826212003?gh_jid=7826212003",
-   "posted": "2026-12-21T07:34:30-05:00",
    "match": 2,
    "src": "site",
    "first_seen": "2026-11-22T19:38:54+00:00"
@@ -105364,5 +105365,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-27T12:37:06+00:00"
+ "updated": "2026-12-27T13:09:47+00:00"
 }
