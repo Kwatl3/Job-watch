@@ -985,9 +985,9 @@
    "raw": 92
   },
   "Thales (Workday, Germany)": {
-   "ok": true,
-   "count": 38,
-   "raw": 140
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='thales.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/thales/Careers/jobs (Caused by ResponseError('too many 429 error responses'))",
+   "count": 38
   },
   "ESA": {
    "ok": true,
@@ -1111,8 +1111,8 @@
   },
   "TKMS": {
    "ok": true,
-   "count": 126,
-   "raw": 264
+   "count": 127,
+   "raw": 266
   },
   "RENK": {
    "ok": true,
@@ -45505,8 +45505,7 @@
    "posted": "2026-12-08",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-08T17:04:25+00:00",
-   "closed_at": "2026-12-27T02:16:18+00:00"
+   "first_seen": "2026-12-08T17:04:25+00:00"
   },
   {
    "company": "TKMS",
@@ -105704,5 +105703,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-27T02:16:18+00:00"
+ "updated": "2026-12-27T02:37:01+00:00"
 }
