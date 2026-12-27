@@ -3931,7 +3931,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
+   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
    "count": 6
   },
   "Cerebras": {
@@ -5676,8 +5676,8 @@
   },
   "Airbus (Bremen)": {
    "ok": true,
-   "count": 1,
-   "raw": 9
+   "count": 2,
+   "raw": 10
   },
   "Airbus (Stade/Buxtehude)": {
    "ok": true,
@@ -62556,8 +62556,7 @@
    "posted": "2026-11-23",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-23T14:26:24+00:00",
-   "closed_at": "2026-12-27T21:35:53+00:00"
+   "first_seen": "2026-11-23T14:26:24+00:00"
   },
   {
    "company": "Airbus Defence and Space (Bremen)",
@@ -105716,5 +105715,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-27T21:35:53+00:00"
+ "updated": "2026-12-27T22:09:59+00:00"
 }
