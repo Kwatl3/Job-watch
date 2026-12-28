@@ -985,14 +985,14 @@
    "raw": 92
   },
   "Thales (Workday, Germany)": {
-   "ok": true,
-   "count": 38,
-   "raw": 140
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='thales.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/thales/Careers/jobs (Caused by ResponseError('too many 429 error responses'))",
+   "count": 38
   },
   "ESA": {
-   "ok": true,
-   "count": 29,
-   "raw": 46
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.esa.int', port=443): Max retries exceeded with url: /search/?q=&startrow=0&sortColumn=referencedate&sortDirection=desc (Caused by ConnectTimeoutError(<HT",
+   "count": 29
   },
   "EUMETSAT": {
    "ok": true,
@@ -1437,7 +1437,7 @@
   "Akkodis": {
    "ok": true,
    "count": 160,
-   "raw": 299
+   "raw": 300
   },
   "ALB Fils Klinikum": {
    "ok": true,
@@ -3931,7 +3931,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
+   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
    "count": 6
   },
   "Cerebras": {
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": true,
-   "count": 0,
-   "raw": 2
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "count": 0
   },
   "IONOS": {
    "ok": true,
@@ -14521,7 +14521,7 @@
    "title": "Product Engineer (m/f/d) @Krause Automation Bremen",
    "location": "Munich, Bavaria, Germany",
    "url": "https://job-boards.eu.greenhouse.io/agilerobotsse/jobs/5087040101",
-   "posted": "2026-12-22T08:26:44-05:00",
+   "posted": "2026-12-28T08:32:16-05:00",
    "match": 2,
    "src": "site",
    "first_seen": "2026-12-22T13:38:39+00:00"
@@ -54899,6 +54899,17 @@
    "first_seen": "2026-12-03T07:35:40+00:00"
   },
   {
+   "company": "Agile Robots",
+   "id": "5055920101",
+   "title": "Mechanical Design Engineer (m/f/d) Robot Product Development",
+   "location": "Munich, Bavaria, Germany",
+   "url": "https://job-boards.eu.greenhouse.io/agilerobotsse/jobs/5055920101",
+   "posted": "2026-12-28T08:32:16-05:00",
+   "match": 2,
+   "src": "site",
+   "first_seen": "2026-12-02T11:13:44+00:00"
+  },
+  {
    "company": "Hensoldt",
    "id": "https://jobs.hensoldt.net/job/Ulm-Subject-Matter-Expert-im-Bereich-SAP-&-Configuration-Management-%28wmd%29-89077/1378237055/",
    "title": "Subject Matter Expert im Bereich SAP & Configuration Management (w/m/d)",
@@ -54928,17 +54939,6 @@
    "url": "https://jobs.hensoldt.net/job/Rostock-Systems-Engineering-%28wmd%29-18057/1365704955/",
    "posted": "2026-12-09",
    "match": 1,
-   "src": "site",
-   "first_seen": "2026-12-02T11:13:44+00:00"
-  },
-  {
-   "company": "Agile Robots",
-   "id": "5055920101",
-   "title": "Mechanical Design Engineer (m/f/d) Robot Product Development",
-   "location": "Munich, Bavaria, Germany",
-   "url": "https://job-boards.eu.greenhouse.io/agilerobotsse/jobs/5055920101",
-   "posted": "2026-12-04T06:20:31-05:00",
-   "match": 2,
    "src": "site",
    "first_seen": "2026-12-02T11:13:44+00:00"
   },
@@ -86302,6 +86302,18 @@
    "first_seen": "2026-10-12T18:35:04+00:00"
   },
   {
+   "company": "Agile Robots",
+   "id": "4964827101",
+   "title": "Manufacturing Engineer (m/f/d)",
+   "location": "Fürstenfeldbruck, Bavaria, Germany",
+   "url": "https://job-boards.eu.greenhouse.io/agilerobotsse/jobs/4964827101",
+   "posted": "2026-12-28T08:32:16-05:00",
+   "match": 2,
+   "src": "site",
+   "first_seen": "2026-10-12T18:29:50+00:00",
+   "seed": true
+  },
+  {
    "company": "Jenoptik",
    "id": "https://careers.jenoptik.com/job/Jena-ProzessingenieurinFertigungstechnologin-%28wmd%29-Rundoptik-Th%C3%BCr/1367291555/",
    "title": "Prozessingenieur*in/Fertigungstechnolog*in (w/m/d) Rundoptik",
@@ -86312,18 +86324,6 @@
    "src": "site",
    "first_seen": "2026-10-12T18:29:50+00:00",
    "closed_at": "2026-12-28T12:39:26+00:00"
-  },
-  {
-   "company": "Agile Robots",
-   "id": "4964827101",
-   "title": "Manufacturing Engineer (m/f/d)",
-   "location": "Fürstenfeldbruck, Bavaria, Germany",
-   "url": "https://job-boards.eu.greenhouse.io/agilerobotsse/jobs/4964827101",
-   "posted": "2026-11-23T08:22:29-05:00",
-   "match": 2,
-   "src": "site",
-   "first_seen": "2026-10-12T18:29:50+00:00",
-   "seed": true
   },
   {
    "company": "Quantum Systems",
@@ -106886,5 +106886,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-28T13:13:35+00:00"
+ "updated": "2026-12-28T13:38:33+00:00"
 }
