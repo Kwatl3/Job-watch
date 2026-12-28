@@ -990,9 +990,9 @@
    "count": 38
   },
   "ESA": {
-   "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.esa.int', port=443): Max retries exceeded with url: /search/?q=&startrow=0&sortColumn=referencedate&sortDirection=desc (Caused by ConnectTimeoutError(<HT",
-   "count": 29
+   "ok": true,
+   "count": 29,
+   "raw": 46
   },
   "EUMETSAT": {
    "ok": true,
@@ -1092,7 +1092,7 @@
   "MTU Aero Engines": {
    "ok": true,
    "count": 2,
-   "raw": 67
+   "raw": 68
   },
   "Diehl": {
    "ok": false,
@@ -3891,8 +3891,8 @@
   },
   "Dornier": {
    "ok": true,
-   "count": 2,
-   "raw": 12
+   "count": 3,
+   "raw": 13
   },
   "Diamond Aircraft": {
    "ok": true,
@@ -3947,7 +3947,7 @@
   "CoreWeave": {
    "ok": true,
    "count": 0,
-   "raw": 332
+   "raw": 333
   },
   "Infineon Technologies": {
    "ok": true,
@@ -4887,7 +4887,7 @@
   "Databricks": {
    "ok": true,
    "count": 3,
-   "raw": 716
+   "raw": 715
   },
   "Anthropic": {
    "ok": true,
@@ -5861,6 +5861,18 @@
   }
  },
  "jobs": [
+  {
+   "company": "Dornier",
+   "id": "14225-edb6422d88e85e51-S",
+   "title": "Maschinenbauingenieur (m/w/d)",
+   "employer": "Dornier Seawings GmbH",
+   "location": "Weßling, Oberbayern, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14225-edb6422d88e85e51-S",
+   "posted": "2026-12-28",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-28T14:12:52+00:00"
+  },
   {
    "company": "Ed. Züblin",
    "id": "20506-5530-S",
@@ -106886,5 +106898,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-28T13:38:33+00:00"
+ "updated": "2026-12-28T14:12:52+00:00"
 }
