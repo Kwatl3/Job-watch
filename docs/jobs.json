@@ -1436,7 +1436,7 @@
   },
   "Akkodis": {
    "ok": true,
-   "count": 158,
+   "count": 159,
    "raw": 299
   },
   "ALB Fils Klinikum": {
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": true,
-   "count": 0,
-   "raw": 2
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "count": 0
   },
   "IONOS": {
    "ok": true,
@@ -4882,7 +4882,7 @@
   "Scale AI": {
    "ok": true,
    "count": 0,
-   "raw": 150
+   "raw": 151
   },
   "Databricks": {
    "ok": true,
@@ -27640,8 +27640,7 @@
    "posted": "2026-12-16",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-16T09:13:05+00:00",
-   "closed_at": "2026-12-22T14:12:20+00:00"
+   "first_seen": "2026-12-16T09:13:05+00:00"
   },
   {
    "company": "KNDS",
@@ -105465,5 +105464,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-28T04:15:36+00:00"
+ "updated": "2026-12-28T04:39:59+00:00"
 }
