@@ -990,9 +990,9 @@
    "count": 38
   },
   "ESA": {
-   "ok": true,
-   "count": 29,
-   "raw": 46
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.esa.int', port=443): Max retries exceeded with url: /search/?q=&startrow=0&sortColumn=referencedate&sortDirection=desc (Caused by ConnectTimeoutError(<HT",
+   "count": 29
   },
   "EUMETSAT": {
    "ok": true,
@@ -4322,7 +4322,7 @@
   "Fluidstack": {
    "ok": true,
    "count": 0,
-   "raw": 212
+   "raw": 214
   },
   "Saronic": {
    "ok": true,
@@ -105355,5 +105355,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-28T22:11:25+00:00"
+ "updated": "2026-12-28T22:39:57+00:00"
 }
