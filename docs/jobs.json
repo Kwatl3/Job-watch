@@ -1437,7 +1437,7 @@
   "Akkodis": {
    "ok": true,
    "count": 159,
-   "raw": 299
+   "raw": 300
   },
   "ALB Fils Klinikum": {
    "ok": true,
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
-   "count": 0
+   "ok": true,
+   "count": 0,
+   "raw": 2
   },
   "IONOS": {
    "ok": true,
@@ -4822,7 +4822,7 @@
   "ElevenLabs": {
    "ok": true,
    "count": 0,
-   "raw": 64
+   "raw": 63
   },
   "Krea": {
    "ok": true,
@@ -16457,8 +16457,7 @@
    "posted": "2026-12-21",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-21T13:12:26+00:00",
-   "closed_at": "2026-12-28T03:15:45+00:00"
+   "first_seen": "2026-12-21T13:12:26+00:00"
   },
   {
    "company": "OHB",
@@ -27640,7 +27639,8 @@
    "posted": "2026-12-16",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-16T09:13:05+00:00"
+   "first_seen": "2026-12-16T09:13:05+00:00",
+   "closed_at": "2026-12-28T05:13:59+00:00"
   },
   {
    "company": "KNDS",
@@ -105464,5 +105464,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-28T04:39:59+00:00"
+ "updated": "2026-12-28T05:13:59+00:00"
 }
