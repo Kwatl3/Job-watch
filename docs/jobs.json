@@ -2597,7 +2597,7 @@
   "Rud. Otto Meyer Technik": {
    "ok": true,
    "count": 22,
-   "raw": 94
+   "raw": 93
   },
   "Rutronik Elektronische Bauelemente": {
    "ok": true,
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": true,
-   "count": 0,
-   "raw": 2
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "count": 0
   },
   "IONOS": {
    "ok": true,
@@ -4597,7 +4597,7 @@
   "Vast Data": {
    "ok": true,
    "count": 0,
-   "raw": 204
+   "raw": 203
   },
   "Vantage Data Centers": {
    "ok": true,
@@ -4617,7 +4617,7 @@
   "Pure Storage": {
    "ok": true,
    "count": 3,
-   "raw": 455
+   "raw": 454
   },
   "EdgeConnex": {
    "ok": true,
@@ -4887,7 +4887,7 @@
   "Databricks": {
    "ok": true,
    "count": 3,
-   "raw": 687
+   "raw": 686
   },
   "Anthropic": {
    "ok": true,
@@ -5681,8 +5681,8 @@
   },
   "Airbus (Stade/Buxtehude)": {
    "ok": true,
-   "count": 1,
-   "raw": 5
+   "count": 3,
+   "raw": 7
   },
   "Airbus Defence and Space (Bremen)": {
    "ok": true,
@@ -5861,6 +5861,18 @@
   }
  },
  "jobs": [
+  {
+   "company": "Airbus (Stade/Buxtehude)",
+   "id": "16947-990876139-S",
+   "title": "Aircraft Manager (d/f/m)",
+   "employer": "Airbus Aerostructures GmbH",
+   "location": "Hamburg, Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-990876139-S",
+   "posted": "2026-12-18",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-29T23:12:19+00:00"
+  },
   {
    "company": "Dekra",
    "id": "14225-3c0ecec02adb2e38-S",
@@ -37007,8 +37019,7 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T10:39:27+00:00",
-   "closed_at": "2026-12-16T17:09:30+00:00"
+   "first_seen": "2026-12-15T10:39:27+00:00"
   },
   {
    "company": "Isar Aerospace",
@@ -102829,5 +102840,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-29T22:38:27+00:00"
+ "updated": "2026-12-29T23:12:19+00:00"
 }
