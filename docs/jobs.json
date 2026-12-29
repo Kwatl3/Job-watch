@@ -1436,8 +1436,8 @@
   },
   "Akkodis": {
    "ok": true,
-   "count": 157,
-   "raw": 298
+   "count": 159,
+   "raw": 300
   },
   "ALB Fils Klinikum": {
    "ok": true,
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": true,
-   "count": 0,
-   "raw": 2
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "count": 0
   },
   "IONOS": {
    "ok": true,
@@ -4292,7 +4292,7 @@
   "Nebius": {
    "ok": true,
    "count": 15,
-   "raw": 314
+   "raw": 313
   },
   "Together AI": {
    "ok": true,
@@ -5671,13 +5671,13 @@
   },
   "Airbus (Hamburg)": {
    "ok": true,
-   "count": 18,
-   "raw": 38
+   "count": 17,
+   "raw": 37
   },
   "Airbus (Bremen)": {
    "ok": true,
    "count": 2,
-   "raw": 10
+   "raw": 9
   },
   "Airbus (Stade/Buxtehude)": {
    "ok": true,
@@ -18240,8 +18240,7 @@
    "posted": "2026-12-21",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-21T13:12:26+00:00",
-   "closed_at": "2026-12-29T10:11:18+00:00"
+   "first_seen": "2026-12-21T13:12:26+00:00"
   },
   {
    "company": "Akkodis",
@@ -18289,8 +18288,7 @@
    "posted": "2026-12-21",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-21T13:12:26+00:00",
-   "closed_at": "2026-12-29T10:11:18+00:00"
+   "first_seen": "2026-12-21T13:12:26+00:00"
   },
   {
    "company": "Akkodis",
@@ -39922,7 +39920,8 @@
    "posted": "2026-12-11",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-12T06:06:11+00:00"
+   "first_seen": "2026-12-12T06:06:11+00:00",
+   "closed_at": "2026-12-29T10:38:56+00:00"
   },
   {
    "company": "Lufthansa Technik",
@@ -57692,32 +57691,6 @@
   },
   {
    "company": "Akkodis",
-   "id": "12634-BB-647741-7878-2801-S",
-   "title": "Produktionsleiter (m/w/d)",
-   "employer": "Akkodis Germany Tech Experts GmbH",
-   "location": "Bochum, Nordrhein Westfalen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647741-7878-2801-S",
-   "posted": "2026-11-30",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-11-30T23:16:38+00:00",
-   "closed_at": "2026-12-15T10:15:11+00:00"
-  },
-  {
-   "company": "Akkodis",
-   "id": "12634-BB-647739-7878-8014-S",
-   "title": "Produktionsleiter (m/w/d)",
-   "employer": "Akkodis Germany Tech Experts GmbH",
-   "location": "Bochum, Nordrhein Westfalen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647739-7878-8014-S",
-   "posted": "2026-11-30",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-11-30T23:16:38+00:00",
-   "closed_at": "2026-12-15T10:15:11+00:00"
-  },
-  {
-   "company": "Akkodis",
    "id": "12634-BB-647748-7878-7758-S",
    "title": "Produktingenieur Turbinenschaufeln (m/w/d)",
    "employer": "Akkodis Germany Tech Experts GmbH",
@@ -57852,19 +57825,6 @@
    "match": 2,
    "src": "agency",
    "first_seen": "2026-11-30T09:43:08+00:00"
-  },
-  {
-   "company": "Akkodis",
-   "id": "12634-BB-646670-7878-3333-S",
-   "title": "Konstrukteur (m/w/d) Maschinenbau - NX / Teamcenter",
-   "employer": "Akkodis Germany Tech Experts GmbH",
-   "location": "Dresden, Sachsen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-646670-7878-3333-S",
-   "posted": "2026-11-30",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-11-30T09:43:08+00:00",
-   "closed_at": "2026-12-15T10:15:11+00:00"
   },
   {
    "company": "TKMS",
@@ -88050,18 +88010,6 @@
   },
   {
    "company": "OHB",
-   "id": "6743",
-   "title": "Satellite Test Engineer (m/f/d)",
-   "location": "Bremen, DE",
-   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/6743?c=career-ohb",
-   "posted": "2026-09-09",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T13:07:35+00:00",
-   "closed_at": "2026-12-15T10:15:11+00:00"
-  },
-  {
-   "company": "OHB",
    "id": "8429",
    "title": "AOCS & GNC Engineer Hardware & Testing (m/f/d)",
    "location": "Bremen, DE",
@@ -104465,5 +104413,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-29T10:11:18+00:00"
+ "updated": "2026-12-29T10:38:56+00:00"
 }
