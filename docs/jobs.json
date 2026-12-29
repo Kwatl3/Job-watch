@@ -1001,7 +1001,7 @@
   },
   "Astos Solutions": {
    "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='www.astos.de', port=443): Max retries exceeded with url: /company/careers (Caused by ResponseError('too many 500 error responses'))",
+   "error": "ConnectionError: HTTPSConnectionPool(host='www.astos.de', port=443): Max retries exceeded with url: /company/careers (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.astos.de', port=443): Re",
    "count": 3
   },
   "Roxel": {
@@ -3947,7 +3947,7 @@
   "CoreWeave": {
    "ok": true,
    "count": 0,
-   "raw": 335
+   "raw": 336
   },
   "Infineon Technologies": {
    "ok": true,
@@ -4297,7 +4297,7 @@
   "Together AI": {
    "ok": true,
    "count": 0,
-   "raw": 82
+   "raw": 83
   },
   "Rocket Lab": {
    "ok": true,
@@ -4922,7 +4922,7 @@
   "Alice & Bob": {
    "ok": true,
    "count": 0,
-   "raw": 31
+   "raw": 32
   },
   "Scaleway": {
    "ok": true,
@@ -87445,18 +87445,6 @@
   },
   {
    "company": "OHB",
-   "id": "8827",
-   "title": "Systems Engineer (m/f/d)",
-   "location": "Bremen, DE",
-   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8827?c=career-ohb",
-   "posted": "2026-11-17",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T13:07:35+00:00",
-   "closed_at": "2026-12-15T13:39:24+00:00"
-  },
-  {
-   "company": "OHB",
    "id": "7573",
    "title": "Systems Engineer for Telecommunication Missions (m/f/d)",
    "location": "Bremen, DE",
@@ -104025,5 +104013,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-29T13:36:51+00:00"
+ "updated": "2026-12-29T14:13:44+00:00"
 }
