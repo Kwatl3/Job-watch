@@ -3931,7 +3931,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
    "count": 6
   },
   "Cerebras": {
@@ -46979,6 +46979,28 @@
    "first_seen": "2026-12-08T17:04:25+00:00"
   },
   {
+   "company": "Hensoldt",
+   "id": "https://jobs.hensoldt.net/job/Ulm-Teilprojektleiter-Produktionsplanung%2C-Reporting-&-Support-%28wmd%29-89077/1379039955/",
+   "title": "Teilprojektleiter Produktionsplanung, Reporting & Support (w/m/d)",
+   "location": "Ulm, DE, 89077",
+   "url": "https://jobs.hensoldt.net/job/Ulm-Teilprojektleiter-Produktionsplanung%2C-Reporting-&-Support-%28wmd%29-89077/1379039955/",
+   "posted": "2026-12-29",
+   "match": 2,
+   "src": "site",
+   "first_seen": "2026-12-08T05:22:08+00:00"
+  },
+  {
+   "company": "Hensoldt",
+   "id": "https://jobs.hensoldt.net/job/Ulm-SAP-PLM-Sachbearbeiter-%28wmd%29-89077/1379054355/",
+   "title": "SAP PLM Sachbearbeiter (w/m/d)",
+   "location": "Ulm, DE, 89077",
+   "url": "https://jobs.hensoldt.net/job/Ulm-SAP-PLM-Sachbearbeiter-%28wmd%29-89077/1379054355/",
+   "posted": "2026-12-29",
+   "match": 2,
+   "src": "site",
+   "first_seen": "2026-12-08T05:22:08+00:00"
+  },
+  {
    "company": "Hensoldt (Ulm/Oberkochen)",
    "id": "19627-44613728-127-S",
    "title": "Entwicklungsingenieur digitale und mixed Signal Hardware (w/m/d)",
@@ -47072,28 +47094,6 @@
    "posted": "2026-12-07",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-08T05:22:08+00:00"
-  },
-  {
-   "company": "Hensoldt",
-   "id": "https://jobs.hensoldt.net/job/Ulm-Teilprojektleiter-Produktionsplanung%2C-Reporting-&-Support-%28wmd%29-89077/1379039955/",
-   "title": "Teilprojektleiter Produktionsplanung, Reporting & Support (w/m/d)",
-   "location": "Ulm, DE, 89077",
-   "url": "https://jobs.hensoldt.net/job/Ulm-Teilprojektleiter-Produktionsplanung%2C-Reporting-&-Support-%28wmd%29-89077/1379039955/",
-   "posted": "2026-11-30",
-   "match": 2,
-   "src": "site",
-   "first_seen": "2026-12-08T05:22:08+00:00"
-  },
-  {
-   "company": "Hensoldt",
-   "id": "https://jobs.hensoldt.net/job/Ulm-SAP-PLM-Sachbearbeiter-%28wmd%29-89077/1379054355/",
-   "title": "SAP PLM Sachbearbeiter (w/m/d)",
-   "location": "Ulm, DE, 89077",
-   "url": "https://jobs.hensoldt.net/job/Ulm-SAP-PLM-Sachbearbeiter-%28wmd%29-89077/1379054355/",
-   "posted": "2026-11-30",
-   "match": 2,
-   "src": "site",
    "first_seen": "2026-12-08T05:22:08+00:00"
   },
   {
@@ -48712,22 +48712,22 @@
   },
   {
    "company": "Hensoldt",
-   "id": "https://jobs.hensoldt.net/job/Oberkochen-Entwicklungsingenieur-Mechanikkonstruktion-f%C3%BCr-Raumfahrtanwendungen-%28wmd%29-73447/1378811055/",
-   "title": "Entwicklungsingenieur Mechanikkonstruktion für Raumfahrtanwendungen (w/m/d)",
-   "location": "Oberkochen, DE, 73447",
-   "url": "https://jobs.hensoldt.net/job/Oberkochen-Entwicklungsingenieur-Mechanikkonstruktion-f%C3%BCr-Raumfahrtanwendungen-%28wmd%29-73447/1378811055/",
-   "posted": "2026-12-26",
+   "id": "https://jobs.hensoldt.net/job/Ulm-Entwicklungsingenieur-digitale-und-mixed-Signal-Hardware-%28wmd%29-89077/1379030655/",
+   "title": "Entwicklungsingenieur digitale und mixed Signal Hardware (w/m/d)",
+   "location": "Ulm, DE, 89077",
+   "url": "https://jobs.hensoldt.net/job/Ulm-Entwicklungsingenieur-digitale-und-mixed-Signal-Hardware-%28wmd%29-89077/1379030655/",
+   "posted": "2026-12-29",
    "match": 2,
    "src": "site",
    "first_seen": "2026-12-06T23:11:24+00:00"
   },
   {
    "company": "Hensoldt",
-   "id": "https://jobs.hensoldt.net/job/Ulm-Entwicklungsingenieur-digitale-und-mixed-Signal-Hardware-%28wmd%29-89077/1379030655/",
-   "title": "Entwicklungsingenieur digitale und mixed Signal Hardware (w/m/d)",
-   "location": "Ulm, DE, 89077",
-   "url": "https://jobs.hensoldt.net/job/Ulm-Entwicklungsingenieur-digitale-und-mixed-Signal-Hardware-%28wmd%29-89077/1379030655/",
-   "posted": "2026-11-30",
+   "id": "https://jobs.hensoldt.net/job/Oberkochen-Entwicklungsingenieur-Mechanikkonstruktion-f%C3%BCr-Raumfahrtanwendungen-%28wmd%29-73447/1378811055/",
+   "title": "Entwicklungsingenieur Mechanikkonstruktion für Raumfahrtanwendungen (w/m/d)",
+   "location": "Oberkochen, DE, 73447",
+   "url": "https://jobs.hensoldt.net/job/Oberkochen-Entwicklungsingenieur-Mechanikkonstruktion-f%C3%BCr-Raumfahrtanwendungen-%28wmd%29-73447/1378811055/",
+   "posted": "2026-12-26",
    "match": 2,
    "src": "site",
    "first_seen": "2026-12-06T23:11:24+00:00"
@@ -80606,22 +80606,22 @@
   },
   {
    "company": "Hensoldt",
-   "id": "https://jobs.hensoldt.net/job/Ulm-Integrated-Logistic-Support-%28ILS%29-Engineer-%28wmd%29-89077/1369377355/",
-   "title": "Integrated Logistic Support (ILS) Engineer (w/m/d)",
-   "location": "Ulm, DE, 89077",
-   "url": "https://jobs.hensoldt.net/job/Ulm-Integrated-Logistic-Support-%28ILS%29-Engineer-%28wmd%29-89077/1369377355/",
-   "posted": "2026-12-19",
+   "id": "https://jobs.hensoldt.net/job/F%C3%BCrstenfeldbruck-Musterpr%C3%BCfingenieur-Electrics-Avionics-%28wmd%29-82256/1334924355/",
+   "title": "Musterprüfingenieur Electrics / Avionics (w/m/d)",
+   "location": "Koblenz, DE, 56073 • Bonn, DE, 53175 • Köln, DE, 51147 • Kiel, DE, 24114 • Köln, DE, 50676 • Wilhelmshaven, DE, 26389 • Kiel, DE, 24145 • Fürstenfeldbruck, DE, 82256",
+   "url": "https://jobs.hensoldt.net/job/F%C3%BCrstenfeldbruck-Musterpr%C3%BCfingenieur-Electrics-Avionics-%28wmd%29-82256/1334924355/",
+   "posted": "2026-12-29",
    "match": 1,
    "src": "site",
    "first_seen": "2026-10-27T16:23:40+00:00"
   },
   {
    "company": "Hensoldt",
-   "id": "https://jobs.hensoldt.net/job/F%C3%BCrstenfeldbruck-Musterpr%C3%BCfingenieur-Electrics-Avionics-%28wmd%29-82256/1334924355/",
-   "title": "Musterprüfingenieur Electrics / Avionics (w/m/d)",
-   "location": "Koblenz, DE, 56073 • Bonn, DE, 53175 • Köln, DE, 51147 • Kiel, DE, 24114 • Köln, DE, 50676 • Wilhelmshaven, DE, 26389 • Kiel, DE, 24145 • Fürstenfeldbruck, DE, 82256",
-   "url": "https://jobs.hensoldt.net/job/F%C3%BCrstenfeldbruck-Musterpr%C3%BCfingenieur-Electrics-Avionics-%28wmd%29-82256/1334924355/",
-   "posted": "2026-11-30",
+   "id": "https://jobs.hensoldt.net/job/Ulm-Integrated-Logistic-Support-%28ILS%29-Engineer-%28wmd%29-89077/1369377355/",
+   "title": "Integrated Logistic Support (ILS) Engineer (w/m/d)",
+   "location": "Ulm, DE, 89077",
+   "url": "https://jobs.hensoldt.net/job/Ulm-Integrated-Logistic-Support-%28ILS%29-Engineer-%28wmd%29-89077/1369377355/",
+   "posted": "2026-12-19",
    "match": 1,
    "src": "site",
    "first_seen": "2026-10-27T16:23:40+00:00"
@@ -83165,10 +83165,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892965002",
+   "id": "8892971002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Amsterdam, Netherlands",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
+   "location": "Remote - Germany",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
    "posted": "2026-12-21T03:47:42-05:00",
    "match": 2,
    "src": "site",
@@ -83176,10 +83176,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892971002",
+   "id": "8892965002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Remote - Germany",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
+   "location": "Amsterdam, Netherlands",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
    "posted": "2026-12-21T03:47:42-05:00",
    "match": 2,
    "src": "site",
@@ -91060,6 +91060,17 @@
   },
   {
    "company": "Hensoldt",
+   "id": "https://jobs.hensoldt.net/job/F%C3%BCrstenfeldbruck-Musterpr%C3%BCfingenieur-Electrics-Avionics-%28wmd%29-82256/1334923755/",
+   "title": "Musterprüfingenieur Electrics / Avionics (w/m/d)",
+   "location": "Bremen, DE, 28757 • Koblenz, DE, 56073 • Kiel, DE, 24145 • Hamburg, DE, 22335 • Köln, DE, 50676 • Wilhelmshaven, DE, 26389 • Kiel, DE, 24114 • Bremen, DE, 28757 • Köln, DE, 51147 • Fürstenfeldbruck, DE, 82256",
+   "url": "https://jobs.hensoldt.net/job/F%C3%BCrstenfeldbruck-Musterpr%C3%BCfingenieur-Electrics-Avionics-%28wmd%29-82256/1334923755/",
+   "posted": "2026-12-29",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
+   "company": "Hensoldt",
    "id": "https://jobs.hensoldt.net/job/Ulm-RF-design-&-development-Engineer-%28mwd%29-89077/1329392855/",
    "title": "RF design & development Engineer (m/w/d)",
    "location": "Ulm, DE, 89077",
@@ -92173,17 +92184,6 @@
    "location": "Oberkochen, DE, 73447",
    "url": "https://jobs.hensoldt.net/job/Oberkochen-Industriemechaniker-Mechatroniker-%28wmd%29-73447/1337541955/",
    "posted": "2026-12-01",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
-   "company": "Hensoldt",
-   "id": "https://jobs.hensoldt.net/job/F%C3%BCrstenfeldbruck-Musterpr%C3%BCfingenieur-Electrics-Avionics-%28wmd%29-82256/1334923755/",
-   "title": "Musterprüfingenieur Electrics / Avionics (w/m/d)",
-   "location": "Bremen, DE, 28757 • Koblenz, DE, 56073 • Kiel, DE, 24145 • Hamburg, DE, 22335 • Köln, DE, 50676 • Wilhelmshaven, DE, 26389 • Kiel, DE, 24114 • Bremen, DE, 28757 • Köln, DE, 51147 • Fürstenfeldbruck, DE, 82256",
-   "url": "https://jobs.hensoldt.net/job/F%C3%BCrstenfeldbruck-Musterpr%C3%BCfingenieur-Electrics-Avionics-%28wmd%29-82256/1334923755/",
-   "posted": "2026-11-30",
    "match": 1,
    "src": "site",
    "first_seen": "2026-10-09T06:06:52+00:00"
@@ -104782,5 +104782,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-29T01:46:45+00:00"
+ "updated": "2026-12-29T02:23:43+00:00"
 }
