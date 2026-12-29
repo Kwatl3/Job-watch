@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": true,
-   "count": 0,
-   "raw": 2
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "count": 0
   },
   "IONOS": {
    "ok": true,
@@ -52783,19 +52783,6 @@
    "closed_at": "2026-12-15T14:15:45+00:00"
   },
   {
-   "company": "Airbus Defence and Space",
-   "id": "16947-988211710-S",
-   "title": "Program Quality Manager Eurofighter In-Service-Support (d/m/w)",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "Manching, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-988211710-S",
-   "posted": "2026-12-03",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-03T13:46:12+00:00",
-   "closed_at": "2026-12-15T06:51:57+00:00"
-  },
-  {
    "company": "Rohde & Schwarz",
    "id": "12951-8af25f46-7c5b-4f23--S",
    "title": "Produktionsbetreuer im Bereich SMD Baugruppenfertigung (m/w/d)",
@@ -55000,19 +54987,6 @@
    "src": "agency",
    "first_seen": "2026-12-02T11:13:44+00:00",
    "closed_at": "2026-12-15T11:38:35+00:00"
-  },
-  {
-   "company": "Airbus Defence and Space",
-   "id": "16947-987782693-S",
-   "title": "Lackierer Doors Assembly (m/w/d) für 2 Jahre befristet",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "Donauwörth, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-987782693-S",
-   "posted": "2026-12-01",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-02T11:13:44+00:00",
-   "closed_at": "2026-12-15T06:51:57+00:00"
   },
   {
    "company": "CERN",
@@ -57909,19 +57883,6 @@
    "closed_at": "2026-12-15T11:38:35+00:00"
   },
   {
-   "company": "Airbus Defence and Space",
-   "id": "16947-987451534-S",
-   "title": "Composite Structural Design Engineer (d/m/w)",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "Manching, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-987451534-S",
-   "posted": "2026-11-30",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-11-30T23:16:38+00:00",
-   "closed_at": "2026-12-15T06:51:57+00:00"
-  },
-  {
    "company": "RENK",
    "id": "18121-0069058956-S",
    "title": "Betriebsingenieur/Technische Assistenz (m/w/d)",
@@ -60268,19 +60229,6 @@
    "closed_at": "2026-12-28T09:16:17+00:00"
   },
   {
-   "company": "Airbus Defence and Space",
-   "id": "16947-986762105-S",
-   "title": "Program Quality Manager EF / ESCAN (d/f/m)",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "Manching, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-986762105-S",
-   "posted": "2026-11-26",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-26T18:56:31+00:00",
-   "closed_at": "2026-12-15T06:51:57+00:00"
-  },
-  {
    "company": "CERN",
    "id": "744000163856804",
    "title": "Particle Detector Production Physicist (EP-NU-2026-184-GRAP)",
@@ -61963,18 +61911,6 @@
    "first_seen": "2026-11-24T12:19:51+00:00"
   },
   {
-   "company": "CERN",
-   "id": "744000163403155",
-   "title": "Superconducting Magnet Engineer (TE-MSC-LMF-2026-179-GRAP)",
-   "location": "Geneva, CH",
-   "url": "https://jobs.smartrecruiters.com/CERN/744000163403155",
-   "posted": "2026-11-24",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-11-24T12:19:51+00:00",
-   "closed_at": "2026-12-15T06:51:57+00:00"
-  },
-  {
    "company": "TKMS",
    "id": "16604-977554-008-S",
    "title": "Project Value Engineer (m/w/d)",
@@ -62913,18 +62849,6 @@
    "closed_at": "2026-12-15T14:15:45+00:00"
   },
   {
-   "company": "CERN",
-   "id": "744000163183839",
-   "title": "Junior Electrical Testing Engineer (HSE-OHS-2026-263-GRAE)",
-   "location": "Geneva, CH",
-   "url": "https://jobs.smartrecruiters.com/CERN/744000163183839",
-   "posted": "2026-11-23",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-11-23T14:26:24+00:00",
-   "closed_at": "2026-12-15T06:51:57+00:00"
-  },
-  {
    "company": "RENK",
    "id": "18121-0068902131-S",
    "title": "Industriemechaniker (m/w/d) Montagesupport",
@@ -63032,18 +62956,6 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-23T14:26:24+00:00"
-  },
-  {
-   "company": "CERN",
-   "id": "744000163158559",
-   "title": "AI Engineer (OSI-SIS-TS-2026-178-GRAP)",
-   "location": "Geneva, CH",
-   "url": "https://jobs.smartrecruiters.com/CERN/744000163158559",
-   "posted": "2026-11-23",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-11-23T14:26:24+00:00",
-   "closed_at": "2026-12-15T06:51:57+00:00"
   },
   {
    "company": "Ferchau (Stuttgart region)",
@@ -83278,10 +83190,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892971002",
+   "id": "8892965002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Remote - Germany",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
+   "location": "Amsterdam, Netherlands",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
    "posted": "2026-12-21T03:47:42-05:00",
    "match": 2,
    "src": "site",
@@ -83289,10 +83201,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892965002",
+   "id": "8892971002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Amsterdam, Netherlands",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
+   "location": "Remote - Germany",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
    "posted": "2026-12-21T03:47:42-05:00",
    "match": 2,
    "src": "site",
@@ -104897,5 +104809,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-29T06:43:58+00:00"
+ "updated": "2026-12-29T07:12:38+00:00"
 }
