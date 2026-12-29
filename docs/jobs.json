@@ -1436,8 +1436,8 @@
   },
   "Akkodis": {
    "ok": true,
-   "count": 159,
-   "raw": 300
+   "count": 157,
+   "raw": 298
   },
   "ALB Fils Klinikum": {
    "ok": true,
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
-   "count": 0
+   "ok": true,
+   "count": 0,
+   "raw": 2
   },
   "IONOS": {
    "ok": true,
@@ -4887,7 +4887,7 @@
   "Databricks": {
    "ok": true,
    "count": 3,
-   "raw": 696
+   "raw": 695
   },
   "Anthropic": {
    "ok": true,
@@ -5677,7 +5677,7 @@
   "Airbus (Bremen)": {
    "ok": true,
    "count": 2,
-   "raw": 9
+   "raw": 10
   },
   "Airbus (Stade/Buxtehude)": {
    "ok": true,
@@ -18240,7 +18240,8 @@
    "posted": "2026-12-21",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-21T13:12:26+00:00"
+   "first_seen": "2026-12-21T13:12:26+00:00",
+   "closed_at": "2026-12-29T10:11:18+00:00"
   },
   {
    "company": "Akkodis",
@@ -18288,7 +18289,8 @@
    "posted": "2026-12-21",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-21T13:12:26+00:00"
+   "first_seen": "2026-12-21T13:12:26+00:00",
+   "closed_at": "2026-12-29T10:11:18+00:00"
   },
   {
    "company": "Akkodis",
@@ -91419,18 +91421,6 @@
   },
   {
    "company": "Helsing",
-   "id": "4888975101",
-   "title": "Technical Lead Engineer, UAV Development",
-   "location": "Munich",
-   "url": "https://helsing.ai/jobs/4888975101?gh_jid=4888975101",
-   "posted": "2026-12-07T04:30:39-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00",
-   "closed_at": "2026-12-15T09:41:25+00:00"
-  },
-  {
-   "company": "Helsing",
    "id": "4995343101",
    "title": "Systems Engineer - Weapon Integration",
    "location": "Munich",
@@ -104475,5 +104465,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-29T09:36:31+00:00"
+ "updated": "2026-12-29T10:11:18+00:00"
 }
