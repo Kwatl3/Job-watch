@@ -1001,7 +1001,7 @@
   },
   "Astos Solutions": {
    "ok": false,
-   "error": "ConnectionError: HTTPSConnectionPool(host='www.astos.de', port=443): Max retries exceeded with url: /company/careers (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.astos.de', port=443): Re",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.astos.de', port=443): Max retries exceeded with url: /company/careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.astos.de', port=443) at 0x",
    "count": 3
   },
   "Roxel": {
@@ -3947,7 +3947,7 @@
   "CoreWeave": {
    "ok": true,
    "count": 0,
-   "raw": 336
+   "raw": 337
   },
   "Infineon Technologies": {
    "ok": true,
@@ -4302,7 +4302,7 @@
   "Rocket Lab": {
    "ok": true,
    "count": 0,
-   "raw": 580
+   "raw": 585
   },
   "Lightmatter": {
    "ok": true,
@@ -4322,7 +4322,7 @@
   "Fluidstack": {
    "ok": true,
    "count": 0,
-   "raw": 214
+   "raw": 210
   },
   "Saronic": {
    "ok": true,
@@ -4922,7 +4922,7 @@
   "Alice & Bob": {
    "ok": true,
    "count": 0,
-   "raw": 32
+   "raw": 33
   },
   "Scaleway": {
    "ok": true,
@@ -39990,18 +39990,6 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-12-12T06:06:11+00:00"
-  },
-  {
-   "company": "The Exploration Company",
-   "id": "f351e521-bdde-4d8d-b69d-a4f885493df8",
-   "title": "Manufacturing Engineer - Production Planner Space Sector",
-   "location": "Düsseldorf",
-   "url": "https://jobs.ashbyhq.com/the-exploration-company/f351e521-bdde-4d8d-b69d-a4f885493df8",
-   "posted": "2026-12-12",
-   "match": 2,
-   "src": "site",
-   "first_seen": "2026-12-12T06:06:11+00:00",
-   "closed_at": "2026-12-15T15:39:40+00:00"
   },
   {
    "company": "Isar Aerospace",
@@ -103335,5 +103323,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-29T15:38:40+00:00"
+ "updated": "2026-12-29T16:14:39+00:00"
 }
