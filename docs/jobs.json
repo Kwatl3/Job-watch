@@ -3947,7 +3947,7 @@
   "CoreWeave": {
    "ok": true,
    "count": 0,
-   "raw": 339
+   "raw": 340
   },
   "Infineon Technologies": {
    "ok": true,
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": true,
-   "count": 0,
-   "raw": 2
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "count": 0
   },
   "IONOS": {
    "ok": true,
@@ -4302,7 +4302,7 @@
   "Rocket Lab": {
    "ok": true,
    "count": 0,
-   "raw": 591
+   "raw": 592
   },
   "Lightmatter": {
    "ok": true,
@@ -4312,7 +4312,7 @@
   "Crusoe": {
    "ok": true,
    "count": 0,
-   "raw": 240
+   "raw": 238
   },
   "Etched": {
    "ok": true,
@@ -4597,7 +4597,7 @@
   "Vast Data": {
    "ok": true,
    "count": 0,
-   "raw": 202
+   "raw": 203
   },
   "Vantage Data Centers": {
    "ok": true,
@@ -4617,7 +4617,7 @@
   "Pure Storage": {
    "ok": true,
    "count": 3,
-   "raw": 454
+   "raw": 455
   },
   "EdgeConnex": {
    "ok": true,
@@ -4812,7 +4812,7 @@
   "Twenty": {
    "ok": true,
    "count": 0,
-   "raw": 38
+   "raw": 39
   },
   "Synthesia": {
    "ok": true,
@@ -4867,7 +4867,7 @@
   "Celonis": {
    "ok": true,
    "count": 13,
-   "raw": 249
+   "raw": 247
   },
   "Dataiku": {
    "ok": true,
@@ -102841,5 +102841,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-29T18:39:44+00:00"
+ "updated": "2026-12-29T19:10:59+00:00"
 }
