@@ -3931,7 +3931,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
    "count": 6
   },
   "Cerebras": {
@@ -3947,7 +3947,7 @@
   "CoreWeave": {
    "ok": true,
    "count": 0,
-   "raw": 334
+   "raw": 335
   },
   "Infineon Technologies": {
    "ok": true,
@@ -46940,19 +46940,6 @@
   },
   {
    "company": "Akkodis",
-   "id": "12634-BB-648046-7878-5568-S",
-   "title": "Projektleiter TGA - Anlagenbau (m/w/d)",
-   "employer": "Akkodis Germany Tech Experts GmbH",
-   "location": "Essen, Ruhr, Nordrhein Westfalen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-648046-7878-5568-S",
-   "posted": "2026-12-08",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-08T17:04:25+00:00",
-   "closed_at": "2026-12-15T13:15:32+00:00"
-  },
-  {
-   "company": "Akkodis",
    "id": "12634-BB-648039-7878-6373-S",
    "title": "Projektleiter Entwicklung (m/w/d) Optische Messtechnik",
    "employer": "Akkodis Germany Tech Experts GmbH",
@@ -50340,19 +50327,6 @@
    "src": "agency",
    "first_seen": "2026-12-04T13:59:00+00:00",
    "closed_at": "2026-12-15T14:15:45+00:00"
-  },
-  {
-   "company": "Akkodis",
-   "id": "12634-BB-647683-7878-3811-S",
-   "title": "Disponent Produktion / Materialwirtschaft (m/w/d) im Bereich Einkauf",
-   "employer": "Akkodis Germany Tech Experts GmbH",
-   "location": "Leipzig, Sachsen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647683-7878-3811-S",
-   "posted": "2026-12-04",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-04T13:59:00+00:00",
-   "closed_at": "2026-12-15T13:15:32+00:00"
   },
   {
    "company": "Impact",
@@ -90387,6 +90361,17 @@
    "first_seen": "2026-10-09T06:15:45+00:00"
   },
   {
+   "company": "Isar Aerospace",
+   "id": "4974349101",
+   "title": "Senior DevX Engineer (f/m/d)",
+   "location": "Parsdorf, Bavaria, Germany",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4974349101",
+   "posted": "2026-12-29T08:28:46-05:00",
+   "match": 1,
+   "src": "site",
+   "first_seen": "2026-10-09T06:06:52+00:00"
+  },
+  {
    "company": "Hensoldt",
    "id": "https://jobs.hensoldt.net/job/F%C3%BCrstenfeldbruck-Musterpr%C3%BCfingenieur-Electrics-Avionics-%28wmd%29-82256/1334923755/",
    "title": "Musterprüfingenieur Electrics / Avionics (w/m/d)",
@@ -90503,17 +90488,6 @@
    "location": "Fürstenfeldbruck, DE, 82256",
    "url": "https://jobs.hensoldt.net/job/F%C3%BCrstenfeldbruck-Senior-Systemingenieur-IAMD-RADAR-%28wmd%29-82256/1348114355/",
    "posted": "2026-12-24",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
-   "company": "Isar Aerospace",
-   "id": "4974349101",
-   "title": "Senior DevX Engineer (f/m/d)",
-   "location": "Parsdorf, Bavaria, Germany",
-   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4974349101",
-   "posted": "2026-12-23T06:57:32-05:00",
    "match": 1,
    "src": "site",
    "first_seen": "2026-10-09T06:06:52+00:00"
@@ -91436,18 +91410,6 @@
    "match": 1,
    "src": "site",
    "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
-   "company": "Hensoldt",
-   "id": "https://jobs.hensoldt.net/job/Ulm-Lead-Engineer-for-EW-Systems-integrated-into-Aircrafts-%28wmd%29-89077/1355255255/",
-   "title": "Lead Engineer for EW Systems integrated into Aircrafts (w/m/d)",
-   "location": "Ulm, DE, 89077",
-   "url": "https://jobs.hensoldt.net/job/Ulm-Lead-Engineer-for-EW-Systems-integrated-into-Aircrafts-%28wmd%29-89077/1355255255/",
-   "posted": "2026-12-03",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00",
-   "closed_at": "2026-12-15T13:15:32+00:00"
   },
   {
    "company": "Hensoldt",
@@ -93198,18 +93160,6 @@
    "match": 2,
    "src": "site",
    "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
-   "company": "The Exploration Company",
-   "id": "e1371879-661c-49a6-9f5e-975b8211a162",
-   "title": "Mission Assurance Engineer",
-   "location": "Bordeaux, France",
-   "url": "https://jobs.ashbyhq.com/the-exploration-company/e1371879-661c-49a6-9f5e-975b8211a162",
-   "posted": "2026-05-04",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00",
-   "closed_at": "2026-12-15T13:15:32+00:00"
   },
   {
    "company": "Diehl",
@@ -104075,5 +104025,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-29T13:11:24+00:00"
+ "updated": "2026-12-29T13:36:51+00:00"
 }
