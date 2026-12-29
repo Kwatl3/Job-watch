@@ -3931,7 +3931,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
    "count": 6
   },
   "Cerebras": {
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
-   "count": 0
+   "ok": true,
+   "count": 0,
+   "raw": 2
   },
   "IONOS": {
    "ok": true,
@@ -4597,7 +4597,7 @@
   "Vast Data": {
    "ok": true,
    "count": 0,
-   "raw": 201
+   "raw": 202
   },
   "Vantage Data Centers": {
    "ok": true,
@@ -57801,32 +57801,6 @@
    "first_seen": "2026-11-30T23:16:38+00:00"
   },
   {
-   "company": "Lufthansa Technik",
-   "id": "13348-1628517-2-S",
-   "title": "Supply Chain Manager Logistik (m/w/divers)",
-   "employer": "Lufthansa Technik AG",
-   "location": "Hamburg, Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13348-1628517-2-S",
-   "posted": "2026-11-30",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-30T23:16:38+00:00",
-   "closed_at": "2026-12-14T23:37:53+00:00"
-  },
-  {
-   "company": "Lufthansa Technik (Hamburg)",
-   "id": "13348-1628517-2-S",
-   "title": "Supply Chain Manager Logistik (m/w/divers)",
-   "employer": "Lufthansa Technik AG",
-   "location": "Hamburg, Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13348-1628517-2-S",
-   "posted": "2026-11-30",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-30T23:16:38+00:00",
-   "closed_at": "2026-12-14T23:37:53+00:00"
-  },
-  {
    "company": "Akkodis",
    "id": "12634-BB-643234-7878-5693-S",
    "title": "Projektleiter:in Stillstandsmanagement",
@@ -62460,18 +62434,6 @@
    "src": "site",
    "first_seen": "2026-11-24T01:51:53+00:00",
    "closed_at": "2026-12-15T07:17:14+00:00"
-  },
-  {
-   "company": "ESA",
-   "id": "https://jobs.esa.int/job/Noordwijk-Antenna-Engineer/1447512233/",
-   "title": "Antenna Engineer",
-   "location": "Noordwijk, NL",
-   "url": "https://jobs.esa.int/job/Noordwijk-Antenna-Engineer/1447512233/",
-   "posted": "",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-11-24T01:51:53+00:00",
-   "closed_at": "2026-12-14T23:37:53+00:00"
   },
   {
    "company": "Röchling",
@@ -74895,32 +74857,6 @@
    "first_seen": "2026-11-17T19:45:00+00:00"
   },
   {
-   "company": "Liebherr-Aerospace",
-   "id": "10000-1208699817-S",
-   "title": "Fertigungsprüfer/ Endprüfer im Bereich Fertigung Flugsteuerung (m/w/d)",
-   "employer": "Liebherr-Aerospace Lindenberg GmbH",
-   "location": "Lindenberg im Allgäu, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208699817-S",
-   "posted": "2026-11-17",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-17T19:45:00+00:00",
-   "closed_at": "2026-12-14T23:37:53+00:00"
-  },
-  {
-   "company": "Liebherr-Aerospace",
-   "id": "10000-1208702305-S",
-   "title": "Fertigungsprüfer im Bereich Fertigung Flugsteuerung (m/w/d)",
-   "employer": "Liebherr-Aerospace Lindenberg GmbH",
-   "location": "Lindenberg im Allgäu, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208702305-S",
-   "posted": "2026-11-17",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-17T19:45:00+00:00",
-   "closed_at": "2026-12-14T23:37:53+00:00"
-  },
-  {
    "company": "Rohde & Schwarz",
    "id": "10001-1004026291-S",
    "title": "Elektroniker für Geräte und Systeme in der Endfertigung Netzwerkanalyse (m/w/d)",
@@ -74944,45 +74880,6 @@
    "src": "agency",
    "first_seen": "2026-11-17T19:45:00+00:00",
    "closed_at": "2026-12-16T23:35:58+00:00"
-  },
-  {
-   "company": "Liebherr-Aerospace",
-   "id": "10000-1208700271-S",
-   "title": "CNC-Schleifer im Fertigungssegment Flugsteuerung (m",
-   "employer": "Liebherr-Aerospace Lindenberg GmbH",
-   "location": "Lindenberg im Allgäu, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208700271-S",
-   "posted": "2026-11-17",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-17T19:45:00+00:00",
-   "closed_at": "2026-12-14T23:37:53+00:00"
-  },
-  {
-   "company": "Liebherr-Aerospace",
-   "id": "10000-1208701363-S",
-   "title": "CNC-Fräser im Fertigungssegment Flugsteuerung (m/w/d)",
-   "employer": "Liebherr-Aerospace Lindenberg GmbH",
-   "location": "Lindenberg im Allgäu, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208701363-S",
-   "posted": "2026-11-17",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-17T19:45:00+00:00",
-   "closed_at": "2026-12-14T23:37:53+00:00"
-  },
-  {
-   "company": "Liebherr-Aerospace",
-   "id": "10000-1208701058-S",
-   "title": "CNC-Dreher im Fertigungssegment Flugsteuerung (m/w/d)",
-   "employer": "Liebherr-Aerospace Lindenberg GmbH",
-   "location": "Lindenberg im Allgäu, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208701058-S",
-   "posted": "2026-11-17",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-17T19:45:00+00:00",
-   "closed_at": "2026-12-14T23:37:53+00:00"
   },
   {
    "company": "Rohde & Schwarz",
@@ -105356,5 +105253,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-28T23:36:47+00:00"
+ "updated": "2026-12-29T00:32:52+00:00"
 }
