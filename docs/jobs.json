@@ -3627,7 +3627,7 @@
   "Liebherr-Aerospace": {
    "ok": true,
    "count": 50,
-   "raw": 104
+   "raw": 103
   },
   "Collins Aerospace": {
    "ok": true,
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": true,
-   "count": 0,
-   "raw": 2
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "count": 0
   },
   "IONOS": {
    "ok": true,
@@ -5677,7 +5677,7 @@
   "Airbus (Bremen)": {
    "ok": true,
    "count": 2,
-   "raw": 10
+   "raw": 9
   },
   "Airbus (Stade/Buxtehude)": {
    "ok": true,
@@ -54500,19 +54500,6 @@
    "closed_at": "2026-12-15T14:15:45+00:00"
   },
   {
-   "company": "Akkodis",
-   "id": "12634-BB-645089-7878-8276-S",
-   "title": "Teamleiter Mechanische Fertigung (m/w/d)",
-   "employer": "Akkodis Germany Tech Experts GmbH",
-   "location": "Altenburg, Thüringen, Thueringen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-645089-7878-8276-S",
-   "posted": "2026-12-02",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-02T11:13:44+00:00",
-   "closed_at": "2026-12-15T08:19:39+00:00"
-  },
-  {
    "company": "Rohde & Schwarz",
    "id": "12951-ed451999-4334-4a70--S",
    "title": "Teamleiter Applikationsentwicklung für PCBA Testing (m/w/d)",
@@ -54623,19 +54610,6 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-12-02T11:13:44+00:00"
-  },
-  {
-   "company": "Akkodis",
-   "id": "12634-BB-645086-7878-9173-S",
-   "title": "Prozessingenieur Montage (m/w/d)",
-   "employer": "Akkodis Germany Tech Experts GmbH",
-   "location": "Altenburg, Thüringen, Thueringen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-645086-7878-9173-S",
-   "posted": "2026-12-02",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-12-02T11:13:44+00:00",
-   "closed_at": "2026-12-15T08:19:39+00:00"
   },
   {
    "company": "TKMS",
@@ -54815,19 +54789,6 @@
   },
   {
    "company": "Akkodis",
-   "id": "12634-BB-645427-7878-1339-S",
-   "title": "Industrial Engineer Montageprozesse - Energietechnik (m/w/d)",
-   "employer": "Akkodis Germany Tech Experts GmbH",
-   "location": "Frankfurt am Main, Hessen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-645427-7878-1339-S",
-   "posted": "2026-12-02",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-12-02T11:13:44+00:00",
-   "closed_at": "2026-12-15T08:19:39+00:00"
-  },
-  {
-   "company": "Akkodis",
    "id": "12634-BB-647793-7878-5630-S",
    "title": "IT Operations Engineer - Web-Infrastruktur und Containerbetrieb (m/w/d)",
    "employer": "Akkodis Germany Tech Experts GmbH",
@@ -54880,19 +54841,6 @@
   },
   {
    "company": "Akkodis",
-   "id": "12634-BB-647791-7878-5160-S",
-   "title": "Entwicklungsingenieur (m/w/d) Militär - Regelungstechnik & Embedded Systems",
-   "employer": "Akkodis Germany Tech Experts GmbH",
-   "location": "Schrobenhausen, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647791-7878-5160-S",
-   "posted": "2026-12-02",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-12-02T11:13:44+00:00",
-   "closed_at": "2026-12-15T08:19:39+00:00"
-  },
-  {
-   "company": "Akkodis",
    "id": "12634-BB-646898-7878-3799-S",
    "title": "Cybersecurity Engineer (m/w/d) Vehicle Systems",
    "employer": "Akkodis Germany Tech Experts GmbH",
@@ -54929,19 +54877,6 @@
    "src": "agency",
    "first_seen": "2026-12-02T11:13:44+00:00",
    "closed_at": "2026-12-16T08:17:43+00:00"
-  },
-  {
-   "company": "Akkodis",
-   "id": "12634-BB-645088-7878-2032-S",
-   "title": "Abteilungsleiter Produktentwicklung (m/w/d)",
-   "employer": "Akkodis Germany Tech Experts GmbH",
-   "location": "Altenburg, Thüringen, Thueringen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-645088-7878-2032-S",
-   "posted": "2026-12-02",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-12-02T11:13:44+00:00",
-   "closed_at": "2026-12-15T08:19:39+00:00"
   },
   {
    "company": "The Exploration Company",
@@ -63843,18 +63778,6 @@
    "seed": true
   },
   {
-   "company": "Hensoldt",
-   "id": "https://jobs.hensoldt.net/job/Ulm-Industriemechaniker-%28mwd%29-Baugruppenmontage-89077/1374586255/",
-   "title": "Industriemechaniker (m/w/d) Baugruppenmontage",
-   "location": "Ulm, DE, 89077",
-   "url": "https://jobs.hensoldt.net/job/Ulm-Industriemechaniker-%28mwd%29-Baugruppenmontage-89077/1374586255/",
-   "posted": "2026-11-25",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "closed_at": "2026-12-15T08:19:39+00:00"
-  },
-  {
    "company": "Isar Aerospace",
    "id": "5004882101",
    "title": "Supply Chain & Logistics Specialist (m/f/d)",
@@ -65041,20 +64964,6 @@
    "first_seen": "2026-11-22T19:38:54+00:00",
    "seed": true,
    "closed_at": "2026-12-16T18:25:01+00:00"
-  },
-  {
-   "company": "Hensoldt (Ulm/Oberkochen)",
-   "id": "19627-44557160-116-S",
-   "title": "Industriemechaniker (m/w/d) Baugruppenmontage",
-   "employer": "Hensoldt Holding Germany GmbH",
-   "location": "Ulm, Donau, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19627-44557160-116-S",
-   "posted": "2026-11-07",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true,
-   "closed_at": "2026-12-15T08:19:39+00:00"
   },
   {
    "company": "OHB (Bremen)",
@@ -84617,18 +84526,6 @@
    "match": 2,
    "src": "site",
    "first_seen": "2026-10-12T18:29:50+00:00"
-  },
-  {
-   "company": "Quantum Systems",
-   "id": "2661743",
-   "title": "Development Engineer Production (m/f/d) -  Focus Hardware",
-   "location": "Gilching, Germany",
-   "url": "https://career.quantum-systems.com/o/development-engineer-production-mfd-fokus-hardware",
-   "posted": "2026-07-01",
-   "match": 2,
-   "src": "site",
-   "first_seen": "2026-10-12T18:29:50+00:00",
-   "closed_at": "2026-12-15T08:19:39+00:00"
   },
   {
    "company": "Quantum Systems",
@@ -104798,5 +104695,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-29T08:15:30+00:00"
+ "updated": "2026-12-29T08:36:29+00:00"
 }
