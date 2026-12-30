@@ -3840,9 +3840,9 @@
    "raw": 0
   },
   "Helsing": {
-   "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/helsing/jobs (Caused by ResponseError('too many 429 error responses'))",
-   "count": 53
+   "ok": true,
+   "count": 53,
+   "raw": 150
   },
   "Stark Defence": {
    "ok": false,
@@ -3860,9 +3860,9 @@
    "raw": 4
   },
   "Isar Aerospace": {
-   "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/isaraerospace/jobs (Caused by ResponseError('too many 429 error responses'))",
-   "count": 79
+   "ok": true,
+   "count": 79,
+   "raw": 183
   },
   "Rocket Factory Augsburg": {
    "ok": true,
@@ -3931,7 +3931,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
    "count": 6
   },
   "Cerebras": {
@@ -3945,9 +3945,9 @@
    "raw": 117
   },
   "CoreWeave": {
-   "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/coreweave/jobs (Caused by ResponseError('too many 429 error responses'))",
-   "count": 0
+   "ok": true,
+   "count": 0,
+   "raw": 340
   },
   "Infineon Technologies": {
    "ok": true,
@@ -4160,9 +4160,9 @@
    "raw": 0
   },
   "Formlabs": {
-   "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/formlabs/jobs (Caused by ResponseError('too many 429 error responses'))",
-   "count": 5
+   "ok": true,
+   "count": 5,
+   "raw": 300
   },
   "Carbon": {
    "ok": false,
@@ -4302,7 +4302,7 @@
   "Rocket Lab": {
    "ok": true,
    "count": 0,
-   "raw": 601
+   "raw": 603
   },
   "Lightmatter": {
    "ok": true,
@@ -4572,7 +4572,7 @@
   "Astera Labs": {
    "ok": true,
    "count": 3,
-   "raw": 178
+   "raw": 177
   },
   "Black Semiconductor": {
    "ok": true,
@@ -80698,10 +80698,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892965002",
+   "id": "8892971002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Amsterdam, Netherlands",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
+   "location": "Remote - Germany",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
    "posted": "2026-12-21T03:47:42-05:00",
    "match": 2,
    "src": "site",
@@ -80709,10 +80709,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892971002",
+   "id": "8892965002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Remote - Germany",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
+   "location": "Amsterdam, Netherlands",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
    "posted": "2026-12-21T03:47:42-05:00",
    "match": 2,
    "src": "site",
@@ -101732,5 +101732,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-30T18:39:23+00:00"
+ "updated": "2026-12-30T19:11:21+00:00"
 }
