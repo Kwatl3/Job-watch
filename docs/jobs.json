@@ -985,9 +985,9 @@
    "raw": 92
   },
   "Thales (Workday, Germany)": {
-   "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='thales.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/thales/Careers/jobs (Caused by ResponseError('too many 429 error responses'))",
-   "count": 38
+   "ok": true,
+   "count": 38,
+   "raw": 140
   },
   "ESA": {
    "ok": true,
@@ -1092,7 +1092,7 @@
   "MTU Aero Engines": {
    "ok": true,
    "count": 2,
-   "raw": 70
+   "raw": 69
   },
   "Diehl": {
    "ok": false,
@@ -3931,7 +3931,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
    "count": 6
   },
   "Cerebras": {
@@ -5742,7 +5742,7 @@
   "Hensoldt (Ulm/Oberkochen)": {
    "ok": true,
    "count": 31,
-   "raw": 66
+   "raw": 65
   },
   "OHB (Bremen)": {
    "ok": true,
@@ -11396,7 +11396,7 @@
    "title": "Private Cloud Engineer (w/m/d)",
    "location": "Stuttgart",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Stuttgart/Private-Cloud-Engineer--w-m-d-_R0352065-1",
-   "posted": "Posted 5 Days Ago",
+   "posted": "Posted 6 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-23T23:36:29+00:00"
@@ -14726,7 +14726,7 @@
    "title": "FPGA Engineer (m/f/d)",
    "location": "DITZINGEN SRA OME",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/DITZINGEN-SRA-OME/FPGA-Engineer--m-f-d----Digital-Front-End---Real-Time-Waveform-Generation_R0332177-1",
-   "posted": "Posted 7 Days Ago",
+   "posted": "Posted 8 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-23T00:49:17+00:00"
@@ -14737,7 +14737,7 @@
    "title": "UMS GmbH Ulm - Anlagen-/Prozessingenieur (m/w/d)",
    "location": "Ulm-UMS",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Ulm-UMS/UMS-GmbH-Ulm---Anlagen--Prozessingenieur--m-w-d-_R0352490",
-   "posted": "Posted 6 Days Ago",
+   "posted": "Posted 7 Days Ago",
    "match": 2,
    "src": "site",
    "first_seen": "2026-12-23T00:49:17+00:00"
@@ -14748,7 +14748,7 @@
    "title": "System Engineering Team Manager",
    "location": "Hengelo",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Hengelo/System-Engineering-Team-Manager_R0349383-1",
-   "posted": "Posted 6 Days Ago",
+   "posted": "Posted 7 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-23T00:49:17+00:00"
@@ -14759,7 +14759,7 @@
    "title": "System Engineer (Open also to Protected Categories, Law 68/99)",
    "location": "Gorgonzola",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Gorgonzola/System-Engineer--Open-also-to-Protected-Categories--Law-68-99-_R0352716",
-   "posted": "Posted 6 Days Ago",
+   "posted": "Posted 7 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-23T00:49:17+00:00"
@@ -14770,7 +14770,7 @@
    "title": "Product Owner, Engineering Environment (w/m/d)",
    "location": "Stuttgart",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Stuttgart/Product-Owner--Engineering-Environment--w-m-d-_R0351709",
-   "posted": "Posted 6 Days Ago",
+   "posted": "Posted 7 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-23T00:49:17+00:00"
@@ -14781,7 +14781,7 @@
    "title": "Head of Engineering NIS (m/w/d)",
    "location": "Kiel",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Kiel/Head-of-Engineering-NIS--m-w-d-_R0352379",
-   "posted": "Posted 10 Days Ago",
+   "posted": "Posted 11 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-23T00:49:17+00:00"
@@ -14792,7 +14792,7 @@
    "title": "Engineering Delivery Manager",
    "location": "Bern-Stauffacherstrasse",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Bern-Stauffacherstrasse/Engineering-Delivery-Manager_R0349904",
-   "posted": "Posted 10 Days Ago",
+   "posted": "Posted 11 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-23T00:49:17+00:00"
@@ -28635,7 +28635,7 @@
    "title": "Fachkraft für mechanische Fertigung / CNC-Bearbeitung (m/w/d)",
    "location": "Ulm",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Ulm/Fachkraft-fr-mechanische-Fertigung---CNC-Bearbeitung--m-w-d-_R0351840",
-   "posted": "Posted 13 Days Ago",
+   "posted": "Posted 14 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-16T23:09:15+00:00"
@@ -37569,7 +37569,7 @@
    "title": "Engineering Processes, Methods & Digitalization Manager (m/f/d)",
    "location": "DITZINGEN SRA OME",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/DITZINGEN-SRA-OME/Engineering-Processes--Methods---Digitalization-Manager--m-f-d-_R0351656",
-   "posted": "Posted 14 Days Ago",
+   "posted": "Posted 15 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-15T02:44:05+00:00"
@@ -37580,7 +37580,7 @@
    "title": "Engineering Operations & Performance Manager (m/f/d)",
    "location": "DITZINGEN SRA OME",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/DITZINGEN-SRA-OME/Engineering-Operations---Performance-Manager--m-f-d-_R0351643",
-   "posted": "Posted 14 Days Ago",
+   "posted": "Posted 15 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-15T02:44:05+00:00"
@@ -37591,7 +37591,7 @@
    "title": "Engineering Cyber Security & AI Deployment Manager (m/f/d)",
    "location": "DITZINGEN SRA OME",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/DITZINGEN-SRA-OME/Engineering-Cyber-Security---AI-Deployment-Manager--m-f-d-_R0351636",
-   "posted": "Posted 14 Days Ago",
+   "posted": "Posted 15 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-15T02:44:05+00:00"
@@ -39933,7 +39933,7 @@
    "title": "Systems Engineer (m/w/d)",
    "location": "Wedel",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Wedel/Systems-Engineer--m-w-d-_R0348769",
-   "posted": "Posted 20 Days Ago",
+   "posted": "Posted 21 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-13T09:57:20+00:00"
@@ -39944,7 +39944,7 @@
    "title": "Lagerfachkraft (m/w/d)  Produktionslager & Transporte",
    "location": "Ulm",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Ulm/Lagerfachkraft--m-w-d---Produktionslager---Transporte_R0350024-1",
-   "posted": "Posted 20 Days Ago",
+   "posted": "Posted 21 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-13T09:57:20+00:00"
@@ -39955,7 +39955,7 @@
    "title": "Analogue and Digital Circuit Technology Engineer (w/m/d)",
    "location": "DITZINGEN SRA OME",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/DITZINGEN-SRA-OME/Analogue-and-Digital-Circuit-Technology-Engineer--w-m-d-_R0349499",
-   "posted": "Posted 19 Days Ago",
+   "posted": "Posted 20 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-13T09:57:20+00:00"
@@ -39966,7 +39966,7 @@
    "title": "Technical Consultant & Project Manager",
    "location": "Stuttgart",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Stuttgart/Technical-Consultant---Project-Manager_R0350257-1",
-   "posted": "Posted 17 Days Ago",
+   "posted": "Posted 18 Days Ago",
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-13T09:57:20+00:00"
@@ -52231,7 +52231,7 @@
    "title": "UMS GmbH Ulm - Prozessingenieur (m/w/d) Cu-Galvanik",
    "location": "Ulm-UMS",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Ulm-UMS/UMS-GmbH-Ulm---Prozessingenieur--m-w-d-_R0349016",
-   "posted": "Posted 6 Days Ago",
+   "posted": "Posted 7 Days Ago",
    "match": 2,
    "src": "site",
    "first_seen": "2026-12-03T13:46:12+00:00"
@@ -52319,7 +52319,7 @@
    "title": "Prozessingenieur (m/w/d) Hardware",
    "location": "Ulm",
    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Ulm/Prozessingenieur--m-w-d--Hardware_R0348907",
-   "posted": "Posted 27 Days Ago",
+   "posted": "Posted 28 Days Ago",
    "match": 2,
    "src": "site",
    "first_seen": "2026-12-03T13:46:12+00:00"
@@ -73399,18 +73399,6 @@
    "match": 1,
    "src": "site",
    "first_seen": "2026-11-13T17:06:47+00:00"
-  },
-  {
-   "company": "Thales (Workday, Germany)",
-   "id": "/job/Stuttgart/Industrial-Logistics-Manager--m-w-d-_R0348039-1",
-   "title": "Industrial Logistics Manager (m/w/d)",
-   "location": "Stuttgart",
-   "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Stuttgart/Industrial-Logistics-Manager--m-w-d-_R0348039-1",
-   "posted": "Posted 30 Days Ago",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-11-13T17:06:47+00:00",
-   "closed_at": "2026-12-15T02:44:05+00:00"
   },
   {
    "company": "Airbus (Workday, Germany)",
@@ -102248,5 +102236,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-30T06:45:40+00:00"
+ "updated": "2026-12-30T07:14:04+00:00"
 }
