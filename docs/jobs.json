@@ -1437,7 +1437,7 @@
   "Akkodis": {
    "ok": true,
    "count": 159,
-   "raw": 298
+   "raw": 300
   },
   "ALB Fils Klinikum": {
    "ok": true,
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": true,
-   "count": 0,
-   "raw": 2
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "count": 0
   },
   "IONOS": {
    "ok": true,
@@ -4177,7 +4177,7 @@
   "Protolabs": {
    "ok": true,
    "count": 0,
-   "raw": 69
+   "raw": 68
   },
   "EOS (additive)": {
    "ok": true,
@@ -4536,8 +4536,8 @@
   },
   "HyImpulse": {
    "ok": true,
-   "count": 22,
-   "raw": 31
+   "count": 21,
+   "raw": 30
   },
   "Auterion": {
    "ok": true,
@@ -4857,7 +4857,7 @@
   "ClickHouse": {
    "ok": true,
    "count": 4,
-   "raw": 230
+   "raw": 231
   },
   "Parloa": {
    "ok": false,
@@ -5681,8 +5681,8 @@
   },
   "Airbus (Stade/Buxtehude)": {
    "ok": true,
-   "count": 2,
-   "raw": 6
+   "count": 1,
+   "raw": 5
   },
   "Airbus Defence and Space (Bremen)": {
    "ok": true,
@@ -6856,7 +6856,8 @@
    "posted": "2026-12-18",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-29T23:12:19+00:00"
+   "first_seen": "2026-12-29T23:12:19+00:00",
+   "closed_at": "2026-12-30T13:38:29+00:00"
   },
   {
    "company": "Dekra",
@@ -50954,7 +50955,8 @@
    "posted": "2026-10-19",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-12-04T13:59:00+00:00"
+   "first_seen": "2026-12-04T13:59:00+00:00",
+   "closed_at": "2026-12-30T13:38:29+00:00"
   },
   {
    "company": "HyImpulse",
@@ -72637,18 +72639,6 @@
    "match": 1,
    "src": "site",
    "first_seen": "2026-11-17T19:45:00+00:00"
-  },
-  {
-   "company": "Helsing",
-   "id": "5040443101",
-   "title": "Senior Warhead Engineer – Lethality Centre of Excellence",
-   "location": "Munich",
-   "url": "https://helsing.ai/jobs/5040443101?gh_jid=5040443101",
-   "posted": "2026-12-07T04:30:39-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-11-17T19:45:00+00:00",
-   "closed_at": "2026-12-16T13:36:18+00:00"
   },
   {
    "company": "Helsing",
@@ -102237,5 +102227,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-30T13:12:36+00:00"
+ "updated": "2026-12-30T13:38:29+00:00"
 }
