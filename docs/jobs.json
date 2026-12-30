@@ -1436,8 +1436,8 @@
   },
   "Akkodis": {
    "ok": true,
-   "count": 159,
-   "raw": 300
+   "count": 158,
+   "raw": 299
   },
   "ALB Fils Klinikum": {
    "ok": true,
@@ -3887,7 +3887,7 @@
   "Airbus Defence and Space": {
    "ok": true,
    "count": 54,
-   "raw": 107
+   "raw": 106
   },
   "Dornier": {
    "ok": true,
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
-   "count": 0
+   "ok": true,
+   "count": 0,
+   "raw": 2
   },
   "IONOS": {
    "ok": true,
@@ -20247,7 +20247,8 @@
    "posted": "2026-12-21",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-21T10:12:11+00:00"
+   "first_seen": "2026-12-21T10:12:11+00:00",
+   "closed_at": "2026-12-30T06:21:23+00:00"
   },
   {
    "company": "Akkodis",
@@ -34699,19 +34700,6 @@
   },
   {
    "company": "Bertrandt",
-   "id": "12288-5022007805-S",
-   "title": "Medientechnologe Druck (m/w/d)",
-   "employer": "Bertrandt AG",
-   "location": "Dortmund, Nordrhein Westfalen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022007805-S",
-   "posted": "2026-12-15",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-15T13:15:32+00:00",
-   "closed_at": "2026-12-16T06:18:31+00:00"
-  },
-  {
-   "company": "Bertrandt",
    "id": "12288-5021844690-S",
    "title": "Mechatroniker / Elektroniker (m/w/d)",
    "employer": "Bertrandt AG",
@@ -35018,19 +35006,6 @@
   },
   {
    "company": "Bertrandt",
-   "id": "12288-5022012430-S",
-   "title": "Elektrokonstrukteur ELCAD (m/w/d)",
-   "employer": "Bertrandt AG",
-   "location": "Witten, Nordrhein Westfalen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022012430-S",
-   "posted": "2026-12-15",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-12-15T13:15:32+00:00",
-   "closed_at": "2026-12-16T06:18:31+00:00"
-  },
-  {
-   "company": "Bertrandt",
    "id": "12288-5021779278-S",
    "title": "Elektrokonstrukteur / Elektroingenieur (w/m/d)",
    "employer": "Bertrandt AG",
@@ -35041,19 +35016,6 @@
    "src": "agency",
    "first_seen": "2026-12-15T13:15:32+00:00",
    "closed_at": "2026-12-21T17:10:18+00:00"
-  },
-  {
-   "company": "Bertrandt",
-   "id": "12288-5022067554-S",
-   "title": "Elektrokonstrukteur (m/w/d) Maschinen- und Anlagenbau",
-   "employer": "Bertrandt AG",
-   "location": "Laupheim, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022067554-S",
-   "posted": "2026-12-15",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-12-15T13:15:32+00:00",
-   "closed_at": "2026-12-16T06:18:31+00:00"
   },
   {
    "company": "Bertrandt",
@@ -37237,19 +37199,6 @@
    "src": "agency",
    "first_seen": "2026-12-15T08:19:39+00:00",
    "closed_at": "2026-12-22T09:13:14+00:00"
-  },
-  {
-   "company": "Akkodis",
-   "id": "12634-BB-647292-7878-4951-S",
-   "title": "Spezialist Qualität Elektrotechnik / Mechatronik m/w/d)",
-   "employer": "Akkodis Germany Tech Experts GmbH",
-   "location": "Oberursel (Taunus), Hessen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647292-7878-4951-S",
-   "posted": "2026-12-15",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-15T08:19:39+00:00",
-   "closed_at": "2026-12-16T06:18:31+00:00"
   },
   {
    "company": "Akkodis",
@@ -102412,5 +102361,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-30T05:38:47+00:00"
+ "updated": "2026-12-30T06:21:23+00:00"
 }
