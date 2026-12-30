@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": true,
-   "count": 0,
-   "raw": 2
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "count": 0
   },
   "IONOS": {
    "ok": true,
@@ -49413,19 +49413,6 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-12-04T13:59:00+00:00"
-  },
-  {
-   "company": "Akkodis",
-   "id": "12634-BB-647939-7878-1598-S",
-   "title": "Scientist Quality Control Biologicals (m/w/d)",
-   "employer": "Akkodis Germany Tech Experts GmbH",
-   "location": "Biberach an der Riß, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647939-7878-1598-S",
-   "posted": "2026-12-04",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-04T13:59:00+00:00",
-   "closed_at": "2026-12-16T12:15:52+00:00"
   },
   {
    "company": "CSG",
@@ -102079,5 +102066,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-30T11:38:06+00:00"
+ "updated": "2026-12-30T12:17:41+00:00"
 }
