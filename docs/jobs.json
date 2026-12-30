@@ -1132,7 +1132,7 @@
   "Quantum Systems": {
    "ok": true,
    "count": 8,
-   "raw": 216
+   "raw": 215
   },
   "Terma": {
    "ok": true,
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": true,
-   "count": 0,
-   "raw": 2
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "count": 0
   },
   "IONOS": {
    "ok": true,
@@ -4655,9 +4655,9 @@
    "raw": 0
   },
   "Q.ANT": {
-   "ok": true,
-   "count": 1,
-   "raw": 12
+   "ok": false,
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://q-ant-gmbh.jobs.personio.de/xml",
+   "count": 1
   },
   "Smart Photonics": {
    "ok": true,
@@ -5681,8 +5681,8 @@
   },
   "Airbus (Stade/Buxtehude)": {
    "ok": true,
-   "count": 1,
-   "raw": 5
+   "count": 2,
+   "raw": 6
   },
   "Airbus Defence and Space (Bremen)": {
    "ok": true,
@@ -5862,6 +5862,18 @@
  },
  "jobs": [
   {
+   "company": "Bertrandt",
+   "id": "12288-5036637275-S",
+   "title": "Prüfingenieur Elektronik (m/w/d)",
+   "employer": "Bertrandt AG",
+   "location": "Dresden, Sachsen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5036637275-S",
+   "posted": "2026-12-30",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-30T09:14:13+00:00"
+  },
+  {
    "company": "Dekra",
    "id": "11119-5036252795-S",
    "title": "Produktionsmitarbeiter / Produktionshelfer (m/w/d) – Lebensmittelproduktion",
@@ -5957,8 +5969,7 @@
    "posted": "2026-12-18",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-29T23:12:19+00:00",
-   "closed_at": "2026-12-30T08:16:36+00:00"
+   "first_seen": "2026-12-29T23:12:19+00:00"
   },
   {
    "company": "Dekra",
@@ -34657,7 +34668,8 @@
    "posted": "2026-12-15",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-15T13:15:32+00:00"
+   "first_seen": "2026-12-15T13:15:32+00:00",
+   "closed_at": "2026-12-30T09:14:13+00:00"
   },
   {
    "company": "Bertrandt",
@@ -49214,19 +49226,6 @@
    "first_seen": "2026-12-04T17:51:52+00:00"
   },
   {
-   "company": "Akkodis",
-   "id": "12634-BB-647954-7878-9969-S",
-   "title": "Manufacturing Engineer - Werkzeugtechnik (m/w/d)",
-   "employer": "Akkodis Germany Tech Experts GmbH",
-   "location": "Oberursel (Taunus), Hessen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647954-7878-9969-S",
-   "posted": "2026-12-04",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-12-04T17:51:52+00:00",
-   "closed_at": "2026-12-16T09:13:05+00:00"
-  },
-  {
    "company": "CERN",
    "id": "744000165268629",
    "title": "Cooling System Research Engineer (EP-DT-DC-2026-272-GRAE)",
@@ -50987,19 +50986,6 @@
    "src": "agency",
    "first_seen": "2026-12-04T08:31:21+00:00",
    "closed_at": "2026-12-17T08:15:04+00:00"
-  },
-  {
-   "company": "Akkodis",
-   "id": "12634-BB-647914-7878-9364-S",
-   "title": "Elektrokonstrukteur EPLAN P8 (m/w/d)",
-   "employer": "Akkodis Germany Tech Experts GmbH",
-   "location": "Oberkochen, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647914-7878-9364-S",
-   "posted": "2026-12-04",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-12-04T08:31:21+00:00",
-   "closed_at": "2026-12-16T09:13:05+00:00"
   },
   {
    "company": "Isar Aerospace",
@@ -71486,19 +71472,6 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-19T09:22:38+00:00"
-  },
-  {
-   "company": "TKMS",
-   "id": "16604-976962-008-S",
-   "title": "Projekt-/Systemingenieur Racks und Konsolen (m/w/d)",
-   "employer": "TKMS GmbH",
-   "location": "Böhnhusen, Schleswig Holstein",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-976962-008-S",
-   "posted": "2026-11-19",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-19T09:22:38+00:00",
-   "closed_at": "2026-12-16T09:13:05+00:00"
   },
   {
    "company": "TKMS",
@@ -102218,5 +102191,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-30T08:38:19+00:00"
+ "updated": "2026-12-30T09:14:13+00:00"
 }
