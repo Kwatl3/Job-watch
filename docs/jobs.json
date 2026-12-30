@@ -1092,7 +1092,7 @@
   "MTU Aero Engines": {
    "ok": true,
    "count": 2,
-   "raw": 70
+   "raw": 71
   },
   "Diehl": {
    "ok": false,
@@ -1117,7 +1117,7 @@
   "RENK": {
    "ok": true,
    "count": 29,
-   "raw": 56
+   "raw": 55
   },
   "OHB": {
    "ok": true,
@@ -2597,7 +2597,7 @@
   "Rud. Otto Meyer Technik": {
    "ok": true,
    "count": 22,
-   "raw": 93
+   "raw": 92
   },
   "Rutronik Elektronische Bauelemente": {
    "ok": true,
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": true,
-   "count": 0,
-   "raw": 2
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "count": 0
   },
   "IONOS": {
    "ok": true,
@@ -4302,7 +4302,7 @@
   "Rocket Lab": {
    "ok": true,
    "count": 0,
-   "raw": 580
+   "raw": 579
   },
   "Lightmatter": {
    "ok": true,
@@ -4597,7 +4597,7 @@
   "Vast Data": {
    "ok": true,
    "count": 0,
-   "raw": 202
+   "raw": 203
   },
   "Vantage Data Centers": {
    "ok": true,
@@ -4822,7 +4822,7 @@
   "ElevenLabs": {
    "ok": true,
    "count": 0,
-   "raw": 67
+   "raw": 66
   },
   "Krea": {
    "ok": true,
@@ -5681,8 +5681,8 @@
   },
   "Airbus (Stade/Buxtehude)": {
    "ok": true,
-   "count": 1,
-   "raw": 5
+   "count": 3,
+   "raw": 7
   },
   "Airbus Defence and Space (Bremen)": {
    "ok": true,
@@ -5746,8 +5746,8 @@
   },
   "OHB (Bremen)": {
    "ok": true,
-   "count": 65,
-   "raw": 108
+   "count": 60,
+   "raw": 94
   },
   "ArianeGroup (Bremen/Ottobrunn)": {
    "ok": true,
@@ -7145,8 +7145,7 @@
    "posted": "2026-12-18",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-29T23:12:19+00:00",
-   "closed_at": "2026-12-30T13:38:29+00:00"
+   "first_seen": "2026-12-29T23:12:19+00:00"
   },
   {
    "company": "Dekra",
@@ -38009,8 +38008,7 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T10:39:27+00:00",
-   "closed_at": "2026-12-30T08:16:36+00:00"
+   "first_seen": "2026-12-15T10:39:27+00:00"
   },
   {
    "company": "Isar Aerospace",
@@ -49317,18 +49315,6 @@
    "closed_at": "2026-12-26T12:29:13+00:00"
   },
   {
-   "company": "CERN",
-   "id": "744000165383149",
-   "title": "Mechanical/Electromechanical Technician (ATLAS ITk Upgrade) (EP-DT-EO-2026-215-LD)",
-   "location": "Geneva, CH",
-   "url": "https://jobs.smartrecruiters.com/CERN/744000165383149",
-   "posted": "2026-12-05",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-12-05T17:53:00+00:00",
-   "closed_at": "2026-12-16T23:09:15+00:00"
-  },
-  {
    "company": "The Exploration Company",
    "id": "9a7f1c29-9d4e-4eec-8cdb-81610f76d1e1",
    "title": "Space Vehicle Systems Engineering & Integration Lead, Nyx",
@@ -49880,10 +49866,10 @@
   },
   {
    "company": "ESA",
-   "id": "https://jobs.esa.int/job/Noordwijk-Optoelectronics-Engineer/1463522333/",
+   "id": "https://jobs.esa.int/job/Noordwijk-Optoelectronics-Engineer/1463524233/",
    "title": "Optoelectronics Engineer",
    "location": "Noordwijk, NL",
-   "url": "https://jobs.esa.int/job/Noordwijk-Optoelectronics-Engineer/1463522333/",
+   "url": "https://jobs.esa.int/job/Noordwijk-Optoelectronics-Engineer/1463524233/",
    "posted": "",
    "match": 1,
    "src": "site",
@@ -49891,10 +49877,10 @@
   },
   {
    "company": "ESA",
-   "id": "https://jobs.esa.int/job/Noordwijk-Optoelectronics-Engineer/1463524233/",
+   "id": "https://jobs.esa.int/job/Noordwijk-Optoelectronics-Engineer/1463522333/",
    "title": "Optoelectronics Engineer",
    "location": "Noordwijk, NL",
-   "url": "https://jobs.esa.int/job/Noordwijk-Optoelectronics-Engineer/1463524233/",
+   "url": "https://jobs.esa.int/job/Noordwijk-Optoelectronics-Engineer/1463522333/",
    "posted": "",
    "match": 1,
    "src": "site",
@@ -60041,18 +60027,6 @@
    "closed_at": "2026-12-23T09:36:36+00:00"
   },
   {
-   "company": "ESA",
-   "id": "https://jobs.esa.int/job/Darmstadt-Radar-Engineer/1460768133/",
-   "title": "Radar Engineer",
-   "location": "Madrid, ES • Darmstadt, DE",
-   "url": "https://jobs.esa.int/job/Darmstadt-Radar-Engineer/1460768133/",
-   "posted": "",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-11-25T15:58:31+00:00",
-   "closed_at": "2026-12-16T23:09:15+00:00"
-  },
-  {
    "company": "Neura Robotics",
    "id": "https://jobs.neura-robotics.com/offer-redirect/?offerApiId=MTBlODUyNmQtNjA0NC00OGFmLTk2ZDItNTQxNTEyZmY0ZGZi&showApplicationForm=false",
    "title": "Project Manager Industrialization (Human)",
@@ -65794,7 +65768,8 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true
+   "seed": true,
+   "closed_at": "2026-12-30T23:10:16+00:00"
   },
   {
    "company": "OHB (Bremen)",
@@ -65807,7 +65782,8 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true
+   "seed": true,
+   "closed_at": "2026-12-30T23:10:16+00:00"
   },
   {
    "company": "Mühlbauer Technologies",
@@ -65833,7 +65809,8 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true
+   "seed": true,
+   "closed_at": "2026-12-30T23:10:16+00:00"
   },
   {
    "company": "OHB",
@@ -65857,7 +65834,8 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true
+   "seed": true,
+   "closed_at": "2026-12-30T23:10:16+00:00"
   },
   {
    "company": "OHB (Bremen)",
@@ -65870,7 +65848,8 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true
+   "seed": true,
+   "closed_at": "2026-12-30T23:10:16+00:00"
   },
   {
    "company": "Schuler",
@@ -101732,5 +101711,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-30T22:36:33+00:00"
+ "updated": "2026-12-30T23:10:16+00:00"
 }
