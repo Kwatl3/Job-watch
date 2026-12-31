@@ -3626,8 +3626,8 @@
   },
   "Liebherr-Aerospace": {
    "ok": true,
-   "count": 46,
-   "raw": 99
+   "count": 44,
+   "raw": 95
   },
   "Collins Aerospace": {
    "ok": true,
@@ -3931,7 +3931,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
    "count": 6
   },
   "Cerebras": {
@@ -3947,7 +3947,7 @@
   "CoreWeave": {
    "ok": true,
    "count": 0,
-   "raw": 341
+   "raw": 344
   },
   "Infineon Technologies": {
    "ok": true,
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
-   "count": 0
+   "ok": true,
+   "count": 0,
+   "raw": 2
   },
   "IONOS": {
    "ok": true,
@@ -34497,19 +34497,6 @@
   },
   {
    "company": "Bertrandt",
-   "id": "12288-5022672215-S",
-   "title": "Quality Officer - Qualifizierung & Validierung (m/w/d) in Teilzeit",
-   "employer": "Bertrandt AG",
-   "location": "Biberach an der Riß, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022672215-S",
-   "posted": "2026-12-15",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-15T15:14:57+00:00",
-   "closed_at": "2026-12-17T17:09:59+00:00"
-  },
-  {
-   "company": "Bertrandt",
    "id": "12288-5022647865-S",
    "title": "Projektmanager (w/m/d) Projektqualität",
    "employer": "Bertrandt AG",
@@ -35196,19 +35183,6 @@
    "closed_at": "2026-12-23T17:10:46+00:00"
   },
   {
-   "company": "Bertrandt",
-   "id": "12288-5022193708-S",
-   "title": "Verification Engineer Test Automation (m/w/d)",
-   "employer": "Bertrandt AG",
-   "location": "München, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022193708-S",
-   "posted": "2026-12-15",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-17T17:09:59+00:00"
-  },
-  {
    "company": "Akkodis",
    "id": "12634-BB-647412-7878-3152-S",
    "title": "Test & Industrialization Engineer (m/w/d) - Elektronik",
@@ -35570,19 +35544,6 @@
   },
   {
    "company": "Bertrandt",
-   "id": "12288-5022119587-S",
-   "title": "Konstrukteur Kältetechnik / Kryotechnik (m/w/d)",
-   "employer": "Bertrandt AG",
-   "location": "Dresden, Sachsen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022119587-S",
-   "posted": "2026-12-15",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-17T17:09:59+00:00"
-  },
-  {
-   "company": "Bertrandt",
    "id": "12288-5022318329-S",
    "title": "Konstrukteur (m/w/d)",
    "employer": "Bertrandt AG",
@@ -35773,7 +35734,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00",
+   "closed_at": "2026-12-31T17:10:08+00:00"
   },
   {
    "company": "Bertrandt",
@@ -37757,7 +37719,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T12:21:30+00:00"
+   "first_seen": "2026-12-15T12:21:30+00:00",
+   "closed_at": "2026-12-31T17:10:08+00:00"
   },
   {
    "company": "Bertrandt",
@@ -101064,5 +101027,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-31T16:36:33+00:00"
+ "updated": "2026-12-31T17:10:08+00:00"
 }
