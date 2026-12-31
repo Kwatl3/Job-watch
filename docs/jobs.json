@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
-   "count": 0
+   "ok": true,
+   "count": 0,
+   "raw": 2
   },
   "IONOS": {
    "ok": true,
@@ -4292,7 +4292,7 @@
   "Nebius": {
    "ok": true,
    "count": 15,
-   "raw": 311
+   "raw": 312
   },
   "Together AI": {
    "ok": true,
@@ -4887,7 +4887,7 @@
   "Databricks": {
    "ok": true,
    "count": 3,
-   "raw": 682
+   "raw": 683
   },
   "Anthropic": {
    "ok": true,
@@ -48195,18 +48195,6 @@
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-07T16:09:14+00:00"
-  },
-  {
-   "company": "Helsing",
-   "id": "5059749101",
-   "title": "Computational Aerodynamics Engineer",
-   "location": "Munich",
-   "url": "https://helsing.ai/jobs/5059749101?gh_jid=5059749101",
-   "posted": "2026-12-17T05:56:38-05:00",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-12-07T16:09:14+00:00",
-   "closed_at": "2026-12-17T18:36:58+00:00"
   },
   {
    "company": "TKMS",
@@ -100742,5 +100730,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-31T18:36:25+00:00"
+ "updated": "2026-12-31T19:09:40+00:00"
 }
