@@ -1111,8 +1111,8 @@
   },
   "TKMS": {
    "ok": true,
-   "count": 128,
-   "raw": 272
+   "count": 127,
+   "raw": 269
   },
   "RENK": {
    "ok": true,
@@ -1436,8 +1436,8 @@
   },
   "Akkodis": {
    "ok": true,
-   "count": 159,
-   "raw": 300
+   "count": 158,
+   "raw": 299
   },
   "ALB Fils Klinikum": {
    "ok": true,
@@ -3752,7 +3752,7 @@
   "Atlas Elektronik": {
    "ok": true,
    "count": 22,
-   "raw": 47
+   "raw": 46
   },
   "Vincorion": {
    "ok": true,
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": true,
-   "count": 0,
-   "raw": 2
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "count": 0
   },
   "IONOS": {
    "ok": true,
@@ -9099,7 +9099,8 @@
    "posted": "2026-12-28",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-28T09:16:17+00:00"
+   "first_seen": "2026-12-28T09:16:17+00:00",
+   "closed_at": "2026-12-31T09:12:42+00:00"
   },
   {
    "company": "TKMS",
@@ -21759,7 +21760,8 @@
    "posted": "2026-12-21",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-21T10:12:11+00:00"
+   "first_seen": "2026-12-21T10:12:11+00:00",
+   "closed_at": "2026-12-31T09:12:42+00:00"
   },
   {
    "company": "Akkodis",
@@ -47368,19 +47370,6 @@
    "closed_at": "2026-12-18T15:36:38+00:00"
   },
   {
-   "company": "Akkodis",
-   "id": "12634-BB-646033-7878-6423-S",
-   "title": "Senior Systems Engineer (m/w/d) Architekturen militärischer Kommunikationssysteme",
-   "employer": "Akkodis Germany Tech Experts GmbH",
-   "location": "Schrobenhausen, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-646033-7878-6423-S",
-   "posted": "2026-12-08",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-08T17:04:25+00:00",
-   "closed_at": "2026-12-17T09:12:07+00:00"
-  },
-  {
    "company": "OHB",
    "id": "8936",
    "title": "Qualitätsmanager*in (m/w/d)",
@@ -55452,19 +55441,6 @@
    "first_seen": "2026-12-01T12:05:59+00:00"
   },
   {
-   "company": "TKMS",
-   "id": "16604-978225-008-S",
-   "title": "Technischer Produktdesigner (m/w/d)",
-   "employer": "TKMS GmbH",
-   "location": "Kiel, Schleswig Holstein",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-978225-008-S",
-   "posted": "2026-12-01",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-12-01T12:05:59+00:00",
-   "closed_at": "2026-12-17T09:12:07+00:00"
-  },
-  {
    "company": "Rohde & Schwarz",
    "id": "12951-c6eca026-62a5-44f2--S",
    "title": "Technischer Mitarbeiter Geräteprüfung - Quereinstieg Elektronikfertigung möglich (m/w/d)",
@@ -58449,32 +58425,6 @@
    "src": "agency",
    "first_seen": "2026-11-27T11:18:58+00:00",
    "closed_at": "2026-12-25T09:12:25+00:00"
-  },
-  {
-   "company": "TKMS",
-   "id": "16604-978019-008-S",
-   "title": "Hydroacoustic Engineer – Ausbringsysteme (m/w/d)",
-   "employer": "TKMS ATLAS ELEKTRONIK GmbH",
-   "location": "Bremen, Bremen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-978019-008-S",
-   "posted": "2026-11-27",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-27T11:18:58+00:00",
-   "closed_at": "2026-12-17T09:12:07+00:00"
-  },
-  {
-   "company": "Atlas Elektronik",
-   "id": "16604-978019-008-S",
-   "title": "Hydroacoustic Engineer – Ausbringsysteme (m/w/d)",
-   "employer": "TKMS ATLAS ELEKTRONIK GmbH",
-   "location": "Bremen, Bremen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-978019-008-S",
-   "posted": "2026-11-27",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-27T11:18:58+00:00",
-   "closed_at": "2026-12-17T09:12:07+00:00"
   },
   {
    "company": "CERN",
@@ -62510,19 +62460,6 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00"
-  },
-  {
-   "company": "TKMS",
-   "id": "16604-977000-008-S",
-   "title": "Senior Project Manager Commercial Service (m/w/d)",
-   "employer": "TKMS GmbH",
-   "location": "Kiel, Schleswig Holstein",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-977000-008-S",
-   "posted": "2026-11-19",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "closed_at": "2026-12-17T09:12:07+00:00"
   },
   {
    "company": "Bilfinger",
@@ -71235,19 +71172,6 @@
   },
   {
    "company": "TKMS",
-   "id": "16604-976989-008-S",
-   "title": "Systemingenieur für Brennstoffzellensysteme (m/w/d)",
-   "employer": "TKMS GmbH",
-   "location": "Kiel, Schleswig Holstein",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-976989-008-S",
-   "posted": "2026-11-19",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-19T09:22:38+00:00",
-   "closed_at": "2026-12-17T09:12:07+00:00"
-  },
-  {
-   "company": "TKMS",
    "id": "16604-977019-008-S",
    "title": "System-/Projektingenieur Elektrotechnik für Brennstoffzellen (m/w/d)",
    "employer": "TKMS GmbH",
@@ -71904,19 +71828,6 @@
    "match": 1,
    "src": "site",
    "first_seen": "2026-11-18T10:37:10+00:00"
-  },
-  {
-   "company": "TKMS",
-   "id": "16604-976916-008-S",
-   "title": "Projektleitung - Industrial Engineering",
-   "employer": "TKMS GmbH",
-   "location": "Kiel, Schleswig Holstein",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-976916-008-S",
-   "posted": "2026-11-18",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-11-18T10:37:10+00:00",
-   "closed_at": "2026-12-17T09:12:07+00:00"
   },
   {
    "company": "Bechtle",
@@ -72800,58 +72711,6 @@
    "match": 1,
    "src": "site",
    "first_seen": "2026-11-16T18:18:22+00:00"
-  },
-  {
-   "company": "TKMS",
-   "id": "16604-976724-008-S",
-   "title": "Prüfingenieur Tempest (m/w/d)",
-   "location": "Bremen, Bremen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-976724-008-S",
-   "posted": "2026-11-16",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-16T18:18:22+00:00",
-   "employer": "TKMS ATLAS ELEKTRONIK GmbH",
-   "closed_at": "2026-12-17T09:12:07+00:00"
-  },
-  {
-   "company": "Atlas Elektronik",
-   "id": "16604-976724-008-S",
-   "title": "Prüfingenieur Tempest (m/w/d)",
-   "location": "Bremen, Bremen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-976724-008-S",
-   "posted": "2026-11-16",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-16T18:18:22+00:00",
-   "employer": "TKMS ATLAS ELEKTRONIK GmbH",
-   "closed_at": "2026-12-17T09:12:07+00:00"
-  },
-  {
-   "company": "TKMS",
-   "id": "16604-976715-008-S",
-   "title": "Lead Safety Engineer (m/w/d)",
-   "location": "Bremen, Bremen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-976715-008-S",
-   "posted": "2026-11-16",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-16T18:18:22+00:00",
-   "employer": "TKMS ATLAS ELEKTRONIK GmbH",
-   "closed_at": "2026-12-17T09:12:07+00:00"
-  },
-  {
-   "company": "Atlas Elektronik",
-   "id": "16604-976715-008-S",
-   "title": "Lead Safety Engineer (m/w/d)",
-   "location": "Bremen, Bremen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-976715-008-S",
-   "posted": "2026-11-16",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-16T18:18:22+00:00",
-   "employer": "TKMS ATLAS ELEKTRONIK GmbH",
-   "closed_at": "2026-12-17T09:12:07+00:00"
   },
   {
    "company": "OHB",
@@ -80626,10 +80485,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892965002",
+   "id": "8892971002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Amsterdam, Netherlands",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
+   "location": "Remote - Germany",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
    "posted": "2026-12-21T03:47:42-05:00",
    "match": 2,
    "src": "site",
@@ -80637,10 +80496,10 @@
   },
   {
    "company": "Databricks",
-   "id": "8892971002",
+   "id": "8892965002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Remote - Germany",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
+   "location": "Amsterdam, Netherlands",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
    "posted": "2026-12-21T03:47:42-05:00",
    "match": 2,
    "src": "site",
@@ -101642,5 +101501,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-31T08:36:34+00:00"
+ "updated": "2026-12-31T09:12:42+00:00"
 }
