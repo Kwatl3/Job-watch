@@ -3721,8 +3721,8 @@
   },
   "FACC": {
    "ok": true,
-   "count": 7,
-   "raw": 11
+   "count": 5,
+   "raw": 7
   },
   "Hexcel": {
    "ok": true,
@@ -3947,7 +3947,7 @@
   "CoreWeave": {
    "ok": true,
    "count": 0,
-   "raw": 340
+   "raw": 341
   },
   "Infineon Technologies": {
    "ok": true,
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": true,
-   "count": 0,
-   "raw": 2
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "count": 0
   },
   "IONOS": {
    "ok": true,
@@ -4292,7 +4292,7 @@
   "Nebius": {
    "ok": true,
    "count": 15,
-   "raw": 309
+   "raw": 310
   },
   "Together AI": {
    "ok": true,
@@ -4302,7 +4302,7 @@
   "Rocket Lab": {
    "ok": true,
    "count": 0,
-   "raw": 576
+   "raw": 575
   },
   "Lightmatter": {
    "ok": true,
@@ -62267,7 +62267,8 @@
    "posted": "2026-11-19",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00"
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "closed_at": "2026-12-31T16:12:48+00:00"
   },
   {
    "company": "Leonhard Weiss",
@@ -70703,11 +70704,11 @@
   },
   {
    "company": "FACC",
-   "id": "11949-17296648-S",
+   "id": "11949-17408021-S",
    "title": "Projektingenieur/in",
    "employer": "FACC Operations GmbH",
-   "location": "Kammer, Oberoesterreich",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11949-17296648-S",
+   "location": "Breitenaich, Oberoesterreich",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11949-17408021-S",
    "posted": "2026-12-21",
    "match": 1,
    "src": "agency",
@@ -70727,15 +70728,16 @@
   },
   {
    "company": "FACC",
-   "id": "11949-17408021-S",
+   "id": "11949-17296648-S",
    "title": "Projektingenieur/in",
    "employer": "FACC Operations GmbH",
-   "location": "Breitenaich, Oberoesterreich",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11949-17408021-S",
+   "location": "Kammer, Oberoesterreich",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11949-17296648-S",
    "posted": "2026-12-21",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-19T18:35:14+00:00"
+   "first_seen": "2026-11-19T18:35:14+00:00",
+   "closed_at": "2026-12-31T16:12:48+00:00"
   },
   {
    "company": "Hensoldt",
@@ -101074,5 +101076,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-31T15:36:31+00:00"
+ "updated": "2026-12-31T16:12:48+00:00"
 }
