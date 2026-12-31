@@ -3611,8 +3611,8 @@
   },
   "Lufthansa Technik": {
    "ok": true,
-   "count": 9,
-   "raw": 16
+   "count": 4,
+   "raw": 9
   },
   "Premium Aerotec": {
    "ok": true,
@@ -3756,8 +3756,8 @@
   },
   "Vincorion": {
    "ok": true,
-   "count": 11,
-   "raw": 21
+   "count": 9,
+   "raw": 17
   },
   "NVL Group": {
    "ok": true,
@@ -3931,7 +3931,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
    "count": 6
   },
   "Cerebras": {
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
-   "count": 0
+   "ok": true,
+   "count": 0,
+   "raw": 2
   },
   "IONOS": {
    "ok": true,
@@ -5701,8 +5701,8 @@
   },
   "Lufthansa Technik (Hamburg)": {
    "ok": true,
-   "count": 8,
-   "raw": 15
+   "count": 4,
+   "raw": 9
   },
   "Premium Aerotec (Varel/Bremen)": {
    "ok": true,
@@ -41577,7 +41577,8 @@
    "posted": "2026-12-11",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-12T06:06:11+00:00"
+   "first_seen": "2026-12-12T06:06:11+00:00",
+   "closed_at": "2026-12-31T23:36:06+00:00"
   },
   {
    "company": "Lufthansa Technik (Hamburg)",
@@ -41589,7 +41590,8 @@
    "posted": "2026-12-11",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-12T06:06:11+00:00"
+   "first_seen": "2026-12-12T06:06:11+00:00",
+   "closed_at": "2026-12-31T23:36:06+00:00"
   },
   {
    "company": "Akkodis",
@@ -59885,7 +59887,8 @@
    "posted": "2026-11-24",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-24T22:43:07+00:00"
+   "first_seen": "2026-11-24T22:43:07+00:00",
+   "closed_at": "2026-12-31T23:36:06+00:00"
   },
   {
    "company": "Lufthansa Technik (Hamburg)",
@@ -59897,7 +59900,8 @@
    "posted": "2026-11-24",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-24T22:43:07+00:00"
+   "first_seen": "2026-11-24T22:43:07+00:00",
+   "closed_at": "2026-12-31T23:36:06+00:00"
   },
   {
    "company": "The Exploration Company",
@@ -64495,7 +64499,8 @@
    "posted": "2026-10-12",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00"
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "closed_at": "2026-12-31T23:36:06+00:00"
   },
   {
    "company": "Lufthansa Technik (Hamburg)",
@@ -64508,7 +64513,8 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true
+   "seed": true,
+   "closed_at": "2026-12-31T23:36:06+00:00"
   },
   {
    "company": "Lufthansa Technik",
@@ -64520,7 +64526,8 @@
    "posted": "2026-10-12",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00"
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "closed_at": "2026-12-31T23:36:06+00:00"
   },
   {
    "company": "Lufthansa Technik (Hamburg)",
@@ -64533,7 +64540,8 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true
+   "seed": true,
+   "closed_at": "2026-12-31T23:36:06+00:00"
   },
   {
    "company": "KNDS",
@@ -90949,7 +90957,8 @@
    "first_seen": "2026-10-08T15:38:14+00:00",
    "seed": true,
    "src": "agency",
-   "employer": "Lufthansa Technik AG"
+   "employer": "Lufthansa Technik AG",
+   "closed_at": "2026-12-31T23:36:06+00:00"
   },
   {
    "company": "Airbus Defence and Space",
@@ -91226,7 +91235,8 @@
    "first_seen": "2026-10-08T15:38:14+00:00",
    "seed": true,
    "src": "agency",
-   "employer": "VINCORION Advanced Systems GmbHWedel"
+   "employer": "VINCORION Advanced Systems GmbHWedel",
+   "closed_at": "2026-12-31T23:36:06+00:00"
   },
   {
    "company": "Dynamit Nobel Defence",
@@ -91477,20 +91487,6 @@
    "employer": "Airbus Defence and Space GmbH"
   },
   {
-   "company": "General Dynamics",
-   "id": "10001-1003505922-S",
-   "title": "KFZ-MECHATRONIKER - DAUERMONTAGE / SERVICE TECHNIKER (m/w/d)",
-   "location": "Neubrandenburg, Mecklenburg, Mecklenburg Vorpommern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003505922-S",
-   "posted": "2026-08-06",
-   "match": 1,
-   "first_seen": "2026-10-08T15:38:14+00:00",
-   "seed": true,
-   "src": "agency",
-   "employer": "General Dynamics ELS-FWW GmbH Eureopean Land Systems-FWW",
-   "closed_at": "2026-12-17T23:35:41+00:00"
-  },
-  {
    "company": "Jenoptik",
    "id": "16012-44357276-84-S",
    "title": "Operator Mikromontage / Reinraumfertigung (w/m/d)",
@@ -91685,7 +91681,8 @@
    "first_seen": "2026-10-08T15:38:14+00:00",
    "seed": true,
    "src": "agency",
-   "employer": "VINCORION Advanced Systems GmbHWedel"
+   "employer": "VINCORION Advanced Systems GmbHWedel",
+   "closed_at": "2026-12-31T23:36:06+00:00"
   },
   {
    "company": "Mauser",
@@ -100735,5 +100732,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-31T23:10:34+00:00"
+ "updated": "2026-12-31T23:36:06+00:00"
 }
