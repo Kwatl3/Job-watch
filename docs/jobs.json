@@ -3611,8 +3611,8 @@
   },
   "Lufthansa Technik": {
    "ok": true,
-   "count": 7,
-   "raw": 14
+   "count": 9,
+   "raw": 16
   },
   "Premium Aerotec": {
    "ok": true,
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": true,
-   "count": 0,
-   "raw": 2
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "count": 0
   },
   "IONOS": {
    "ok": true,
@@ -5701,8 +5701,8 @@
   },
   "Lufthansa Technik (Hamburg)": {
    "ok": true,
-   "count": 6,
-   "raw": 13
+   "count": 8,
+   "raw": 15
   },
   "Premium Aerotec (Varel/Bremen)": {
    "ok": true,
@@ -5861,6 +5861,54 @@
   }
  },
  "jobs": [
+  {
+   "company": "Lufthansa Technik",
+   "id": "13348-1666872-1-S",
+   "title": "Qualitätsmanager Entwicklungsbetrieb Defense (m/w/divers)",
+   "employer": "Lufthansa Technik AG",
+   "location": "Hamburg, Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13348-1666872-1-S",
+   "posted": "2026-12-31",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-31T11:10:53+00:00"
+  },
+  {
+   "company": "Lufthansa Technik (Hamburg)",
+   "id": "13348-1666872-1-S",
+   "title": "Qualitätsmanager Entwicklungsbetrieb Defense (m/w/divers)",
+   "employer": "Lufthansa Technik AG",
+   "location": "Hamburg, Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13348-1666872-1-S",
+   "posted": "2026-12-31",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-31T11:10:53+00:00"
+  },
+  {
+   "company": "Lufthansa Technik",
+   "id": "13348-1666871-1-S",
+   "title": "Project Manager Certification Defense (m/w/divers)",
+   "employer": "Lufthansa Technik AG",
+   "location": "Hamburg, Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13348-1666871-1-S",
+   "posted": "2026-12-31",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-31T11:10:53+00:00"
+  },
+  {
+   "company": "Lufthansa Technik (Hamburg)",
+   "id": "13348-1666871-1-S",
+   "title": "Project Manager Certification Defense (m/w/divers)",
+   "employer": "Lufthansa Technik AG",
+   "location": "Hamburg, Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13348-1666871-1-S",
+   "posted": "2026-12-31",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-31T11:10:53+00:00"
+  },
   {
    "company": "Dekra",
    "id": "11119-5036546851-S",
@@ -38274,19 +38322,6 @@
    "first_seen": "2026-12-15T09:17:39+00:00"
   },
   {
-   "company": "Akkodis",
-   "id": "12634-BB-648261-7878-4867-S",
-   "title": "Data & Process Specialist Homologation (w/m/d)",
-   "employer": "Akkodis Germany Tech Experts GmbH",
-   "location": "München, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-648261-7878-4867-S",
-   "posted": "2026-12-15",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-15T09:17:39+00:00",
-   "closed_at": "2026-12-17T11:10:40+00:00"
-  },
-  {
    "company": "TKMS",
    "id": "16604-979510-008-S",
    "title": "CNC-Fräser / Zerspanungsmechaniker (m/w/d)",
@@ -60088,18 +60123,6 @@
   },
   {
    "company": "Hensoldt",
-   "id": "https://jobs.hensoldt.net/job/Ulm-Projekt-Manager-%28mwd%29-Industrialisierung-Naval-&-Ground-Radars-89077/1377278155/",
-   "title": "Projekt Manager (m/w/d) Industrialisierung - Naval & Ground Radars",
-   "location": "Ulm, DE, 89077",
-   "url": "https://jobs.hensoldt.net/job/Ulm-Projekt-Manager-%28mwd%29-Industrialisierung-Naval-&-Ground-Radars-89077/1377278155/",
-   "posted": "2026-12-16",
-   "match": 2,
-   "src": "site",
-   "first_seen": "2026-11-25T05:21:32+00:00",
-   "closed_at": "2026-12-17T11:10:40+00:00"
-  },
-  {
-   "company": "Hensoldt",
    "id": "https://jobs.hensoldt.net/job/Ulm-Industrial-Engineer-%28mwd%29-Hochfrequenztechnik-89077/1377279455/",
    "title": "Industrial Engineer (m/w/d) - Hochfrequenztechnik",
    "location": "Ulm, DE, 89077",
@@ -79605,18 +79628,6 @@
    "match": 2,
    "src": "site",
    "first_seen": "2026-10-20T12:04:10+00:00"
-  },
-  {
-   "company": "Hensoldt",
-   "id": "https://jobs.hensoldt.net/job/Ulm-Systemingenieur-Product-Development-%28wmd%29-89077/1370059255/",
-   "title": "Systemingenieur Product Development (w/m/d)",
-   "location": "Ulm, DE, 89077",
-   "url": "https://jobs.hensoldt.net/job/Ulm-Systemingenieur-Product-Development-%28wmd%29-89077/1370059255/",
-   "posted": "2026-11-27",
-   "match": 2,
-   "src": "site",
-   "first_seen": "2026-10-20T12:04:10+00:00",
-   "closed_at": "2026-12-17T11:10:40+00:00"
   },
   {
    "company": "The Exploration Company",
@@ -101412,5 +101423,5 @@
    "src": "site"
   }
  ],
- "updated": "2026-12-31T10:36:35+00:00"
+ "updated": "2026-12-31T11:10:53+00:00"
 }
