@@ -990,9 +990,9 @@
    "count": 38
   },
   "ESA": {
-   "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.esa.int', port=443): Max retries exceeded with url: /search/?q=&startrow=0&sortColumn=referencedate&sortDirection=desc (Caused by ConnectTimeoutError(<HT",
-   "count": 27
+   "ok": true,
+   "count": 27,
+   "raw": 44
   },
   "EUMETSAT": {
    "ok": true,
@@ -27237,7 +27237,8 @@
    "posted": "2026-12-18",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-18T10:12:57+00:00"
+   "first_seen": "2026-12-18T10:12:57+00:00",
+   "closed_at": "2027-01-01T14:36:38+00:00"
   },
   {
    "company": "Akkodis",
@@ -35988,8 +35989,7 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-22T11:10:48+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00"
   },
   {
    "company": "Bertrandt",
@@ -87788,18 +87788,6 @@
   },
   {
    "company": "Isar Aerospace",
-   "id": "4978727101",
-   "title": "Senior Structures Design Engineer, Launch Vehicle Structures (m/f/d)",
-   "location": "Parsdorf, Bavaria, Germany",
-   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4978727101",
-   "posted": "2026-11-03T06:32:40-05:00",
-   "match": 2,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00",
-   "closed_at": "2026-12-18T14:36:37+00:00"
-  },
-  {
-   "company": "Isar Aerospace",
    "id": "4997576101",
    "title": "Senior Structures Analysis Engineer, Launch Vehicle Structure (m/f/d)",
    "location": "Parsdorf, Bavaria, Germany",
@@ -87974,18 +87962,6 @@
    "match": 2,
    "src": "site",
    "first_seen": "2026-10-09T06:06:52+00:00"
-  },
-  {
-   "company": "Isar Aerospace",
-   "id": "4642289101",
-   "title": "(Senior) Design Engineer (m/f/d)",
-   "location": "Parsdorf, Bavaria, Germany",
-   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4642289101",
-   "posted": "2026-11-03T06:32:40-05:00",
-   "match": 2,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00",
-   "closed_at": "2026-12-18T14:36:37+00:00"
   },
   {
    "company": "Diehl",
@@ -99840,5 +99816,5 @@
    "src": "site"
   }
  ],
- "updated": "2027-01-01T14:13:41+00:00"
+ "updated": "2027-01-01T14:36:38+00:00"
 }
