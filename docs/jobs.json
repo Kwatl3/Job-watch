@@ -3931,7 +3931,7 @@
   },
   "NXP Semiconductors": {
    "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='nxp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nxp/careers/jobs (Caused by ResponseError('too many 429 error responses'))",
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
    "count": 6
   },
   "Cerebras": {
@@ -27237,8 +27237,7 @@
    "posted": "2026-12-18",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-18T10:12:57+00:00",
-   "closed_at": "2027-01-01T14:36:38+00:00"
+   "first_seen": "2026-12-18T10:12:57+00:00"
   },
   {
    "company": "Akkodis",
@@ -35989,7 +35988,8 @@
    "posted": "2026-12-15",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00"
+   "first_seen": "2026-12-15T14:15:45+00:00",
+   "closed_at": "2027-01-01T15:10:48+00:00"
   },
   {
    "company": "Bertrandt",
@@ -99816,5 +99816,5 @@
    "src": "site"
   }
  ],
- "updated": "2027-01-01T14:36:38+00:00"
+ "updated": "2027-01-01T15:10:48+00:00"
 }
