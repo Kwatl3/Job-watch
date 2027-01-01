@@ -1436,8 +1436,8 @@
   },
   "Akkodis": {
    "ok": true,
-   "count": 158,
-   "raw": 299
+   "count": 159,
+   "raw": 300
   },
   "ALB Fils Klinikum": {
    "ok": true,
@@ -3697,7 +3697,7 @@
   "Daher": {
    "ok": true,
    "count": 0,
-   "raw": 27
+   "raw": 26
   },
   "Latecoere": {
    "ok": true,
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": true,
-   "count": 0,
-   "raw": 2
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "count": 0
   },
   "IONOS": {
    "ok": true,
@@ -22474,8 +22474,7 @@
    "posted": "2026-12-21",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-21T10:12:11+00:00",
-   "closed_at": "2027-01-01T10:36:26+00:00"
+   "first_seen": "2026-12-21T10:12:11+00:00"
   },
   {
    "company": "Akkodis",
@@ -43343,32 +43342,6 @@
   },
   {
    "company": "Akkodis",
-   "id": "12634-BB-648132-7878-7016-S",
-   "title": "Supply Chain Specialist (w/m/d)",
-   "employer": "Akkodis Germany Tech Experts GmbH",
-   "location": "Hamburg, Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-648132-7878-7016-S",
-   "posted": "2026-12-10",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-10T23:23:49+00:00",
-   "closed_at": "2026-12-18T11:10:36+00:00"
-  },
-  {
-   "company": "Akkodis",
-   "id": "12634-BB-648134-7878-6560-S",
-   "title": "Supply Chain Operations Manager - Airframe (m/w/d)",
-   "employer": "Akkodis Germany Tech Experts GmbH",
-   "location": "Bremen, Bremen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-648134-7878-6560-S",
-   "posted": "2026-12-10",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-12-10T23:23:49+00:00",
-   "closed_at": "2026-12-18T11:10:36+00:00"
-  },
-  {
-   "company": "Akkodis",
    "id": "12634-BB-648122-7878-3654-S",
    "title": "Spezialist Produktionstechnik(w/m/d) Chemische Produkte",
    "employer": "Akkodis Germany Tech Experts GmbH",
@@ -43379,19 +43352,6 @@
    "src": "agency",
    "first_seen": "2026-12-10T23:23:49+00:00",
    "closed_at": "2026-12-21T10:12:11+00:00"
-  },
-  {
-   "company": "Akkodis",
-   "id": "12634-BB-648109-7878-4855-S",
-   "title": "Schweißfachingenieur (m/w/d) Widerstandsschweißen",
-   "employer": "Akkodis Germany Tech Experts GmbH",
-   "location": "Duisburg, Nordrhein Westfalen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-648109-7878-4855-S",
-   "posted": "2026-12-10",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-10T23:23:49+00:00",
-   "closed_at": "2026-12-18T11:10:36+00:00"
   },
   {
    "company": "Akkodis",
@@ -45235,19 +45195,6 @@
    "closed_at": "2026-12-18T12:16:16+00:00"
   },
   {
-   "company": "Akkodis",
-   "id": "12634-BB-648064-7878-5642-S",
-   "title": "Entwicklungsingenieur Elektrotechnik (m/w/d)",
-   "employer": "Akkodis Germany Tech Experts GmbH",
-   "location": "München, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-648064-7878-5642-S",
-   "posted": "2026-12-09",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-12-09T16:19:00+00:00",
-   "closed_at": "2026-12-18T11:10:36+00:00"
-  },
-  {
    "company": "Liebherr-Aerospace",
    "id": "10000-1208979143-S",
    "title": "Endprüfer im Fertigungsbereich Fahrwerk (m/w/d)",
@@ -45258,19 +45205,6 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-12-09T16:19:00+00:00"
-  },
-  {
-   "company": "Akkodis",
-   "id": "12634-BB-648071-7878-2455-S",
-   "title": "Bauprojektleiter (m/w/d)",
-   "employer": "Akkodis Germany Tech Experts GmbH",
-   "location": "Dortmund, Nordrhein Westfalen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-648071-7878-2455-S",
-   "posted": "2026-12-09",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-09T16:19:00+00:00",
-   "closed_at": "2026-12-18T11:10:36+00:00"
   },
   {
    "company": "OHB",
@@ -57615,19 +57549,6 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-27T11:18:58+00:00"
-  },
-  {
-   "company": "Vincorion",
-   "id": "14225-c898878b1ac1390f-S",
-   "title": "Maschinenbautechniker (m/w/d)",
-   "employer": "VINCORION Advanced Systems GmbH",
-   "location": "Altenstadt bei Schongau, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14225-c898878b1ac1390f-S",
-   "posted": "2026-11-27",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-27T11:18:58+00:00",
-   "closed_at": "2026-12-18T11:10:36+00:00"
   },
   {
    "company": "TKMS",
@@ -79015,19 +78936,6 @@
    "closed_at": "2026-12-18T12:29:12+00:00"
   },
   {
-   "company": "Jenoptik",
-   "id": "16012-44512364-1016-S",
-   "title": "Projektleiter*in Technologie Optikfertigung OFT (w/m/d)",
-   "location": "Jena, Thueringen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16012-44512364-1016-S",
-   "posted": "2026-10-17",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-10-17T01:14:16+00:00",
-   "employer": "Jenoptik AG",
-   "closed_at": "2026-12-18T11:36:09+00:00"
-  },
-  {
    "company": "The Exploration Company",
    "id": "8b142006-20e3-4571-82cd-166f54947b22",
    "title": "GNC Senior Engineer-Lander",
@@ -99956,5 +99864,5 @@
    "src": "site"
   }
  ],
- "updated": "2027-01-01T11:10:16+00:00"
+ "updated": "2027-01-01T11:36:10+00:00"
 }
