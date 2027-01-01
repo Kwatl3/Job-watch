@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": true,
-   "count": 0,
-   "raw": 2
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "count": 0
   },
   "IONOS": {
    "ok": true,
@@ -29182,19 +29182,6 @@
   },
   {
    "company": "Bertrandt",
-   "id": "12288-5031537780-S",
-   "title": "Projektingenieur (m/w/d)",
-   "employer": "Bertrandt AG",
-   "location": "Rastede, Niedersachsen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5031537780-S",
-   "posted": "2026-12-17",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-17T17:09:59+00:00",
-   "closed_at": "2026-12-18T17:10:42+00:00"
-  },
-  {
-   "company": "Bertrandt",
    "id": "12288-5031559794-S",
    "title": "Produktionsplaner (m/w/d)",
    "employer": "Bertrandt AG",
@@ -35684,19 +35671,6 @@
    "closed_at": "2027-01-01T17:09:53+00:00"
   },
   {
-   "company": "Bertrandt",
-   "id": "12288-5022635720-S",
-   "title": "Elektroingenieur (m/w/d) Sekundärtechnik",
-   "employer": "Bertrandt AG",
-   "location": "Berlin, Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022635720-S",
-   "posted": "2026-12-15",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-15T15:14:57+00:00",
-   "closed_at": "2026-12-18T17:10:42+00:00"
-  },
-  {
    "company": "Akkodis",
    "id": "12634-BB-648308-7878-9917-S",
    "title": "Commercial Project Manager Space Programs (m/w/d)",
@@ -35769,19 +35743,6 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-12-15T14:40:04+00:00"
-  },
-  {
-   "company": "Liebherr-Aerospace",
-   "id": "12288-5022178700-S",
-   "title": "Vormonteur im Bereich Fertigung Fahrwerk (m/w/d)",
-   "employer": "Liebherr-Aerospace Lindenberg GmbH",
-   "location": "Lindenberg im Allgäu, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022178700-S",
-   "posted": "2026-12-15",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-15T14:15:45+00:00",
-   "closed_at": "2026-12-18T17:10:42+00:00"
   },
   {
    "company": "Bertrandt",
@@ -99791,5 +99752,5 @@
    "src": "site"
   }
  ],
- "updated": "2027-01-01T17:09:53+00:00"
+ "updated": "2027-01-01T17:35:59+00:00"
 }
