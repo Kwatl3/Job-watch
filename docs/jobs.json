@@ -1412,7 +1412,7 @@
   "ABB": {
    "ok": true,
    "count": 5,
-   "raw": 22
+   "raw": 20
   },
   "ADK": {
    "ok": true,
@@ -1522,7 +1522,7 @@
   "Bechtle": {
    "ok": true,
    "count": 61,
-   "raw": 420
+   "raw": 416
   },
   "Berner": {
    "ok": true,
@@ -1672,7 +1672,7 @@
   "Continental Aktiengesellschaft": {
    "ok": true,
    "count": 6,
-   "raw": 528
+   "raw": 527
   },
   "Cronimet": {
    "ok": true,
@@ -1701,8 +1701,8 @@
   },
   "Deutsche Bahn": {
    "ok": true,
-   "count": 99,
-   "raw": 299
+   "count": 100,
+   "raw": 300
   },
   "Deutsche Bausparkasse Badenia": {
    "ok": true,
@@ -2181,8 +2181,8 @@
   },
   "Klinikum Esslingen": {
    "ok": true,
-   "count": 2,
-   "raw": 30
+   "count": 1,
+   "raw": 23
   },
   "Klinikum Mittelbaden gGmbH": {
    "ok": true,
@@ -2607,7 +2607,7 @@
   "SAP": {
    "ok": true,
    "count": 24,
-   "raw": 35
+   "raw": 36
   },
   "Schaeffler Automotive Buehl": {
    "ok": true,
@@ -2972,7 +2972,7 @@
   "Walter": {
    "ok": true,
    "count": 40,
-   "raw": 294
+   "raw": 293
   },
   "Weishaupt": {
    "ok": true,
@@ -3152,7 +3152,7 @@
   "Bock": {
    "ok": true,
    "count": 13,
-   "raw": 100
+   "raw": 101
   },
   "botek Präzisionsbohrtechnik": {
    "ok": true,
@@ -3362,7 +3362,7 @@
   "Hoffmann": {
    "ok": true,
    "count": 35,
-   "raw": 297
+   "raw": 298
   },
   "INDEX-Werke": {
    "ok": true,
@@ -3441,8 +3441,8 @@
   },
   "Mercedes-Benz": {
    "ok": true,
-   "count": 34,
-   "raw": 102
+   "count": 35,
+   "raw": 103
   },
   "Metabowerke": {
    "ok": true,
@@ -3731,8 +3731,8 @@
   },
   "Jenoptik": {
    "ok": true,
-   "count": 40,
-   "raw": 74
+   "count": 9,
+   "raw": 183
   },
   "Carl Zeiss Optronics": {
    "ok": true,
@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": false,
-   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
-   "count": 0
+   "ok": true,
+   "count": 0,
+   "raw": 0
   },
   "IONOS": {
    "ok": true,
@@ -4282,7 +4282,7 @@
   "Wabtec": {
    "ok": true,
    "count": 12,
-   "raw": 626
+   "raw": 621
   },
   "Tenstorrent": {
    "ok": true,
@@ -4655,9 +4655,9 @@
    "raw": 0
   },
   "Q.ANT": {
-   "ok": false,
-   "error": "HTTPError: 404 Client Error: Not Found for url: https://q-ant-gmbh.jobs.personio.de/xml",
-   "count": 0
+   "ok": true,
+   "count": 0,
+   "raw": 0
   },
   "Smart Photonics": {
    "ok": true,
@@ -5162,7 +5162,7 @@
   "Landeshauptstadt Stuttgart": {
    "ok": true,
    "count": 12,
-   "raw": 82
+   "raw": 81
   },
   "Regierungspräsidium Stuttgart": {
    "ok": true,
@@ -5177,7 +5177,7 @@
   "Bundesagentur für Arbeit (technical posts)": {
    "ok": true,
    "count": 19,
-   "raw": 147
+   "raw": 142
   },
   "Siemens (Stuttgart region)": {
    "ok": true,
@@ -6064,7 +6064,8 @@
    "posted": "2027-01-01",
    "match": 1,
    "src": "agency",
-   "first_seen": "2027-01-01T12:29:05+00:00"
+   "first_seen": "2027-01-01T12:29:05+00:00",
+   "closed_at": "2027-01-02T06:30:01+00:00"
   },
   {
    "company": "Dekra",
@@ -11754,7 +11755,7 @@
   {
    "company": "Deutsche Bahn",
    "id": "12336-a26f1312j0459700-S",
-   "title": "Elektroniker:in / Elektriker:in / Mechatroniker:in für eine Qualifizierung als Signalmechaniker:in",
+   "title": "Elektroniker / Elektriker / Mechatroniker für eine Qualifizierung als Signalmechaniker (m/d/w)",
    "employer": "Deutsche Bahn AG",
    "location": "Hamburg, Hamburg",
    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12336-a26f1312j0459700-S",
@@ -13913,7 +13914,8 @@
    "posted": "2026-12-24",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-24T00:28:05+00:00"
+   "first_seen": "2026-12-24T00:28:05+00:00",
+   "closed_at": "2027-01-02T06:30:01+00:00"
   },
   {
    "company": "Thales (Workday, Germany)",
@@ -17413,8 +17415,7 @@
    "posted": "2026-12-11",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-12-23T00:42:17+00:00",
-   "closed_at": "2027-01-02T00:45:09+00:00"
+   "first_seen": "2026-12-23T00:42:17+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -20960,8 +20961,7 @@
    "posted": "2026-12-21",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-21T18:26:34+00:00",
-   "closed_at": "2027-01-02T00:39:43+00:00"
+   "first_seen": "2026-12-21T18:26:34+00:00"
   },
   {
    "company": "Carl Stahl",
@@ -26138,19 +26138,6 @@
    "first_seen": "2026-12-18T12:29:12+00:00"
   },
   {
-   "company": "Klinikum Esslingen",
-   "id": "18024-100aR0001U901-S",
-   "title": "Medizinischer Technologe für Radiologie (MTR) (m/w/d)",
-   "employer": "Klinikum Esslingen GmbH",
-   "location": "Esslingen am Neckar, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18024-100aR0001U901-S",
-   "posted": "2026-12-18",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-18T12:29:12+00:00",
-   "closed_at": "2026-12-19T06:29:46+00:00"
-  },
-  {
    "company": "Dekra",
    "id": "11119-5031995791-S",
    "title": "Medientechnologe (m/w/d) Druck",
@@ -28287,7 +28274,8 @@
    "posted": "2026-12-18",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-18T00:27:36+00:00"
+   "first_seen": "2026-12-18T00:27:36+00:00",
+   "closed_at": "2027-01-02T06:30:01+00:00"
   },
   {
    "company": "Jenoptik",
@@ -28299,7 +28287,8 @@
    "posted": "2026-12-18",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-18T00:27:36+00:00"
+   "first_seen": "2026-12-18T00:27:36+00:00",
+   "closed_at": "2027-01-02T06:30:01+00:00"
   },
   {
    "company": "Jenoptik",
@@ -28311,7 +28300,8 @@
    "posted": "2026-12-18",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-18T00:27:36+00:00"
+   "first_seen": "2026-12-18T00:27:36+00:00",
+   "closed_at": "2027-01-02T06:30:01+00:00"
   },
   {
    "company": "Jenoptik",
@@ -28323,7 +28313,8 @@
    "posted": "2026-12-18",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-18T00:27:36+00:00"
+   "first_seen": "2026-12-18T00:27:36+00:00",
+   "closed_at": "2027-01-02T06:30:01+00:00"
   },
   {
    "company": "Jenoptik",
@@ -28335,7 +28326,8 @@
    "posted": "2026-12-18",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-18T00:27:36+00:00"
+   "first_seen": "2026-12-18T00:27:36+00:00",
+   "closed_at": "2027-01-02T06:30:01+00:00"
   },
   {
    "company": "Jenoptik",
@@ -28347,7 +28339,8 @@
    "posted": "2026-12-18",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-18T00:27:36+00:00"
+   "first_seen": "2026-12-18T00:27:36+00:00",
+   "closed_at": "2027-01-02T06:30:01+00:00"
   },
   {
    "company": "Jenoptik",
@@ -28359,7 +28352,8 @@
    "posted": "2026-12-18",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-18T00:27:36+00:00"
+   "first_seen": "2026-12-18T00:27:36+00:00",
+   "closed_at": "2027-01-02T06:30:01+00:00"
   },
   {
    "company": "Jenoptik",
@@ -28371,7 +28365,8 @@
    "posted": "2026-12-18",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-18T00:27:36+00:00"
+   "first_seen": "2026-12-18T00:27:36+00:00",
+   "closed_at": "2027-01-02T06:30:01+00:00"
   },
   {
    "company": "Jenoptik",
@@ -28383,7 +28378,8 @@
    "posted": "2026-12-18",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-18T00:27:36+00:00"
+   "first_seen": "2026-12-18T00:27:36+00:00",
+   "closed_at": "2027-01-02T06:30:01+00:00"
   },
   {
    "company": "Jenoptik",
@@ -28395,7 +28391,8 @@
    "posted": "2026-12-18",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-12-18T00:27:36+00:00"
+   "first_seen": "2026-12-18T00:27:36+00:00",
+   "closed_at": "2027-01-02T06:30:01+00:00"
   },
   {
    "company": "Jenoptik",
@@ -28407,7 +28404,8 @@
    "posted": "2026-12-18",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-18T00:27:36+00:00"
+   "first_seen": "2026-12-18T00:27:36+00:00",
+   "closed_at": "2027-01-02T06:30:01+00:00"
   },
   {
    "company": "Hensoldt",
@@ -28645,19 +28643,6 @@
    "first_seen": "2026-12-17T18:25:11+00:00"
   },
   {
-   "company": "Siemens Energy",
-   "id": "15170-503299709-S",
-   "title": "Qualitätsprüfer Fertigung (w/m/d)",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "location": "Görlitz, Neiße, Sachsen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-503299709-S",
-   "posted": "2026-12-17",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-17T18:25:11+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
    "company": "Wabtec",
    "id": "3743990017508366",
    "title": "Projektqualitätsingenieur (m/w/d)",
@@ -28875,8 +28860,7 @@
    "posted": "2026-12-17",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-12-17T18:25:11+00:00",
-   "closed_at": "2027-01-02T00:45:09+00:00"
+   "first_seen": "2026-12-17T18:25:11+00:00"
   },
   {
    "company": "Schuler",
@@ -28939,19 +28923,6 @@
    "src": "agency",
    "first_seen": "2026-12-17T18:25:11+00:00",
    "closed_at": "2026-12-23T18:27:29+00:00"
-  },
-  {
-   "company": "Siemens Energy",
-   "id": "15170-503288991-S",
-   "title": "Inbetriebsetzungsingenieur (w/m/d) für Mittelspannungsantriebssysteme",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "location": "Erlangen, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-503288991-S",
-   "posted": "2026-12-17",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-17T18:25:11+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
   },
   {
    "company": "Ed. Züblin",
@@ -29994,8 +29965,7 @@
    "posted": "2026-12-17",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-12-17T12:28:29+00:00",
-   "closed_at": "2027-01-02T00:45:09+00:00"
+   "first_seen": "2026-12-17T12:28:29+00:00"
   },
   {
    "company": "Elektror airsystems",
@@ -31056,19 +31026,6 @@
    "first_seen": "2026-12-16T18:25:01+00:00"
   },
   {
-   "company": "Siemens Energy",
-   "id": "15170-503025530-S",
-   "title": "Schlosser (w/m/d) Turbinen Rotor- und Statorfertigung",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "location": "Görlitz, Neiße, Sachsen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-503025530-S",
-   "posted": "2026-12-16",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-16T18:25:01+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
    "company": "Walter",
    "id": "10001-1004169257-S",
    "title": "Projektleiter für Energietechnik/Kabeltiefbau (m/w/d)",
@@ -32048,19 +32005,6 @@
    "first_seen": "2026-12-16T12:29:27+00:00"
   },
   {
-   "company": "Siemens Energy",
-   "id": "15170-503000081-S",
-   "title": "Head of Stack Development Electrolyzer (f/m/d)",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "location": "Nürnberg, Mittelfranken, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-503000081-S",
-   "posted": "2026-12-16",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-16T12:29:27+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
    "company": "Erbe Elektromedizin",
    "id": "18896-8678963-S",
    "title": "Gruppenleiter Instrumentenfertigung Reinraum in Wechselschicht (m/w/d)",
@@ -32094,19 +32038,6 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-12-16T12:29:27+00:00"
-  },
-  {
-   "company": "Siemens Energy",
-   "id": "15170-503007142-S",
-   "title": "Fertigungsbereichsleiter (w/m/d) Elektrische Maschinen für Maritime Antriebe",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "location": "Erfurt, Thueringen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-503007142-S",
-   "posted": "2026-12-16",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-16T12:29:27+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
   },
   {
    "company": "Stadler",
@@ -32143,19 +32074,6 @@
    "match": 2,
    "src": "agency",
    "first_seen": "2026-12-16T12:29:27+00:00"
-  },
-  {
-   "company": "Siemens Energy",
-   "id": "15170-503014945-S",
-   "title": "Continuous Improvement (CIP) Verantwortlicher (w/m/d)",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "location": "Dresden, Sachsen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-503014945-S",
-   "posted": "2026-12-16",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-12-16T12:29:27+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
   },
   {
    "company": "Franz & Wach Personalservice",
@@ -34053,19 +33971,6 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-12-15T18:33:15+00:00"
-  },
-  {
-   "company": "Siemens Energy",
-   "id": "15170-502780317-S",
-   "title": "Inbetriebsetzungsingenieur (w/m/d) für HGÜ – DC Protection (DCP)",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "location": "Forchheim, Oberfranken, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-502780317-S",
-   "posted": "2026-12-15",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-15T18:33:15+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
   },
   {
    "company": "Voith",
@@ -40227,32 +40132,6 @@
    "first_seen": "2026-12-14T14:21:02+00:00"
   },
   {
-   "company": "Siemens Energy",
-   "id": "15170-502561057-S",
-   "title": "Finance Data Governance & Quality Lead (f/m/d)",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "location": "Erlangen, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-502561057-S",
-   "posted": "2026-12-14",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-14T14:21:02+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
-   "company": "Siemens Energy",
-   "id": "15170-502561016-S",
-   "title": "Finance Data Enablement Engineer (f/m/d)",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "location": "Erlangen, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-502561016-S",
-   "posted": "2026-12-14",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-14T14:21:02+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
    "company": "Exyte",
    "id": "18069-44629415-1213-S",
    "title": "Expert Procurement & Supplier Management (m/w/d)",
@@ -40874,19 +40753,6 @@
    "closed_at": "2026-12-29T12:29:59+00:00"
   },
   {
-   "company": "Siemens Energy",
-   "id": "15170-502038194-S",
-   "title": "Senior Cost & Value Engineering Expert (f/m/d)",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "location": "Erlangen, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-502038194-S",
-   "posted": "2026-12-11",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-12T09:43:00+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
    "company": "Deutsche Bahn",
    "id": "12456-1663454-1-S",
    "title": "Schlosser:in/ Mechatroniker:in / Elektriker:in für die Qualifizierung Facharbeiter:in Oberleitung",
@@ -40912,19 +40778,6 @@
    "first_seen": "2026-12-12T09:43:00+00:00"
   },
   {
-   "company": "Siemens Energy",
-   "id": "15170-502038382-S",
-   "title": "Projektingenieur (m/w/d) Produktionstechnik",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "location": "Erfurt, Thueringen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-502038382-S",
-   "posted": "2026-12-11",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-12-12T09:43:00+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
    "company": "Neue Pressegesellschaft",
    "id": "16968-k31469.4281-S",
    "title": "Produktionsmitarbeiter*innen (m/w/d) für unser Briefzentrum",
@@ -40945,8 +40798,7 @@
    "posted": "2026-12-11",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-12-12T09:43:00+00:00",
-   "closed_at": "2027-01-02T00:45:09+00:00"
+   "first_seen": "2026-12-12T09:43:00+00:00"
   },
   {
    "company": "Mercedes",
@@ -41107,7 +40959,8 @@
    "posted": "2026-12-12",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-12T06:06:11+00:00"
+   "first_seen": "2026-12-12T06:06:11+00:00",
+   "closed_at": "2027-01-02T06:30:01+00:00"
   },
   {
    "company": "Isar Aerospace",
@@ -41443,19 +41296,6 @@
    "closed_at": "2026-12-31T12:28:58+00:00"
   },
   {
-   "company": "Siemens Energy",
-   "id": "15170-501990510-S",
-   "title": "Prüffeldingenieur - Fachrichtung Elektrotechnik (w/m/d) - befristet",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "location": "Berlin, Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-501990510-S",
-   "posted": "2026-12-11",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-11T15:17:49+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
    "company": "Robert Bosch",
    "id": "15986-REF303098K-46e46b6-S",
    "title": "Prozessingenieur Furnace (w/m/div.)",
@@ -41704,19 +41544,6 @@
    "src": "agency",
    "first_seen": "2026-12-11T15:17:49+00:00",
    "closed_at": "2026-12-22T12:29:49+00:00"
-  },
-  {
-   "company": "Siemens Energy",
-   "id": "15170-501987342-S",
-   "title": "Mechanical Commissioning Engineer (f/m/d)",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "location": "Mülheim an der Ruhr, Nordrhein Westfalen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-501987342-S",
-   "posted": "2026-12-11",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-11T15:17:49+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
   },
   {
    "company": "Bosch",
@@ -42876,19 +42703,6 @@
    "first_seen": "2026-12-10T22:56:58+00:00"
   },
   {
-   "company": "Siemens Energy",
-   "id": "15170-501686369-S",
-   "title": "Projektingenieur (w/m/d) - Schwerpunk SCADA/HMI",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "location": "Erlangen, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-501686369-S",
-   "posted": "2026-12-10",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-10T22:56:58+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
    "company": "Wabtec",
    "id": "3743990017366546",
    "title": "Project Manager (m/f/d) Charging & Power Transfer",
@@ -43614,7 +43428,8 @@
    "posted": "2026-12-10",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-10T06:24:25+00:00"
+   "first_seen": "2026-12-10T06:24:25+00:00",
+   "closed_at": "2027-01-02T06:30:01+00:00"
   },
   {
    "company": "Heckler & Koch",
@@ -43918,19 +43733,6 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-12-10T03:14:41+00:00"
-  },
-  {
-   "company": "Siemens Energy",
-   "id": "15170-501492450-S",
-   "title": "Manufacturing Engineer (f/m/d) for Investment Casting",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "location": "Berlin, Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-501492450-S",
-   "posted": "2026-12-09",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-12-10T03:14:41+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
   },
   {
    "company": "Salzgitter",
@@ -44330,20 +44132,6 @@
   },
   {
    "company": "Bundesagentur für Arbeit (technical posts)",
-   "id": "12814-13836276-S",
-   "title": "Sachbearbeiter/-in (w/m/d) im Büro der Geschäftsführung im",
-   "employer": "Bundesagentur für Arbeit",
-   "location": "Hanau, Hessen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12814-13836276-S",
-   "posted": "2026-12-09",
-   "match": 1,
-   "src": "agency",
-   "beamte": true,
-   "first_seen": "2026-12-09T11:35:52+00:00",
-   "closed_at": "2026-12-19T06:29:46+00:00"
-  },
-  {
-   "company": "Bundesagentur für Arbeit (technical posts)",
    "id": "10000-1208968803-S",
    "title": "Sachbearbeiter*in (w/m/d) im Büro der Geschäftsführung der Agentur für Arbeit (Arbeitsort: Mettmann)",
    "employer": "Bundesagentur für Arbeit Agentur für Arbeit Mettmann",
@@ -44369,20 +44157,6 @@
    "beamte": true,
    "first_seen": "2026-12-09T11:35:52+00:00",
    "closed_at": "2026-12-23T06:33:43+00:00"
-  },
-  {
-   "company": "Bundesagentur für Arbeit (technical posts)",
-   "id": "12814-13836367-S",
-   "title": "Sachbearbeiter*in (w/m/d) Unterhaltsheranziehung im Jobcen",
-   "employer": "Bundesagentur für Arbeit",
-   "location": "Germersheim, Rheinland Pfalz",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12814-13836367-S",
-   "posted": "2026-12-09",
-   "match": 1,
-   "src": "agency",
-   "beamte": true,
-   "first_seen": "2026-12-09T11:35:52+00:00",
-   "closed_at": "2026-12-19T06:29:46+00:00"
   },
   {
    "company": "Ed. Züblin",
@@ -44594,20 +44368,6 @@
    "first_seen": "2026-12-09T11:35:52+00:00"
   },
   {
-   "company": "Bundesagentur für Arbeit (technical posts)",
-   "id": "12814-13836299-S",
-   "title": "Ingenieur*in (w/m/d) für den Technischen Beratungsdienst (",
-   "employer": "Bundesagentur für Arbeit",
-   "location": "Berlin, Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12814-13836299-S",
-   "posted": "2026-12-09",
-   "match": 1,
-   "src": "agency",
-   "beamte": true,
-   "first_seen": "2026-12-09T11:35:52+00:00",
-   "closed_at": "2026-12-19T06:29:46+00:00"
-  },
-  {
    "company": "EOS (additive)",
    "id": "10001-1004130654-S",
    "title": "IT Security Engineer (m/w/d/o)",
@@ -44642,20 +44402,6 @@
    "match": 2,
    "src": "agency",
    "first_seen": "2026-12-09T11:35:52+00:00"
-  },
-  {
-   "company": "Bundesagentur für Arbeit (technical posts)",
-   "id": "12814-13836302-S",
-   "title": "Fachassistent*in (w/m/d) Sachbearbeitung im Inkasso-Servic",
-   "employer": "Bundesagentur für Arbeit",
-   "location": "Recklinghausen, Westfalen, Nordrhein Westfalen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12814-13836302-S",
-   "posted": "2026-12-09",
-   "match": 1,
-   "src": "agency",
-   "beamte": true,
-   "first_seen": "2026-12-09T11:35:52+00:00",
-   "closed_at": "2026-12-19T06:29:46+00:00"
   },
   {
    "company": "Ed. Züblin",
@@ -45422,19 +45168,6 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-12-08T18:39:13+00:00"
-  },
-  {
-   "company": "Siemens Energy",
-   "id": "15170-501228964-S",
-   "title": "Product Validation Engineer (f/m/d) Gas Turbine",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "location": "Berlin, Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-501228964-S",
-   "posted": "2026-12-08",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-08T18:39:13+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
   },
   {
    "company": "Bosch",
@@ -46699,19 +46432,6 @@
    "first_seen": "2026-12-08T02:11:26+00:00"
   },
   {
-   "company": "Siemens Energy",
-   "id": "15170-501071343-S",
-   "title": "Process Engineer (w/m/d) in a Research Laboratory",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "location": "Berlin, Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-501071343-S",
-   "posted": "2026-12-07",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-12-08T02:11:26+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
    "company": "Walter",
    "id": "12117-YF-55484-YF-S",
    "title": "Mitarbeiter in der Mischerei (m/w/d) - Bio- Lebensmittelproduktion",
@@ -47332,19 +47052,6 @@
    "src": "agency",
    "first_seen": "2026-12-07T08:25:13+00:00",
    "closed_at": "2026-12-30T12:29:54+00:00"
-  },
-  {
-   "company": "Siemens Energy",
-   "id": "15170-501009580-S",
-   "title": "Solution PLM HVDC",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "location": "Erlangen, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-501009580-S",
-   "posted": "2026-12-07",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-12-07T08:25:13+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
   },
   {
    "company": "Impact",
@@ -48225,19 +47932,6 @@
    "first_seen": "2026-12-04T20:58:04+00:00"
   },
   {
-   "company": "Siemens Energy",
-   "id": "15170-500541734-S",
-   "title": "Manufacturing Engineer (f/m/d) for Casting",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "location": "Berlin, Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-500541734-S",
-   "posted": "2026-12-04",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-12-04T20:58:04+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
    "company": "WB",
    "id": "11949-17441142-S",
    "title": "Konstrukteur/in - Elektrotechnik",
@@ -48502,19 +48196,6 @@
    "first_seen": "2026-12-04T13:59:00+00:00"
   },
   {
-   "company": "Siemens Energy",
-   "id": "15170-500530729-S",
-   "title": "Teamleiter (w/m/d) Montage",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "location": "Erlangen, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-500530729-S",
-   "posted": "2026-12-04",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-04T13:59:00+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
    "company": "TKMS",
    "id": "16604-978635-008-S",
    "title": "System-/ Projektingenieur E-Technik (m/w/d)",
@@ -48537,19 +48218,6 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-12-04T13:59:00+00:00"
-  },
-  {
-   "company": "Siemens Energy",
-   "id": "15170-500268335-S",
-   "title": "Quality Manager im Projekt (w/m/d) Turn-Key Projekte",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "location": "Berlin, Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-500268335-S",
-   "posted": "2026-12-04",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-04T13:59:00+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
   },
   {
    "company": "Bardusch",
@@ -48625,7 +48293,7 @@
    "first_seen": "2026-12-04T13:59:00+00:00"
   },
   {
-   "company": "Airbus Defence and Space Friedrichshafen",
+   "company": "Airbus Defence and Space",
    "id": "16947-988358004-S",
    "title": "New Connectivity Design Hub Engineer (d/f/m)",
    "employer": "Airbus Defence and Space GmbH",
@@ -48637,7 +48305,7 @@
    "first_seen": "2026-12-04T13:59:00+00:00"
   },
   {
-   "company": "Airbus Defence and Space",
+   "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-988358004-S",
    "title": "New Connectivity Design Hub Engineer (d/f/m)",
    "employer": "Airbus Defence and Space GmbH",
@@ -48698,19 +48366,6 @@
    "first_seen": "2026-12-04T13:59:00+00:00"
   },
   {
-   "company": "Airbus Operations",
-   "id": "16947-988389080-S",
-   "title": "Maler, Lackierer und Verfahrensmechaniker für die A320 Single Aisle / Final Assembly Line  (d/m/w)",
-   "employer": "Airbus Operations GmbH Werk Bremen",
-   "location": "Hamburg, Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-988389080-S",
-   "posted": "2026-12-04",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-04T13:59:00+00:00",
-   "closed_at": "2026-12-21T12:29:47+00:00"
-  },
-  {
    "company": "Airbus (Hamburg)",
    "id": "16947-988389080-S",
    "title": "Maler, Lackierer und Verfahrensmechaniker für die A320 Single Aisle / Final Assembly Line  (d/m/w)",
@@ -48722,6 +48377,19 @@
    "src": "agency",
    "first_seen": "2026-12-04T13:59:00+00:00",
    "closed_at": "2026-12-21T10:38:04+00:00"
+  },
+  {
+   "company": "Airbus Operations",
+   "id": "16947-988389080-S",
+   "title": "Maler, Lackierer und Verfahrensmechaniker für die A320 Single Aisle / Final Assembly Line  (d/m/w)",
+   "employer": "Airbus Operations GmbH Werk Bremen",
+   "location": "Hamburg, Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-988389080-S",
+   "posted": "2026-12-04",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-12-04T13:59:00+00:00",
+   "closed_at": "2026-12-21T12:29:47+00:00"
   },
   {
    "company": "Franz & Wach Personalservice",
@@ -49912,19 +49580,6 @@
   },
   {
    "company": "Heraeus",
-   "id": "13645-290245-S",
-   "title": "Quality Engineer (m/w/d)",
-   "employer": "Heraeus Holding",
-   "location": "Mainaschaff, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13645-290245-S",
-   "posted": "2026-12-04",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-04T08:02:21+00:00",
-   "closed_at": "2026-12-19T06:29:46+00:00"
-  },
-  {
-   "company": "Heraeus",
    "id": "13645-290243-S",
    "title": "Project Engineer (m/w/d) Process Technology",
    "employer": "Heraeus Holding",
@@ -50124,32 +49779,6 @@
    "closed_at": "2027-01-02T00:39:43+00:00"
   },
   {
-   "company": "Siemens Energy",
-   "id": "15170-500237193-S",
-   "title": "Teststandsingenieur (w/m/d)",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "location": "Erlangen, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-500237193-S",
-   "posted": "2026-12-03",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-04T08:02:21+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
-   "company": "Siemens Energy",
-   "id": "15170-500293085-S",
-   "title": "Teamleiter (w/m/d) Entwicklung Bereich Hochspannung",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "location": "Berlin, Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-500293085-S",
-   "posted": "2026-12-03",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-04T08:02:21+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
    "company": "Daimler Truck",
    "id": "15707-1660638-1-S",
    "title": "Systemarchitekt Autonomes Fahren – Technologie & Integration (w/m/d)",
@@ -50206,19 +49835,6 @@
    "match": 1,
    "src": "site",
    "first_seen": "2026-12-04T08:02:21+00:00"
-  },
-  {
-   "company": "Siemens Energy",
-   "id": "15170-500267263-S",
-   "title": "Senior Lean Expert (f/m/d)",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "location": "Mülheim an der Ruhr, Nordrhein Westfalen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-500267263-S",
-   "posted": "2026-12-03",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-12-04T08:02:21+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
   },
   {
    "company": "ERNI",
@@ -50372,19 +49988,6 @@
    "closed_at": "2026-12-30T12:29:54+00:00"
   },
   {
-   "company": "Siemens Energy",
-   "id": "15170-500267318-S",
-   "title": "Mitarbeiter (w/m/d) Isolierstofffertigung",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "location": "Mülheim an der Ruhr, Nordrhein Westfalen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-500267318-S",
-   "posted": "2026-12-03",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-04T08:02:21+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
    "company": "SLK-Kliniken Heilbronn",
    "id": "12811-2391523-S",
    "title": "Medizinischer Technologe für Laboratoriumsanalytik (m/w/d) für die Patho..., Klinikum am Gesundbr...",
@@ -50432,19 +50035,6 @@
    "first_seen": "2026-12-04T08:02:21+00:00"
   },
   {
-   "company": "Siemens Energy",
-   "id": "15170-500267317-S",
-   "title": "Industriemechaniker (w/m/d) Dampfturbinen Endmontage",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "location": "Mülheim an der Ruhr, Nordrhein Westfalen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-500267317-S",
-   "posted": "2026-12-03",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-04T08:02:21+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
    "company": "CLAAS Saulgau",
    "id": "10001-1004108818-S",
    "title": "Industrial Engineer (m/w/d) in Teilzeit",
@@ -50455,32 +50045,6 @@
    "match": 2,
    "src": "agency",
    "first_seen": "2026-12-04T08:02:21+00:00"
-  },
-  {
-   "company": "Siemens Energy",
-   "id": "15170-500237154-S",
-   "title": "Head of PLM Plant Engineering Platforms (f/m/d)",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "location": "Duisburg, Nordrhein Westfalen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-500237154-S",
-   "posted": "2026-12-03",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-12-04T08:02:21+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
-   "company": "Siemens Energy",
-   "id": "15170-500237122-S",
-   "title": "Head of PLM (f/m/d) - Product Information Management",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "location": "Duisburg, Nordrhein Westfalen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-500237122-S",
-   "posted": "2026-12-03",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-12-04T08:02:21+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
   },
   {
    "company": "Linde",
@@ -50580,45 +50144,6 @@
    "closed_at": "2026-12-23T18:27:29+00:00"
   },
   {
-   "company": "Siemens Energy",
-   "id": "15170-500277657-S",
-   "title": "Entwicklungsingenieur (w/m/d) Schweißen/Versiegelung Indoor/Outdoor",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "location": "Berlin, Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-500277657-S",
-   "posted": "2026-12-03",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-12-04T08:02:21+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
-   "company": "Siemens Energy",
-   "id": "15170-500237194-S",
-   "title": "Data Engineer (f/m/d)",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "location": "Erlangen, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-500237194-S",
-   "posted": "2026-12-03",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-04T08:02:21+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
-   "company": "Siemens Energy",
-   "id": "15170-500268235-S",
-   "title": "Commercial Project Manager (f/m/d) - Long Term Programs",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "location": "Berlin, Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-500268235-S",
-   "posted": "2026-12-03",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-04T08:02:21+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
    "company": "Zollner Elektronik",
    "id": "10000-1208910323-S",
    "title": "Businessprozessmanager Finance (m/w/d)",
@@ -50629,19 +50154,6 @@
    "match": 2,
    "src": "agency",
    "first_seen": "2026-12-04T08:02:21+00:00"
-  },
-  {
-   "company": "Siemens Energy",
-   "id": "15170-500237155-S",
-   "title": "Bid Project Manager (f/m/d) - Hydrogen Systems",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "location": "Erlangen, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-500237155-S",
-   "posted": "2026-12-03",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-04T08:02:21+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
   },
   {
    "company": "Landeshauptstadt Stuttgart",
@@ -51142,19 +50654,6 @@
    "closed_at": "2026-12-28T12:31:05+00:00"
   },
   {
-   "company": "Siemens Energy",
-   "id": "15170-500036534-S",
-   "title": "Zerspanungsmechaniker (w/m/d)",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "location": "Erfurt, Thueringen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-500036534-S",
-   "posted": "2026-12-02",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-03T07:35:40+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
    "company": "Fraunhofer (Luft- und Raumfahrt)",
    "id": "11959-109542-S",
    "title": "Wissenschaftliche*r Mitarbeiter*in (all genders) in der Gruppe Recycling Technologies",
@@ -51191,19 +50690,6 @@
    "src": "agency",
    "first_seen": "2026-12-03T07:35:40+00:00",
    "closed_at": "2026-12-31T12:28:58+00:00"
-  },
-  {
-   "company": "Siemens Energy",
-   "id": "15170-500036747-S",
-   "title": "Werkstoffprüfer (m/w/d)",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "location": "Berlin, Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-500036747-S",
-   "posted": "2026-12-02",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-03T07:35:40+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
   },
   {
    "company": "Ed. Züblin",
@@ -51266,19 +50752,6 @@
    "src": "agency",
    "first_seen": "2026-12-03T07:35:40+00:00",
    "closed_at": "2026-12-28T12:31:05+00:00"
-  },
-  {
-   "company": "Siemens Energy",
-   "id": "15170-500012577-S",
-   "title": "Service Repair Engineer (f/m/d)",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "location": "Berlin, Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-500012577-S",
-   "posted": "2026-12-02",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-03T07:35:40+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
   },
   {
    "company": "Infineon Technologies",
@@ -51823,32 +51296,6 @@
    "first_seen": "2026-12-03T07:35:40+00:00"
   },
   {
-   "company": "Siemens Energy",
-   "id": "15170-500022931-S",
-   "title": "Materials Engineer (f/m/d)",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "location": "Mülheim an der Ruhr, Nordrhein Westfalen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-500022931-S",
-   "posted": "2026-12-02",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-03T07:35:40+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
-   "company": "Siemens Energy",
-   "id": "15170-500011573-S",
-   "title": "Lean Manager (f/m/d)",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "location": "Leipzig, Sachsen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-500011573-S",
-   "posted": "2026-12-02",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-12-03T07:35:40+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
    "company": "Teva",
    "id": "10001-1004101540-S",
    "title": "Laborant (m/w/d) in der Qualitätskontrolle",
@@ -51934,19 +51381,6 @@
    "first_seen": "2026-12-03T07:35:40+00:00"
   },
   {
-   "company": "Siemens Energy",
-   "id": "15170-500033624-S",
-   "title": "Ingenieur für technologische Entwicklung (m/w/d)",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "location": "Görlitz, Neiße, Sachsen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-500033624-S",
-   "posted": "2026-12-02",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-03T07:35:40+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
    "company": "Datagroup",
    "id": "10001-1004102691-S",
    "title": "IT-Service Engineer (all genders) - Workplace Support München",
@@ -51969,19 +51403,6 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-12-03T07:35:40+00:00"
-  },
-  {
-   "company": "Siemens Energy",
-   "id": "15170-500025056-S",
-   "title": "Head of Mechanical Construction (w/m/d)",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "location": "Erlangen, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-500025056-S",
-   "posted": "2026-12-02",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-03T07:35:40+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
   },
   {
    "company": "GlobalFoundries",
@@ -52057,19 +51478,6 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-12-03T07:35:40+00:00"
-  },
-  {
-   "company": "Siemens Energy",
-   "id": "15170-500036689-S",
-   "title": "Elektriker (w/m/d) Endmontage",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "location": "Erfurt, Thueringen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-500036689-S",
-   "posted": "2026-12-02",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-12-03T07:35:40+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
   },
   {
    "company": "Max Planck",
@@ -52628,8 +52036,7 @@
    "posted": "2026-12-30",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-12-02T02:46:44+00:00",
-   "closed_at": "2027-01-02T00:45:09+00:00"
+   "first_seen": "2026-12-02T02:46:44+00:00"
   },
   {
    "company": "TDK Micronas",
@@ -53608,7 +53015,8 @@
    "posted": "2026-12-01",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-12-01T12:05:59+00:00"
+   "first_seen": "2026-12-01T12:05:59+00:00",
+   "closed_at": "2027-01-02T06:30:01+00:00"
   },
   {
    "company": "TKMS",
@@ -55495,7 +54903,8 @@
    "posted": "2026-11-28",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-28T02:55:28+00:00"
+   "first_seen": "2026-11-28T02:55:28+00:00",
+   "closed_at": "2027-01-02T06:30:01+00:00"
   },
   {
    "company": "Impact",
@@ -56559,20 +55968,6 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-26T21:41:27+00:00"
-  },
-  {
-   "company": "Landeshauptstadt Stuttgart",
-   "id": "10000-1208804473-S",
-   "title": "Qualitäts- und Bildungsmanager/-in (m/w/d)",
-   "employer": "Landeshauptstadt Stuttgart Haupt- und Personalamt",
-   "location": "Stuttgart, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208804473-S",
-   "posted": "2026-11-26",
-   "match": 1,
-   "src": "agency",
-   "beamte": true,
-   "first_seen": "2026-11-26T21:41:27+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
   },
   {
    "company": "Aptar Radolfzell",
@@ -57933,7 +57328,8 @@
    "posted": "2026-11-25",
    "match": 2,
    "src": "agency",
-   "first_seen": "2026-11-25T05:21:32+00:00"
+   "first_seen": "2026-11-25T05:21:32+00:00",
+   "closed_at": "2027-01-02T06:30:01+00:00"
   },
   {
    "company": "Jenoptik",
@@ -57945,7 +57341,8 @@
    "posted": "2026-11-25",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-25T05:21:32+00:00"
+   "first_seen": "2026-11-25T05:21:32+00:00",
+   "closed_at": "2027-01-02T06:30:01+00:00"
   },
   {
    "company": "Hensoldt (Ulm/Oberkochen)",
@@ -58030,8 +57427,7 @@
    "posted": "2026-12-23",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-11-24T22:32:38+00:00",
-   "closed_at": "2027-01-02T00:45:09+00:00"
+   "first_seen": "2026-11-24T22:32:38+00:00"
   },
   {
    "company": "Bürkert Fluid Control Systems",
@@ -58744,19 +58140,6 @@
    "closed_at": "2026-12-22T12:29:49+00:00"
   },
   {
-   "company": "Daimler Truck",
-   "id": "15707-1656821-1-S",
-   "title": "Vehicle Test Engineer – Energy Management and Efficiency (w/m/d)",
-   "employer": "Daimler Truck AG",
-   "location": "Mannheim, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15707-1656821-1-S",
-   "posted": "2026-11-23",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-24T00:00:15+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
    "company": "Flex",
    "id": "10001-1004058023-S",
    "title": "Supplier Development Manager / Lieferantenmanager (m/w/d)",
@@ -59266,7 +58649,8 @@
    "posted": "2026-10-30",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-22T23:30:31+00:00"
+   "first_seen": "2026-11-22T23:30:31+00:00",
+   "closed_at": "2027-01-02T06:30:01+00:00"
   },
   {
    "company": "Jenoptik",
@@ -59278,7 +58662,8 @@
    "posted": "2026-10-21",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-22T23:30:31+00:00"
+   "first_seen": "2026-11-22T23:30:31+00:00",
+   "closed_at": "2027-01-02T06:30:01+00:00"
   },
   {
    "company": "Jenoptik",
@@ -59290,7 +58675,8 @@
    "posted": "2026-09-17",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-22T23:30:31+00:00"
+   "first_seen": "2026-11-22T23:30:31+00:00",
+   "closed_at": "2027-01-02T06:30:01+00:00"
   },
   {
    "company": "Jenoptik",
@@ -59302,7 +58688,8 @@
    "posted": "2026-09-03",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-22T23:30:31+00:00"
+   "first_seen": "2026-11-22T23:30:31+00:00",
+   "closed_at": "2027-01-02T06:30:01+00:00"
   },
   {
    "company": "Hensoldt",
@@ -59866,20 +59253,6 @@
    "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
-   "company": "Fraunhofer (Luft- und Raumfahrt)",
-   "id": "15861-44587325-1120-S",
-   "title": "Wissenschaftliche*r Mitarbeiter*in -  Entwicklung mobiler Multisensorsysteme (m/w/d)",
-   "employer": "Fraunhofer-Gesellschaft e.V. Zentrale München",
-   "location": "Freiburg im Breisgau, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15861-44587325-1120-S",
-   "posted": "2026-11-21",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true,
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
    "company": "Franz & Wach Personalservice",
    "id": "11864-Y160E3LDZUX0OK7D-S",
    "title": "Zerspannungsmechaniker",
@@ -59893,7 +59266,7 @@
    "closed_at": "2026-12-20T18:26:56+00:00"
   },
   {
-   "company": "Airbus Defence and Space Friedrichshafen",
+   "company": "Airbus (Hamburg)",
    "id": "16947-985059618-S",
    "title": "System Safety Engineer (d/f/m)",
    "employer": "Airbus Defence and Space GmbH",
@@ -59906,7 +59279,7 @@
    "seed": true
   },
   {
-   "company": "Airbus (Hamburg)",
+   "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-985059618-S",
    "title": "System Safety Engineer (d/f/m)",
    "employer": "Airbus Defence and Space GmbH",
@@ -60027,19 +59400,6 @@
    "closed_at": "2026-12-30T12:29:54+00:00"
   },
   {
-   "company": "Endress + Hauser",
-   "id": "17840-44581988-1118-S",
-   "title": "WIG-Schweißer - Füllstand Endmontage (w/m/d)",
-   "employer": "Endress+Hauser SE+Co.KG",
-   "location": "Maulburg, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/17840-44581988-1118-S",
-   "posted": "2026-11-19",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
    "company": "TKMS",
    "id": "16604-977126-008-S",
    "title": "Technischer Projektleiter Digitale Kommunikationsnetze (m/w/d)",
@@ -60051,6 +59411,19 @@
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00",
    "closed_at": "2027-01-01T09:13:11+00:00"
+  },
+  {
+   "company": "FACC",
+   "id": "11949-17407876-S",
+   "title": "Projektleiter/in",
+   "employer": "FACC Operations GmbH",
+   "location": "Ried im Innkreis, Oberoesterreich",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11949-17407876-S",
+   "posted": "2026-11-19",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "closed_at": "2026-12-31T16:12:48+00:00"
   },
   {
    "company": "Bilfinger",
@@ -60100,32 +59473,6 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00"
-  },
-  {
-   "company": "FACC",
-   "id": "11949-17407876-S",
-   "title": "Projektleiter/in",
-   "employer": "FACC Operations GmbH",
-   "location": "Ried im Innkreis, Oberoesterreich",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11949-17407876-S",
-   "posted": "2026-11-19",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "closed_at": "2026-12-31T16:12:48+00:00"
-  },
-  {
-   "company": "Leonhard Weiss",
-   "id": "12811-2381472-S",
-   "title": "Projektleiter Umspannwerke 380 kV (m/w/d), LEONHARD WEISS GmbH & Co. KG",
-   "employer": "LEONHARD WEISS GmbH & Co. KG",
-   "location": "Göppingen, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2381472-S",
-   "posted": "2026-11-19",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
   },
   {
    "company": "Stadler",
@@ -60490,6 +59837,19 @@
    "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
+   "company": "Airbus Defence and Space",
+   "id": "16947-983955180-S",
+   "title": "RISK & PERFORMANCE PROJECT MANAGER (D/M/F)",
+   "employer": "Airbus Defence and Space GmbH",
+   "location": "Donauwörth, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-983955180-S",
+   "posted": "2026-11-16",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "closed_at": "2026-12-22T06:42:35+00:00"
+  },
+  {
    "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-983955180-S",
    "title": "RISK & PERFORMANCE PROJECT MANAGER (D/M/F)",
@@ -60502,19 +59862,6 @@
    "first_seen": "2026-11-22T19:38:54+00:00",
    "seed": true,
    "closed_at": "2026-12-22T06:33:49+00:00"
-  },
-  {
-   "company": "Airbus Defence and Space",
-   "id": "16947-983955180-S",
-   "title": "RISK & PERFORMANCE PROJECT MANAGER (D/M/F)",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "Donauwörth, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-983955180-S",
-   "posted": "2026-11-16",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "closed_at": "2026-12-22T06:42:35+00:00"
   },
   {
    "company": "Parker Hannifin (Aerospace)",
@@ -61390,19 +60737,6 @@
    "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
-   "company": "Siemens Energy",
-   "id": "15170-493404048-S",
-   "title": "Zerspanungsmechaniker (w/m/d)",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "location": "Berlin, Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-493404048-S",
-   "posted": "2026-10-29",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
    "company": "TDK Micronas",
    "id": "20174-2366730-S",
    "title": "Technical Project Manager - MEMS (m/w/d)",
@@ -61426,19 +60760,6 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00"
-  },
-  {
-   "company": "Siemens Energy",
-   "id": "15170-493377473-S",
-   "title": "Senior Industriemechaniker (w/m/d) Turbinenmontage",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "location": "Mülheim an der Ruhr, Nordrhein Westfalen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-493377473-S",
-   "posted": "2026-10-29",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
   },
   {
    "company": "Stadler",
@@ -61487,19 +60808,6 @@
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00",
    "seed": true
-  },
-  {
-   "company": "Siemens Energy",
-   "id": "15170-493374372-S",
-   "title": "Montagefachkraft (m/w/d) in der Elektrolyseur-Montage",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "location": "Mülheim an der Ruhr, Nordrhein Westfalen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-493374372-S",
-   "posted": "2026-10-29",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
   },
   {
    "company": "Franz & Wach Personalservice",
@@ -61616,7 +60924,7 @@
    "seed": true
   },
   {
-   "company": "Airbus Defence and Space Friedrichshafen",
+   "company": "Airbus Defence and Space (Munich/Ottobrunn)",
    "id": "16947-979710724-S",
    "title": "IT Cloud Engineer  (d/m/w)",
    "employer": "Airbus Defence and Space GmbH",
@@ -61629,7 +60937,7 @@
    "seed": true
   },
   {
-   "company": "Airbus Defence and Space (Munich/Ottobrunn)",
+   "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-979710724-S",
    "title": "IT Cloud Engineer  (d/m/w)",
    "employer": "Airbus Defence and Space GmbH",
@@ -61929,19 +61237,6 @@
    "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
-   "company": "Siemens Energy",
-   "id": "15170-492045172-S",
-   "title": "Agile Integration and Continuous Improvement Consultant (f/m/d)",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "location": "Erlangen, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-492045172-S",
-   "posted": "2026-10-22",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
    "company": "RENK",
    "id": "18121-0068232861-S",
    "title": "Werkstoffprüfer Labor (m/w/d)",
@@ -62053,6 +61348,18 @@
    "seed": true
   },
   {
+   "company": "Airbus Defence and Space",
+   "id": "16947-977798221-S",
+   "title": "Project Manager Electronic Warfare Ground Systems (m/f/d)",
+   "employer": "Airbus Defence and Space GmbH",
+   "location": "Manching, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-977798221-S",
+   "posted": "2026-10-19",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00"
+  },
+  {
    "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-977798221-S",
    "title": "Project Manager Electronic Warfare Ground Systems (m/f/d)",
@@ -62064,18 +61371,6 @@
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00",
    "seed": true
-  },
-  {
-   "company": "Airbus Defence and Space",
-   "id": "16947-977798221-S",
-   "title": "Project Manager Electronic Warfare Ground Systems (m/f/d)",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "Manching, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-977798221-S",
-   "posted": "2026-10-19",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
    "company": "OHB (Bremen)",
@@ -62337,32 +61632,6 @@
    "seed": true
   },
   {
-   "company": "Siemens Energy",
-   "id": "15170-490542137-S",
-   "title": "Industriemechaniker (w/m/d) in der Generator-Endmontage",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "location": "Mülheim an der Ruhr, Nordrhein Westfalen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-490542137-S",
-   "posted": "2026-10-14",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
-   "company": "Siemens Energy",
-   "id": "15170-490542148-S",
-   "title": "Industriemechaniker (w/m/d) in der Dampfturbinen – Endmontage",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "location": "Mülheim an der Ruhr, Nordrhein Westfalen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-490542148-S",
-   "posted": "2026-10-14",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
    "company": "RENK",
    "id": "18121-0068081726-S",
    "title": "CNC-Zerspanungsmechaniker (m/w/d) für die vertikale Dreh- und Frästechnik",
@@ -62387,19 +61656,6 @@
    "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
-   "company": "Airbus Defence and Space Friedrichshafen",
-   "id": "16947-976249940-S",
-   "title": "Qualitätsprüfer (D/M/W)",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "Hamburg, Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-976249940-S",
-   "posted": "2026-10-12",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true
-  },
-  {
    "company": "Airbus (Hamburg)",
    "id": "16947-976249940-S",
    "title": "Qualitätsprüfer (D/M/W)",
@@ -62414,17 +61670,16 @@
   },
   {
    "company": "Airbus Defence and Space Friedrichshafen",
-   "id": "16947-976237853-S",
-   "title": "Project Manager (d/m/w) Integrated Air and Missile Defence",
+   "id": "16947-976249940-S",
+   "title": "Qualitätsprüfer (D/M/W)",
    "employer": "Airbus Defence and Space GmbH",
-   "location": "Ulm, Donau, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-976237853-S",
+   "location": "Hamburg, Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-976249940-S",
    "posted": "2026-10-12",
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true,
-   "closed_at": "2026-12-22T18:27:51+00:00"
+   "seed": true
   },
   {
    "company": "Airbus Defence and Space",
@@ -62438,6 +61693,20 @@
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00",
    "closed_at": "2026-12-22T14:36:23+00:00"
+  },
+  {
+   "company": "Airbus Defence and Space Friedrichshafen",
+   "id": "16947-976237853-S",
+   "title": "Project Manager (d/m/w) Integrated Air and Missile Defence",
+   "employer": "Airbus Defence and Space GmbH",
+   "location": "Ulm, Donau, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-976237853-S",
+   "posted": "2026-10-12",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "seed": true,
+   "closed_at": "2026-12-22T18:27:51+00:00"
   },
   {
    "company": "Lufthansa Technik",
@@ -62692,6 +61961,18 @@
    "seed": true
   },
   {
+   "company": "Airbus Defence and Space",
+   "id": "16947-975633461-S",
+   "title": "Senior Project Manager Defence - Air C2 (d/f/m)",
+   "employer": "Airbus Defence and Space GmbH",
+   "location": "Immenstaad am Bodensee, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-975633461-S",
+   "posted": "2026-10-08",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00"
+  },
+  {
    "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-975633461-S",
    "title": "Senior Project Manager Defence - Air C2 (d/f/m)",
@@ -62703,18 +61984,6 @@
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00",
    "seed": true
-  },
-  {
-   "company": "Airbus Defence and Space",
-   "id": "16947-975633461-S",
-   "title": "Senior Project Manager Defence - Air C2 (d/f/m)",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "Immenstaad am Bodensee, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-975633461-S",
-   "posted": "2026-10-08",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
    "company": "OHB (Bremen)",
@@ -62857,19 +62126,6 @@
    "seed": true
   },
   {
-   "company": "Rolls-Royce Deutschland",
-   "id": "10001-1003820316-S",
-   "title": "Mitarbeiter Motorenmontage BR 4000 - unbefristet und befristet (m/w/d)",
-   "employer": "Rolls-Royce Deutschland Ltd & Co. KG",
-   "location": "Friedrichshafen, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003820316-S",
-   "posted": "2026-10-07",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true
-  },
-  {
    "company": "Rolls-Royce",
    "id": "10001-1003820316-S",
    "title": "Mitarbeiter Motorenmontage BR 4000 - unbefristet und befristet (m/w/d)",
@@ -62883,11 +62139,11 @@
   },
   {
    "company": "Rolls-Royce Deutschland",
-   "id": "10001-1003819893-S",
-   "title": "Mitarbeiter (m/w/d) für unsere Motoren und Boxenmontage BR 4000",
+   "id": "10001-1003820316-S",
+   "title": "Mitarbeiter Motorenmontage BR 4000 - unbefristet und befristet (m/w/d)",
    "employer": "Rolls-Royce Deutschland Ltd & Co. KG",
    "location": "Friedrichshafen, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003819893-S",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003820316-S",
    "posted": "2026-10-07",
    "match": 1,
    "src": "agency",
@@ -62905,6 +62161,19 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00"
+  },
+  {
+   "company": "Rolls-Royce Deutschland",
+   "id": "10001-1003819893-S",
+   "title": "Mitarbeiter (m/w/d) für unsere Motoren und Boxenmontage BR 4000",
+   "employer": "Rolls-Royce Deutschland Ltd & Co. KG",
+   "location": "Friedrichshafen, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003819893-S",
+   "posted": "2026-10-07",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "seed": true
   },
   {
    "company": "Würth",
@@ -63525,19 +62794,6 @@
    "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
-   "company": "Siemens Energy",
-   "id": "15170-486106089-S",
-   "title": "Commercial Project Manager / Project Controller (f/m/d) for Germany",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "location": "Berlin, Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-486106089-S",
-   "posted": "2026-09-24",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
    "company": "Leonhard Weiss",
    "id": "12811-2342531-S",
    "title": "Projektleiter Straßen- und Tiefbau (m/w/d), LEONHARD WEISS GmbH & Co. KG",
@@ -63829,7 +63085,7 @@
    "seed": true
   },
   {
-   "company": "Airbus Operations",
+   "company": "Airbus (Hamburg)",
    "id": "16947-971063638-S",
    "title": "Process & Performance Manager - Technical Integration & SAP S/4HANA (d/f/m)",
    "employer": "Airbus Operations GmbH Werk Bremen",
@@ -63842,7 +63098,7 @@
    "seed": true
   },
   {
-   "company": "Airbus (Hamburg)",
+   "company": "Airbus Operations",
    "id": "16947-971063638-S",
    "title": "Process & Performance Manager - Technical Integration & SAP S/4HANA (d/f/m)",
    "employer": "Airbus Operations GmbH Werk Bremen",
@@ -63989,19 +63245,6 @@
    "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
-   "company": "Rolls-Royce Deutschland",
-   "id": "10001-1003682985-S",
-   "title": "Mitarbeiter Motorenmontage BR 4000 - unbefristet und befristet (m/w/d)",
-   "employer": "Rolls-Royce Deutschland Ltd & Co. KG",
-   "location": "Friedrichshafen, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003682985-S",
-   "posted": "2026-09-10",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true
-  },
-  {
    "company": "Rolls-Royce",
    "id": "10001-1003682985-S",
    "title": "Mitarbeiter Motorenmontage BR 4000 - unbefristet und befristet (m/w/d)",
@@ -64015,11 +63258,11 @@
   },
   {
    "company": "Rolls-Royce Deutschland",
-   "id": "10001-1003682948-S",
-   "title": "Mitarbeiter (m/w/d) für unsere Motoren und Boxenmontage BR 4000",
+   "id": "10001-1003682985-S",
+   "title": "Mitarbeiter Motorenmontage BR 4000 - unbefristet und befristet (m/w/d)",
    "employer": "Rolls-Royce Deutschland Ltd & Co. KG",
    "location": "Friedrichshafen, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003682948-S",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003682985-S",
    "posted": "2026-09-10",
    "match": 1,
    "src": "agency",
@@ -64037,6 +63280,19 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00"
+  },
+  {
+   "company": "Rolls-Royce Deutschland",
+   "id": "10001-1003682948-S",
+   "title": "Mitarbeiter (m/w/d) für unsere Motoren und Boxenmontage BR 4000",
+   "employer": "Rolls-Royce Deutschland Ltd & Co. KG",
+   "location": "Friedrichshafen, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003682948-S",
+   "posted": "2026-09-10",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "seed": true
   },
   {
    "company": "Alten (Stuttgart region)",
@@ -64112,6 +63368,18 @@
    "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
+   "company": "Airbus Defence and Space",
+   "id": "16947-969063803-S",
+   "title": "Project Manager (d/m/w) Ground Based Air Defence",
+   "employer": "Airbus Defence and Space GmbH",
+   "location": "Ulm, Donau, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-969063803-S",
+   "posted": "2026-09-07",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00"
+  },
+  {
    "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-969063803-S",
    "title": "Project Manager (d/m/w) Ground Based Air Defence",
@@ -64123,18 +63391,6 @@
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00",
    "seed": true
-  },
-  {
-   "company": "Airbus Defence and Space",
-   "id": "16947-969063803-S",
-   "title": "Project Manager (d/m/w) Ground Based Air Defence",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "Ulm, Donau, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-969063803-S",
-   "posted": "2026-09-07",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
    "company": "Hoffmann",
@@ -64455,7 +63711,7 @@
    "closed_at": "2026-12-20T00:40:01+00:00"
   },
   {
-   "company": "Airbus Defence and Space Friedrichshafen",
+   "company": "Airbus Defence and Space (Munich/Ottobrunn)",
    "id": "16947-966127702-S",
    "title": "SAP BI Technology Specialist in Germany  (d/f/m)",
    "employer": "Airbus Defence and Space GmbH",
@@ -64468,7 +63724,7 @@
    "seed": true
   },
   {
-   "company": "Airbus Defence and Space (Munich/Ottobrunn)",
+   "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-966127702-S",
    "title": "SAP BI Technology Specialist in Germany  (d/f/m)",
    "employer": "Airbus Defence and Space GmbH",
@@ -64519,6 +63775,18 @@
    "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
+   "company": "Airbus Defence and Space",
+   "id": "16947-965827395-S",
+   "title": "Projektleiter Ground Support Equipment (d/w/m)",
+   "employer": "Airbus Defence and Space GmbH",
+   "location": "Manching, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-965827395-S",
+   "posted": "2026-08-24",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00"
+  },
+  {
    "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-965827395-S",
    "title": "Projektleiter Ground Support Equipment (d/w/m)",
@@ -64530,18 +63798,6 @@
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00",
    "seed": true
-  },
-  {
-   "company": "Airbus Defence and Space",
-   "id": "16947-965827395-S",
-   "title": "Projektleiter Ground Support Equipment (d/w/m)",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "Manching, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-965827395-S",
-   "posted": "2026-08-24",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
    "company": "Dynamit Nobel Defence",
@@ -64657,7 +63913,7 @@
    "seed": true
   },
   {
-   "company": "Airbus Defence and Space Friedrichshafen",
+   "company": "Airbus (Hamburg)",
    "id": "16947-963958075-S",
    "title": "F&DT Structural Analysis Engineer (d/f/m)",
    "employer": "Airbus Defence and Space GmbH",
@@ -64670,7 +63926,7 @@
    "seed": true
   },
   {
-   "company": "Airbus (Hamburg)",
+   "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-963958075-S",
    "title": "F&DT Structural Analysis Engineer (d/f/m)",
    "employer": "Airbus Defence and Space GmbH",
@@ -64709,19 +63965,6 @@
    "seed": true
   },
   {
-   "company": "Airbus Defence and Space Friedrichshafen",
-   "id": "16947-963094831-S",
-   "title": "Ausrüstungselektriker (d/m/w) für die Ausrüstungsmontage in Hamburg",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "Hamburg, Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-963094831-S",
-   "posted": "2026-08-11",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true
-  },
-  {
    "company": "Airbus Defence and Space",
    "id": "16947-963094831-S",
    "title": "Ausrüstungselektriker (d/m/w) für die Ausrüstungsmontage in Hamburg",
@@ -64735,6 +63978,19 @@
   },
   {
    "company": "Airbus (Hamburg)",
+   "id": "16947-963094831-S",
+   "title": "Ausrüstungselektriker (d/m/w) für die Ausrüstungsmontage in Hamburg",
+   "employer": "Airbus Defence and Space GmbH",
+   "location": "Hamburg, Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-963094831-S",
+   "posted": "2026-08-11",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "seed": true
+  },
+  {
+   "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-963094831-S",
    "title": "Ausrüstungselektriker (d/m/w) für die Ausrüstungsmontage in Hamburg",
    "employer": "Airbus Defence and Space GmbH",
@@ -64797,19 +64053,6 @@
    "seed": true
   },
   {
-   "company": "Airbus Operations",
-   "id": "16947-962176442-S",
-   "title": "Prüfer (D/M/W) für Funktionstests Final Assembly Line",
-   "employer": "Airbus Operations GmbH Werk Bremen",
-   "location": "Hamburg, Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-962176442-S",
-   "posted": "2026-08-06",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true
-  },
-  {
    "company": "Airbus (Hamburg)",
    "id": "16947-962176442-S",
    "title": "Prüfer (D/M/W) für Funktionstests Final Assembly Line",
@@ -64823,13 +64066,13 @@
    "seed": true
   },
   {
-   "company": "Airbus Defence and Space Friedrichshafen",
-   "id": "16947-961564511-S",
-   "title": "Strukturmechaniker (d/m/w) für die Strukturmontage in Hamburg (Generische)",
-   "employer": "Airbus Defence and Space GmbH",
+   "company": "Airbus Operations",
+   "id": "16947-962176442-S",
+   "title": "Prüfer (D/M/W) für Funktionstests Final Assembly Line",
+   "employer": "Airbus Operations GmbH Werk Bremen",
    "location": "Hamburg, Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-961564511-S",
-   "posted": "2026-08-04",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-962176442-S",
+   "posted": "2026-08-06",
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-22T19:38:54+00:00",
@@ -64849,6 +64092,19 @@
   },
   {
    "company": "Airbus (Hamburg)",
+   "id": "16947-961564511-S",
+   "title": "Strukturmechaniker (d/m/w) für die Strukturmontage in Hamburg (Generische)",
+   "employer": "Airbus Defence and Space GmbH",
+   "location": "Hamburg, Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-961564511-S",
+   "posted": "2026-08-04",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "seed": true
+  },
+  {
+   "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-961564511-S",
    "title": "Strukturmechaniker (d/m/w) für die Strukturmontage in Hamburg (Generische)",
    "employer": "Airbus Defence and Space GmbH",
@@ -65232,19 +64488,6 @@
    "seed": true
   },
   {
-   "company": "Airbus Defence and Space Friedrichshafen",
-   "id": "16947-957312658-S",
-   "title": "Zerspanungsmechaniker (m/w/d)",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "Donauwörth, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-957312658-S",
-   "posted": "2026-07-14",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true
-  },
-  {
    "company": "Airbus Defence and Space",
    "id": "16947-957312658-S",
    "title": "Zerspanungsmechaniker (m/w/d)",
@@ -65258,6 +64501,19 @@
   },
   {
    "company": "Airbus Defence and Space Friedrichshafen",
+   "id": "16947-957312658-S",
+   "title": "Zerspanungsmechaniker (m/w/d)",
+   "employer": "Airbus Defence and Space GmbH",
+   "location": "Donauwörth, Bayern",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-957312658-S",
+   "posted": "2026-07-14",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "seed": true
+  },
+  {
+   "company": "Airbus Defence and Space (Munich/Ottobrunn)",
    "id": "16947-956959207-S",
    "title": "Lead Engineer Network Systems for Satellite Communication Systems (m/f/d)",
    "employer": "Airbus Defence and Space GmbH",
@@ -65270,7 +64526,7 @@
    "seed": true
   },
   {
-   "company": "Airbus Defence and Space (Munich/Ottobrunn)",
+   "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-956959207-S",
    "title": "Lead Engineer Network Systems for Satellite Communication Systems (m/f/d)",
    "employer": "Airbus Defence and Space GmbH",
@@ -65333,19 +64589,6 @@
    "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
-   "company": "Airbus Defence and Space Friedrichshafen",
-   "id": "16947-956112533-S",
-   "title": "Ausrüstungsmechaniker (d/m/w) für die Ausrüstungsmontage in Hamburg",
-   "employer": "Airbus Defence and Space GmbH",
-   "location": "Hamburg, Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-956112533-S",
-   "posted": "2026-07-08",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true
-  },
-  {
    "company": "Airbus Defence and Space",
    "id": "16947-956112533-S",
    "title": "Ausrüstungsmechaniker (d/m/w) für die Ausrüstungsmontage in Hamburg",
@@ -65359,6 +64602,19 @@
   },
   {
    "company": "Airbus (Hamburg)",
+   "id": "16947-956112533-S",
+   "title": "Ausrüstungsmechaniker (d/m/w) für die Ausrüstungsmontage in Hamburg",
+   "employer": "Airbus Defence and Space GmbH",
+   "location": "Hamburg, Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-956112533-S",
+   "posted": "2026-07-08",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "seed": true
+  },
+  {
+   "company": "Airbus Defence and Space Friedrichshafen",
    "id": "16947-956112533-S",
    "title": "Ausrüstungsmechaniker (d/m/w) für die Ausrüstungsmontage in Hamburg",
    "employer": "Airbus Defence and Space GmbH",
@@ -65794,7 +65050,7 @@
    "first_seen": "2026-11-22T19:38:54+00:00"
   },
   {
-   "company": "Airbus Operations",
+   "company": "Airbus (Hamburg)",
    "id": "16947-941111555-S",
    "title": "Digital SAP Business Analyst - Quality (QM) (d/f/m)",
    "employer": "Airbus Operations GmbH Werk Bremen",
@@ -65807,7 +65063,7 @@
    "seed": true
   },
   {
-   "company": "Airbus (Hamburg)",
+   "company": "Airbus Operations",
    "id": "16947-941111555-S",
    "title": "Digital SAP Business Analyst - Quality (QM) (d/f/m)",
    "employer": "Airbus Operations GmbH Werk Bremen",
@@ -65955,6 +65211,19 @@
    "seed": true
   },
   {
+   "company": "Hensoldt (Ulm/Oberkochen)",
+   "id": "10000-1206067891-S",
+   "title": "Mitarbeiter Produktion Elektronikmontage (w/m/d) - Laichingen",
+   "employer": "HENSOLDT Sensors GmbH",
+   "location": "Laichingen, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1206067891-S",
+   "posted": "2026-04-02",
+   "match": 1,
+   "src": "agency",
+   "first_seen": "2026-11-22T19:38:54+00:00",
+   "seed": true
+  },
+  {
    "company": "Hensoldt (Stuttgart region)",
    "id": "10000-1206067891-S",
    "title": "Mitarbeiter Produktion Elektronikmontage (w/m/d) - Laichingen",
@@ -65969,19 +65238,6 @@
   },
   {
    "company": "Hensoldt Sensors",
-   "id": "10000-1206067891-S",
-   "title": "Mitarbeiter Produktion Elektronikmontage (w/m/d) - Laichingen",
-   "employer": "HENSOLDT Sensors GmbH",
-   "location": "Laichingen, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1206067891-S",
-   "posted": "2026-04-02",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-22T19:38:54+00:00",
-   "seed": true
-  },
-  {
-   "company": "Hensoldt (Ulm/Oberkochen)",
    "id": "10000-1206067891-S",
    "title": "Mitarbeiter Produktion Elektronikmontage (w/m/d) - Laichingen",
    "employer": "HENSOLDT Sensors GmbH",
@@ -67423,7 +66679,8 @@
    "posted": "2026-11-21",
    "match": 1,
    "src": "agency",
-   "first_seen": "2026-11-21T06:54:46+00:00"
+   "first_seen": "2026-11-21T06:54:46+00:00",
+   "closed_at": "2027-01-02T06:30:01+00:00"
   },
   {
    "company": "Formlabs",
@@ -67472,20 +66729,6 @@
    "src": "agency",
    "first_seen": "2026-11-20T20:28:42+00:00",
    "closed_at": "2026-12-20T12:26:10+00:00"
-  },
-  {
-   "company": "Beamte: Besoldungsgruppe (Germany)",
-   "id": "10000-1208747317-S",
-   "title": "Sachgebietsleitung ZLI 2 - Infrastruktur",
-   "employer": "Polizeipräsidium Einsatz, Logistik und Technik",
-   "location": "Mainz am Rhein, Rheinland Pfalz",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208747317-S",
-   "posted": "2026-11-20",
-   "match": 1,
-   "src": "agency",
-   "beamte": true,
-   "first_seen": "2026-11-20T20:28:42+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
   },
   {
    "company": "Franz & Wach Personalservice",
@@ -68632,19 +67875,6 @@
   },
   {
    "company": "Bilfinger",
-   "id": "13726-44580546-1118-S",
-   "title": "Konstruktionsmechaniker - Industrie (m/w/d)",
-   "employer": "Bilfinger E&M GmbH",
-   "location": "Heinsberg, Rheinland, Nordrhein Westfalen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13726-44580546-1118-S",
-   "posted": "2026-11-19",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-11-19T07:33:53+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
-   "company": "Bilfinger",
    "id": "13726-44581824-1118-S",
    "title": "Konstruktionsmechaniker (m/w/d)",
    "employer": "Bilfinger E&M GmbH",
@@ -68750,32 +67980,6 @@
    "first_seen": "2026-11-18T20:40:18+00:00"
   },
   {
-   "company": "CSG",
-   "id": "10001-1004032882-S",
-   "title": "Metallbauer Konstruktionstechnik/Industriemechaniker o.Ä. (m/w/d) -Direkteinstellung",
-   "employer": "Carina Stadler CSG Vermittlung",
-   "location": "Amberg, Oberpfalz, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004032882-S",
-   "posted": "2026-11-18",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-11-18T20:40:18+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
-   "company": "Stadler",
-   "id": "10001-1004032882-S",
-   "title": "Metallbauer Konstruktionstechnik/Industriemechaniker o.Ä. (m/w/d) -Direkteinstellung",
-   "employer": "Carina Stadler CSG Vermittlung",
-   "location": "Amberg, Oberpfalz, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004032882-S",
-   "posted": "2026-11-18",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-11-18T20:40:18+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
    "company": "TDK Micronas",
    "id": "20174-2380990-S",
    "title": "Mechatroniker / Elektroniker für Instandhaltung (m/w/d) - Waferfab",
@@ -68786,32 +67990,6 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-18T20:40:18+00:00"
-  },
-  {
-   "company": "CSG",
-   "id": "10001-1004032771-S",
-   "title": "Mechaniker/Mechatroniker (m/w/d) zur Direktvermittlung",
-   "employer": "Carina Stadler CSG Vermittlung",
-   "location": "Straubing, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004032771-S",
-   "posted": "2026-11-18",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-18T20:40:18+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
-   "company": "Stadler",
-   "id": "10001-1004032771-S",
-   "title": "Mechaniker/Mechatroniker (m/w/d) zur Direktvermittlung",
-   "employer": "Carina Stadler CSG Vermittlung",
-   "location": "Straubing, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004032771-S",
-   "posted": "2026-11-18",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-18T20:40:18+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
   },
   {
    "company": "Robert Bosch",
@@ -68850,136 +68028,6 @@
    "first_seen": "2026-11-18T20:40:18+00:00"
   },
   {
-   "company": "CSG",
-   "id": "10001-1004033137-S",
-   "title": "Land- und Baumaschinenmechatroniker /Nutzfahrzeugmechatroniker/Nutzfahrzeugtechniker (m/w/d)",
-   "employer": "Carina Stadler CSG Vermittlung",
-   "location": "Regensburg, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004033137-S",
-   "posted": "2026-11-18",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-18T20:40:18+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
-   "company": "Stadler",
-   "id": "10001-1004033137-S",
-   "title": "Land- und Baumaschinenmechatroniker /Nutzfahrzeugmechatroniker/Nutzfahrzeugtechniker (m/w/d)",
-   "employer": "Carina Stadler CSG Vermittlung",
-   "location": "Regensburg, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004033137-S",
-   "posted": "2026-11-18",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-18T20:40:18+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
-   "company": "CSG",
-   "id": "10001-1004032792-S",
-   "title": "Kfz-Mechatroniker /Nutzfahrzeugtechniker/Baumaschinenmechatroniker (m/w/d)Direkteinstellung",
-   "employer": "Carina Stadler CSG Vermittlung",
-   "location": "Würzburg, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004032792-S",
-   "posted": "2026-11-18",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-18T20:40:18+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
-   "company": "CSG",
-   "id": "10001-1004032898-S",
-   "title": "Kfz-Mechatroniker /Nutzfahrzeugtechniker/Baumaschinenmechatroniker (m/w/d)Direkteinstellung",
-   "employer": "Carina Stadler CSG Vermittlung",
-   "location": "Ingolstadt, Donau, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004032898-S",
-   "posted": "2026-11-18",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-18T20:40:18+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
-   "company": "Stadler",
-   "id": "10001-1004032898-S",
-   "title": "Kfz-Mechatroniker /Nutzfahrzeugtechniker/Baumaschinenmechatroniker (m/w/d)Direkteinstellung",
-   "employer": "Carina Stadler CSG Vermittlung",
-   "location": "Ingolstadt, Donau, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004032898-S",
-   "posted": "2026-11-18",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-18T20:40:18+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
-   "company": "Stadler",
-   "id": "10001-1004032792-S",
-   "title": "Kfz-Mechatroniker /Nutzfahrzeugtechniker/Baumaschinenmechatroniker (m/w/d)Direkteinstellung",
-   "employer": "Carina Stadler CSG Vermittlung",
-   "location": "Würzburg, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004032792-S",
-   "posted": "2026-11-18",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-18T20:40:18+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
-   "company": "CSG",
-   "id": "10001-1004033149-S",
-   "title": "Kfz-Mechaniker/-Mechatroniker(m/w/d) zur Direkteinstellung",
-   "employer": "Carina Stadler CSG Vermittlung",
-   "location": "Ingolstadt, Donau, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004033149-S",
-   "posted": "2026-11-18",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-18T20:40:18+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
-   "company": "Stadler",
-   "id": "10001-1004033149-S",
-   "title": "Kfz-Mechaniker/-Mechatroniker(m/w/d) zur Direkteinstellung",
-   "employer": "Carina Stadler CSG Vermittlung",
-   "location": "Ingolstadt, Donau, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004033149-S",
-   "posted": "2026-11-18",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-18T20:40:18+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
-   "company": "CSG",
-   "id": "10001-1004032765-S",
-   "title": "Kfz-Mechaniker / Kfz-Mechatroniker (m/w/d) zur Direktvermittlung",
-   "employer": "Carina Stadler CSG Vermittlung",
-   "location": "Mainburg, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004032765-S",
-   "posted": "2026-11-18",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-18T20:40:18+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
-   "company": "Stadler",
-   "id": "10001-1004032765-S",
-   "title": "Kfz-Mechaniker / Kfz-Mechatroniker (m/w/d) zur Direktvermittlung",
-   "employer": "Carina Stadler CSG Vermittlung",
-   "location": "Mainburg, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004032765-S",
-   "posted": "2026-11-18",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-18T20:40:18+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
    "company": "Bosch (Stuttgart region)",
    "id": "11973-c-528046-S",
    "title": "KfZ-Mechatroniker (m / w / d)",
@@ -68990,32 +68038,6 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-18T20:40:18+00:00"
-  },
-  {
-   "company": "CSG",
-   "id": "10001-1004032783-S",
-   "title": "Helfer Werkstatt/Mechaniker/Kfz-Mechatroniker/-Mechaniker/Spengler (m/w/d) Direkteinstellung",
-   "employer": "Carina Stadler CSG Vermittlung",
-   "location": "Regensburg, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004032783-S",
-   "posted": "2026-11-18",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-18T20:40:18+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
-   "company": "Stadler",
-   "id": "10001-1004032783-S",
-   "title": "Helfer Werkstatt/Mechaniker/Kfz-Mechatroniker/-Mechaniker/Spengler (m/w/d) Direkteinstellung",
-   "employer": "Carina Stadler CSG Vermittlung",
-   "location": "Regensburg, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004032783-S",
-   "posted": "2026-11-18",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-18T20:40:18+00:00",
-   "closed_at": "2026-12-19T00:40:48+00:00"
   },
   {
    "company": "Koehler Paper",
@@ -70768,7 +69790,8 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-12T03:45:18+00:00",
-   "employer": "Jenoptik AG"
+   "employer": "Jenoptik AG",
+   "closed_at": "2027-01-02T06:30:01+00:00"
   },
   {
    "company": "Jenoptik",
@@ -70780,7 +69803,8 @@
    "match": 2,
    "src": "agency",
    "first_seen": "2026-11-12T03:45:18+00:00",
-   "employer": "Jenoptik AG"
+   "employer": "Jenoptik AG",
+   "closed_at": "2027-01-02T06:30:01+00:00"
   },
   {
    "company": "Airbus (Workday, Germany)",
@@ -70828,8 +69852,7 @@
    "posted": "2026-12-10",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-11-11T19:42:05+00:00",
-   "closed_at": "2027-01-02T00:45:09+00:00"
+   "first_seen": "2026-11-11T19:42:05+00:00"
   },
   {
    "company": "Robert Bosch",
@@ -71453,7 +70476,8 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-10T04:02:36+00:00",
-   "employer": "Jenoptik AG"
+   "employer": "Jenoptik AG",
+   "closed_at": "2027-01-02T06:30:01+00:00"
   },
   {
    "company": "Vishay",
@@ -71883,7 +70907,8 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-11-07T03:07:00+00:00",
-   "employer": "Jenoptik AG"
+   "employer": "Jenoptik AG",
+   "closed_at": "2027-01-02T06:30:01+00:00"
   },
   {
    "company": "Helsing",
@@ -73120,19 +72145,6 @@
    "employer": "Daimler Truck AG"
   },
   {
-   "company": "Daimler Truck",
-   "id": "15707-1332652-3-S",
-   "title": "KFZ-Mechatroniker (m/w/d) für Nutzfahrzeugtechnik, Daimler Buses GmbH, Service Center in Plattling",
-   "location": "Plattling, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15707-1332652-3-S",
-   "posted": "2026-11-03",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-11-03T23:29:19+00:00",
-   "employer": "Daimler Truck AG",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
    "company": "Franz & Wach Personalservice",
    "id": "10001-1003957177-S",
    "title": "Helfer/in für die Produktion",
@@ -73738,19 +72750,6 @@
    "first_seen": "2026-10-31T23:38:01+00:00"
   },
   {
-   "company": "Oerlikon AM",
-   "id": "13645-286053-S",
-   "title": "Mitarbeiter Qualität (gn)",
-   "location": "Maulburg, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13645-286053-S",
-   "posted": "2026-12-02",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-10-31T12:45:49+00:00",
-   "employer": "Oerlikon",
-   "closed_at": "2026-12-19T06:29:46+00:00"
-  },
-  {
    "company": "Bizerba",
    "id": "13645-288846-S",
    "title": "Entwicklungsingenieur (m/w/d) -Präzisionsbaugruppen und -systeme",
@@ -73900,19 +72899,6 @@
    "first_seen": "2026-10-30T13:07:56+00:00",
    "employer": "Walter Kraus GmbH",
    "closed_at": "2026-12-30T06:34:18+00:00"
-  },
-  {
-   "company": "Siemens Energy",
-   "id": "15170-493583243-S",
-   "title": "Turbine Heat Transfer Design Engineer (f/m/d)",
-   "location": "Berlin, Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-493583243-S",
-   "posted": "2026-10-30",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-10-30T13:07:56+00:00",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "closed_at": "2026-12-19T00:40:48+00:00"
   },
   {
    "company": "Impact",
@@ -74119,19 +73105,6 @@
    "employer": "IMPACT GmbH HH Flexible Personalsysteme"
   },
   {
-   "company": "Siemens Energy",
-   "id": "15170-493580591-S",
-   "title": "Fertigungssteuerer (w/m/d) SEM",
-   "location": "Mülheim an der Ruhr, Nordrhein Westfalen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-493580591-S",
-   "posted": "2026-10-30",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-10-30T13:07:56+00:00",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
    "company": "Impact",
    "id": "17510-N4ZJTC0H72J5E3FX-S",
    "title": "Fachkraft für Lagerlogistik (m/w/d) Maschinenbau I Tagschicht I bis zu 20€ pro Stunde",
@@ -74154,32 +73127,6 @@
    "src": "agency",
    "first_seen": "2026-10-30T13:07:56+00:00",
    "employer": "IMPACT GmbH HH Flexible Personalsysteme"
-  },
-  {
-   "company": "Siemens Energy",
-   "id": "15170-492646963-S",
-   "title": "Data Analytics Engineer (f/m/d)",
-   "location": "Berlin, Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-492646963-S",
-   "posted": "2026-10-30",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-10-30T13:07:56+00:00",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
-   "company": "Siemens Energy",
-   "id": "15170-493580671-S",
-   "title": "Aero-Thermal Engineer (w/m/d)",
-   "location": "Berlin, Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-493580671-S",
-   "posted": "2026-10-30",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-10-30T13:07:56+00:00",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "closed_at": "2026-12-19T00:40:48+00:00"
   },
   {
    "company": "Murrelektronik",
@@ -74925,19 +73872,6 @@
    "employer": "ASML Berlin SE"
   },
   {
-   "company": "Siemens Energy",
-   "id": "15170-492950992-S",
-   "title": "Mechanical Design Engineer (w/m/d) Tilting pad bearings",
-   "location": "Mülheim an der Ruhr, Nordrhein Westfalen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-492950992-S",
-   "posted": "2026-10-27",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-10-27T22:22:32+00:00",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
    "company": "Drees & Sommer",
    "id": "20600-979438716-S",
    "title": "Junior Ingenieur / Techniker (w/m/d) Objektüberwachung HLSK",
@@ -75472,19 +74406,6 @@
    "employer": "Rhein-Neckar-Verkehr GmbH Ludwigshafen"
   },
   {
-   "company": "Siemens Energy",
-   "id": "15170-492629777-S",
-   "title": "PLM360-Program Manager (f/m/d)",
-   "location": "Erlangen, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-492629777-S",
-   "posted": "2026-10-26",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-10-26T13:15:21+00:00",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
    "company": "Salzgitter",
    "id": "11070-1283584-3-S",
    "title": "Mitarbeiter Produktion in einem Stahlservice-Center Karlsruhe (m/w/d)",
@@ -75614,19 +74535,6 @@
    "closed_at": "2026-12-23T18:27:29+00:00"
   },
   {
-   "company": "Siemens Energy",
-   "id": "15170-492261260-S",
-   "title": "IT System Engineer (w/m/d) für Energie- und Leittechnik",
-   "location": "Saarbrücken, Saarland",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-492261260-S",
-   "posted": "2026-10-23",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-10-23T17:15:51+00:00",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
    "company": "Manz",
    "id": "10001-1003907345-S",
    "title": "Elektriker / Mechatroniker",
@@ -75709,19 +74617,6 @@
    "src": "agency",
    "first_seen": "2026-10-23T11:47:42+00:00",
    "employer": "Handtmann Unternehmensgruppe"
-  },
-  {
-   "company": "Siemens Energy",
-   "id": "15170-492091540-S",
-   "title": "Experienced Gas Turbines Blades & Vanes Engineer for Service (f/m/d)",
-   "location": "Mülheim an der Ruhr, Nordrhein Westfalen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-492091540-S",
-   "posted": "2026-10-23",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-10-23T11:47:42+00:00",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "closed_at": "2026-12-19T00:40:48+00:00"
   },
   {
    "company": "Scholz Recycling",
@@ -76358,7 +75253,8 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-10-22T01:44:54+00:00",
-   "employer": "Jenoptik AG"
+   "employer": "Jenoptik AG",
+   "closed_at": "2027-01-02T06:30:01+00:00"
   },
   {
    "company": "Jenoptik",
@@ -76370,7 +75266,8 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-10-22T01:44:54+00:00",
-   "employer": "Jenoptik AG"
+   "employer": "Jenoptik AG",
+   "closed_at": "2027-01-02T06:30:01+00:00"
   },
   {
    "company": "Isar Aerospace",
@@ -76648,19 +75545,6 @@
    "src": "agency",
    "first_seen": "2026-10-20T17:16:38+00:00",
    "employer": "Fuchs Bäckerei und Konditorei GmbH"
-  },
-  {
-   "company": "Siemens Energy",
-   "id": "15170-491625950-S",
-   "title": "Maschinenbauingenieur (w/m/d) im mechanischen Prüffeld für Hochspannungsprodukte",
-   "location": "Berlin, Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-491625950-S",
-   "posted": "2026-10-20",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-10-20T17:16:38+00:00",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "closed_at": "2026-12-19T00:40:48+00:00"
   },
   {
    "company": "Berner",
@@ -77012,19 +75896,6 @@
    "employer": "ZwickRoell GmbH & Co. KG"
   },
   {
-   "company": "Siemens Energy",
-   "id": "15170-491392093-S",
-   "title": "Generator Service Engineer (f/m/d) for Rotating Equipment",
-   "location": "Mülheim an der Ruhr, Nordrhein Westfalen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-491392093-S",
-   "posted": "2026-10-19",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-10-19T13:28:28+00:00",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
    "company": "Diehl",
    "id": "https://new.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/entwicklungsingenieur-m-w-d-fuer-flugkoerperkonzeption-aerodynamik-und-flugmechanik",
    "title": "Entwicklungsingenieur (m/w/d) für Flugkörperkonzeption, Aerodynamik und Flugmechanik",
@@ -77237,19 +76108,6 @@
    "employer": "HANSA-FLEX AG"
   },
   {
-   "company": "Siemens Energy",
-   "id": "15170-491002382-S",
-   "title": "Projektmanager Engineering (w/m/d) für Projekte der großen Gasturbine in der Abwicklungsphase",
-   "location": "Mülheim an der Ruhr, Nordrhein Westfalen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-491002382-S",
-   "posted": "2026-10-16",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-10-16T16:45:47+00:00",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
    "company": "Rheinmetall",
    "id": "https://www.rheinmetall.com/de/job/strategischer_einkaeufer_produktionsmaterialien__m_w_d/1192604",
    "title": "Strategischer Einkäufer Produktionsmaterialien (m/w/d",
@@ -77270,19 +76128,6 @@
    "match": 2,
    "src": "site",
    "first_seen": "2026-10-16T16:45:47+00:00"
-  },
-  {
-   "company": "Siemens Energy",
-   "id": "15170-490992517-S",
-   "title": "Specialist Engineer (f/m/d) - High-Voltage Testing & PD Diagnostics",
-   "location": "Berlin, Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-490992517-S",
-   "posted": "2026-10-16",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-10-16T11:33:16+00:00",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "closed_at": "2026-12-19T00:40:48+00:00"
   },
   {
    "company": "Robert Bosch",
@@ -77319,32 +76164,6 @@
    "src": "agency",
    "first_seen": "2026-10-16T11:33:16+00:00",
    "employer": "Robert Bosch GmbH"
-  },
-  {
-   "company": "Siemens Energy",
-   "id": "15170-490831845-S",
-   "title": "Entwicklungsingenieur (w/m/d) für Hochspannungsschaltanlagen",
-   "location": "Berlin, Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-490831845-S",
-   "posted": "2026-10-16",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-10-16T11:33:16+00:00",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
-   "company": "Siemens Energy",
-   "id": "15170-490990309-S",
-   "title": "Betriebsingenieur (w/m/d) Clean Energy Center",
-   "location": "Ludwigsfelde, Brandenburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-490990309-S",
-   "posted": "2026-10-16",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-10-16T11:33:16+00:00",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "closed_at": "2026-12-19T00:40:48+00:00"
   },
   {
    "company": "Robert Bosch",
@@ -77404,7 +76223,8 @@
    "match": 2,
    "src": "agency",
    "first_seen": "2026-10-16T01:10:20+00:00",
-   "employer": "Jenoptik AG"
+   "employer": "Jenoptik AG",
+   "closed_at": "2027-01-02T06:30:01+00:00"
   },
   {
    "company": "Databricks",
@@ -77448,8 +76268,7 @@
    "posted": "2026-12-12",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-10-15T17:08:24+00:00",
-   "closed_at": "2027-01-02T00:45:09+00:00"
+   "first_seen": "2026-10-15T17:08:24+00:00"
   },
   {
    "company": "Infineon Technologies",
@@ -77462,19 +76281,6 @@
    "src": "agency",
    "first_seen": "2026-10-15T17:08:24+00:00",
    "employer": "Infineon Technologies AG"
-  },
-  {
-   "company": "Siemens Energy",
-   "id": "15170-490808944-S",
-   "title": "Research Engineer (f/m/d)",
-   "location": "Berlin, Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-490808944-S",
-   "posted": "2026-10-15",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-10-15T17:08:24+00:00",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "closed_at": "2026-12-19T00:40:48+00:00"
   },
   {
    "company": "Bardusch",
@@ -77780,32 +76586,6 @@
    "src": "site",
    "first_seen": "2026-10-14T13:38:09+00:00",
    "closed_at": "2026-12-23T02:16:49+00:00"
-  },
-  {
-   "company": "Siemens Energy",
-   "id": "15170-490539594-S",
-   "title": "Supplier Quality Engineer (f/m/d) for Gas Turbine Auxiliaries, Electrical Systems",
-   "location": "Erlangen, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-490539594-S",
-   "posted": "2026-10-14",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-10-14T12:02:47+00:00",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
-   "company": "Siemens Energy",
-   "id": "15170-490166454-S",
-   "title": "Mitarbeiter (w/m/d) im Qualitätsmanagement QRT",
-   "location": "Berlin, Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-490166454-S",
-   "posted": "2026-10-14",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-10-14T12:02:47+00:00",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "closed_at": "2026-12-19T00:40:48+00:00"
   },
   {
    "company": "Scania",
@@ -78680,8 +77460,7 @@
    "posted": "2026-12-29",
    "match": 2,
    "src": "site",
-   "first_seen": "2026-10-12T18:29:50+00:00",
-   "closed_at": "2027-01-02T00:45:09+00:00"
+   "first_seen": "2026-10-12T18:29:50+00:00"
   },
   {
    "company": "Agile Robots",
@@ -78919,19 +77698,6 @@
    "first_seen": "2026-10-12T15:36:16+00:00",
    "employer": "Aichwalder Walter GmbH",
    "closed_at": "2026-12-30T12:29:54+00:00"
-  },
-  {
-   "company": "Siemens Energy",
-   "id": "15170-489236262-S",
-   "title": "Industrial Cybersecurity Expert (f/m/d)",
-   "location": "Erlangen, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-489236262-S",
-   "posted": "2026-10-12",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-10-12T15:36:16+00:00",
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "closed_at": "2026-12-19T00:40:48+00:00"
   },
   {
    "company": "MEIKO Maschinenbau",
@@ -79627,7 +78393,8 @@
    "match": 1,
    "src": "agency",
    "first_seen": "2026-10-10T06:00:48+00:00",
-   "employer": "Bechtle AG"
+   "employer": "Bechtle AG",
+   "closed_at": "2027-01-02T06:30:01+00:00"
   },
   {
    "company": "Rheinmetall",
@@ -80095,20 +78862,6 @@
    "employer": "Parker Hannifin GmbH"
   },
   {
-   "company": "Salzgitter",
-   "id": "13645-283460-S",
-   "title": "Betriebsingenieur Elektrotechnik für die Anlagentechnik (w/m/d)",
-   "location": "Salzgitter, Niedersachsen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13645-283460-S",
-   "posted": "2026-11-16",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-10-09T16:50:46+00:00",
-   "seed": true,
-   "employer": "Salzgitter Flachstahl GmbH",
-   "closed_at": "2026-12-19T06:29:46+00:00"
-  },
-  {
    "company": "Stadler",
    "id": "13645-283940-S",
    "title": "Projektmanager:in Instandhaltungsentwicklung im Center of Competence LRV (m/w/d)",
@@ -80159,20 +78912,6 @@
    "first_seen": "2026-10-09T16:50:46+00:00",
    "seed": true,
    "employer": "Zweirad-Center Stadler GmbH"
-  },
-  {
-   "company": "Siemens Energy",
-   "id": "15170-488962326-S",
-   "title": "Teamleiter (w/m/d) Produktion - befristet",
-   "location": "Berlin, Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-488962326-S",
-   "posted": "2026-10-08",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-10-09T16:50:46+00:00",
-   "seed": true,
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "closed_at": "2026-12-19T00:40:48+00:00"
   },
   {
    "company": "Bosch",
@@ -80239,20 +78978,6 @@
    "employer": "KNORR-BREMSE AG"
   },
   {
-   "company": "Siemens Energy",
-   "id": "15170-488445995-S",
-   "title": "Elektroingenieur (w/m/d) - Ableiter- und Componenten",
-   "location": "Berlin, Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-488445995-S",
-   "posted": "2026-10-06",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-10-09T16:50:46+00:00",
-   "seed": true,
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
    "company": "MT Aerospace",
    "id": "10001-1003803333-S",
    "title": "Senior V&V System Engineer (m/w/d)",
@@ -80305,34 +79030,6 @@
    "employer": "Salzgitter Mannesmann Forschung GmbH"
   },
   {
-   "company": "Siemens Energy",
-   "id": "15170-485465917-S",
-   "title": "Resident Supplier Quality Engineer (f/m/d)",
-   "location": "Berlin, Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-485465917-S",
-   "posted": "2026-09-21",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-10-09T16:50:46+00:00",
-   "seed": true,
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
-   "company": "Siemens Energy",
-   "id": "15170-484812419-S",
-   "title": "Supplier Quality Engineer (w/m/d)",
-   "location": "Berlin, Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-484812419-S",
-   "posted": "2026-09-18",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-10-09T16:50:46+00:00",
-   "seed": true,
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
    "company": "Salzgitter",
    "id": "11070-1081096-2-S",
    "title": "Betriebsleiter Qualitätswesen (w/m/d)",
@@ -80372,20 +79069,6 @@
    "seed": true
   },
   {
-   "company": "Siemens Energy",
-   "id": "15170-484291878-S",
-   "title": "Tooling Development Expert (w/m/d) Large Gas Turbine",
-   "location": "Berlin, Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-484291878-S",
-   "posted": "2026-09-15",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-10-09T16:50:46+00:00",
-   "seed": true,
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
    "company": "thyssenkrupp",
    "id": "16604-970911-008-S",
    "title": "Automation Engineer - Project Execution und Product Development (all genders welcome)",
@@ -80397,20 +79080,6 @@
    "first_seen": "2026-10-09T16:50:46+00:00",
    "seed": true,
    "employer": "thyssenkrupp AG Entgeltabrechnung"
-  },
-  {
-   "company": "Siemens Energy",
-   "id": "15170-483225769-S",
-   "title": "Supplier Quality Engineer (w/m/d) -  Generator specifics",
-   "location": "Mülheim an der Ruhr, Nordrhein Westfalen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-483225769-S",
-   "posted": "2026-09-10",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-10-09T16:50:46+00:00",
-   "seed": true,
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "closed_at": "2026-12-19T00:40:48+00:00"
   },
   {
    "company": "Wacker",
@@ -80437,20 +79106,6 @@
    "first_seen": "2026-10-09T16:50:46+00:00",
    "seed": true,
    "employer": "thyssenkrupp Automotive Systems GmbH"
-  },
-  {
-   "company": "Siemens Energy",
-   "id": "15170-482088956-S",
-   "title": "Service Engineer for Marine Applications (Automation Systems) (m/w/d)",
-   "location": "Hamburg, Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-482088956-S",
-   "posted": "2026-09-04",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-10-09T16:50:46+00:00",
-   "seed": true,
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "closed_at": "2026-12-19T00:40:48+00:00"
   },
   {
    "company": "Salzgitter",
@@ -80584,20 +79239,6 @@
    "employer": "Knorr-Bremse Gesellschaft mit beschränkter Haftung"
   },
   {
-   "company": "Siemens Energy",
-   "id": "15170-477584382-S",
-   "title": "Industrial Engineer (w/m/d) Schraubtechnik - Werkerführungsystem",
-   "location": "Berlin, Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-477584382-S",
-   "posted": "2026-08-17",
-   "match": 2,
-   "src": "agency",
-   "first_seen": "2026-10-09T16:50:46+00:00",
-   "seed": true,
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
    "company": "Wabtec",
    "id": "3743990014577156",
    "title": "Electrical Engineer für Daten- und Signalübertragung / Data and Signal Transfer Technologie (m/w/d)",
@@ -80633,20 +79274,6 @@
    "first_seen": "2026-10-09T16:50:46+00:00",
    "seed": true,
    "employer": "MT Aerospace AG"
-  },
-  {
-   "company": "Siemens Energy",
-   "id": "15170-473333046-S",
-   "title": "Elektriker / Mechatroniker (w/m/d) in der Generator-Wickelei",
-   "location": "Mülheim an der Ruhr, Nordrhein Westfalen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-473333046-S",
-   "posted": "2026-07-29",
-   "match": 1,
-   "src": "agency",
-   "first_seen": "2026-10-09T16:50:46+00:00",
-   "seed": true,
-   "employer": "Siemens Energy Global GmbH & Co. KG",
-   "closed_at": "2026-12-19T00:40:48+00:00"
   },
   {
    "company": "Knorr-Bremse",
@@ -87987,7 +86614,8 @@
    "first_seen": "2026-10-08T15:38:14+00:00",
    "seed": true,
    "src": "agency",
-   "employer": "Jenoptik AG"
+   "employer": "Jenoptik AG",
+   "closed_at": "2027-01-02T06:30:01+00:00"
   },
   {
    "company": "Atlas Elektronik",
@@ -88027,7 +86655,8 @@
    "first_seen": "2026-10-08T15:38:14+00:00",
    "seed": true,
    "src": "agency",
-   "employer": "Jenoptik AG"
+   "employer": "Jenoptik AG",
+   "closed_at": "2027-01-02T06:30:01+00:00"
   },
   {
    "company": "Jenoptik",
@@ -88040,7 +86669,8 @@
    "first_seen": "2026-10-08T15:38:14+00:00",
    "seed": true,
    "src": "agency",
-   "employer": "Jenoptik AG"
+   "employer": "Jenoptik AG",
+   "closed_at": "2027-01-02T06:30:01+00:00"
   },
   {
    "company": "Jenoptik",
@@ -88053,7 +86683,8 @@
    "first_seen": "2026-10-08T15:38:14+00:00",
    "seed": true,
    "src": "agency",
-   "employer": "Jenoptik AG"
+   "employer": "Jenoptik AG",
+   "closed_at": "2027-01-02T06:30:01+00:00"
   },
   {
    "company": "General Dynamics",
@@ -88092,7 +86723,8 @@
    "first_seen": "2026-10-08T15:38:14+00:00",
    "seed": true,
    "src": "agency",
-   "employer": "Jenoptik AG"
+   "employer": "Jenoptik AG",
+   "closed_at": "2027-01-02T06:30:01+00:00"
   },
   {
    "company": "Vincorion",
@@ -88172,7 +86804,8 @@
    "first_seen": "2026-10-08T15:38:14+00:00",
    "seed": true,
    "src": "agency",
-   "employer": "Jenoptik AG"
+   "employer": "Jenoptik AG",
+   "closed_at": "2027-01-02T06:30:01+00:00"
   },
   {
    "company": "Lürssen",
@@ -88407,7 +87040,8 @@
    "first_seen": "2026-10-08T15:38:14+00:00",
    "seed": true,
    "src": "agency",
-   "employer": "Jenoptik AG"
+   "employer": "Jenoptik AG",
+   "closed_at": "2027-01-02T06:30:01+00:00"
   },
   {
    "company": "Airbus Defence and Space",
@@ -88433,7 +87067,8 @@
    "first_seen": "2026-10-08T15:38:14+00:00",
    "seed": true,
    "src": "agency",
-   "employer": "Jenoptik AG"
+   "employer": "Jenoptik AG",
+   "closed_at": "2027-01-02T06:30:01+00:00"
   },
   {
    "company": "Moog",
@@ -88485,7 +87120,8 @@
    "first_seen": "2026-10-08T15:38:14+00:00",
    "seed": true,
    "src": "agency",
-   "employer": "Jenoptik AG"
+   "employer": "Jenoptik AG",
+   "closed_at": "2027-01-02T06:30:01+00:00"
   },
   {
    "company": "Dynamit Nobel Defence",
@@ -88616,7 +87252,8 @@
    "first_seen": "2026-10-08T15:38:14+00:00",
    "seed": true,
    "src": "agency",
-   "employer": "Jenoptik AG"
+   "employer": "Jenoptik AG",
+   "closed_at": "2027-01-02T06:30:01+00:00"
   },
   {
    "company": "Airbus Defence and Space",
@@ -91873,20 +90510,6 @@
    "employer": "Daimler Truck AG"
   },
   {
-   "company": "Daimler Truck",
-   "id": "15707-1589710-1-S",
-   "title": "KFZ-Mechatroniker (w/m/d) – Schwerpunkt: Elektrik/Mechanik für Nutzfahrzeugtechnik, Daimler...",
-   "location": "Berlin, Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15707-1589710-1-S",
-   "posted": "2026-08-21",
-   "match": 1,
-   "first_seen": "2026-10-08T13:38:18+00:00",
-   "seed": true,
-   "src": "agency",
-   "employer": "Daimler Truck AG",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
    "company": "Robert Bosch",
    "id": "15986-REF294604Q-456e444-S",
    "title": "Senior Equipment Engineer PVD (m/w/div.)",
@@ -92529,20 +91152,6 @@
    "employer": "Heckler & Koch GmbH"
   },
   {
-   "company": "Voith",
-   "id": "12336-a26f816j0447766-S",
-   "title": "Konstruktionsmechaniker (m|w|d)",
-   "location": "Bayreuth, Bayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12336-a26f816j0447766-S",
-   "posted": "2026-08-04",
-   "match": 2,
-   "first_seen": "2026-10-08T13:38:18+00:00",
-   "seed": true,
-   "src": "agency",
-   "employer": "Voith SE & Co. KG",
-   "closed_at": "2026-12-19T06:29:46+00:00"
-  },
-  {
    "company": "Robert Bosch",
    "id": "15986-REF293236G-91f55bd-S",
    "title": "Engineer - MES und Produktionsmodellierung (w/m/div.)",
@@ -93154,8 +91763,7 @@
    "first_seen": "2026-10-08T13:38:18+00:00",
    "seed": true,
    "src": "agency",
-   "employer": "Bechtle AG",
-   "closed_at": "2027-01-02T00:39:43+00:00"
+   "employer": "Bechtle AG"
   },
   {
    "company": "Bechtle",
@@ -93787,20 +92395,6 @@
   },
   {
    "company": "Daimler Truck",
-   "id": "15707-1589455-1-S",
-   "title": "KFZ-Mechatroniker Schwerpunkt NFZ Daimler Buses Service Center Berlin, Standort Anklam (w/m/d)",
-   "location": "Berlin, Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15707-1589455-1-S",
-   "posted": "2026-06-19",
-   "match": 1,
-   "first_seen": "2026-10-08T13:38:18+00:00",
-   "seed": true,
-   "src": "agency",
-   "employer": "Daimler Truck AG",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
-   "company": "Daimler Truck",
    "id": "15707-1398521-6-S",
    "title": "KFZ-Mechatroniker (w/m/d) für Nutzfahrzeugtechnik, Daimler Buses GmbH, Service Center Garching",
    "location": "Garching bei München, Bayern",
@@ -93862,22 +92456,7 @@
    "first_seen": "2026-10-08T13:38:18+00:00",
    "seed": true,
    "src": "agency",
-   "employer": "Autohaus Matthes GmbH Autorisierter Mercedes-Benz Service und Vermittlung",
-   "closed_at": "2027-01-02T00:39:43+00:00"
-  },
-  {
-   "company": "Daimler Truck",
-   "id": "15707-1588936-1-S",
-   "title": "KFZ-Mechatroniker Schwerpunkt Elektrik und Hochvolttechnik Daimler Buses Service Center Berlin,...",
-   "location": "Berlin, Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15707-1588936-1-S",
-   "posted": "2026-06-18",
-   "match": 1,
-   "first_seen": "2026-10-08T13:38:18+00:00",
-   "seed": true,
-   "src": "agency",
-   "employer": "Daimler Truck AG",
-   "closed_at": "2026-12-19T00:40:48+00:00"
+   "employer": "Autohaus Matthes GmbH Autorisierter Mercedes-Benz Service und Vermittlung"
   },
   {
    "company": "Daimler Truck",
@@ -93904,20 +92483,6 @@
    "seed": true,
    "src": "agency",
    "employer": "Leonardo PersonalKonzept GmbH"
-  },
-  {
-   "company": "Daimler Truck",
-   "id": "15707-1368657-6-S",
-   "title": "KFZ-Mechatroniker (m/w/d) für Nutzfahrzeugtechnik, Daimler Buses GmbH, Service Center in Berlin...",
-   "location": "Berlin, Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15707-1368657-6-S",
-   "posted": "2026-06-17",
-   "match": 1,
-   "first_seen": "2026-10-08T13:38:18+00:00",
-   "seed": true,
-   "src": "agency",
-   "employer": "Daimler Truck AG",
-   "closed_at": "2026-12-19T00:40:48+00:00"
   },
   {
    "company": "EY",
@@ -95369,20 +93934,6 @@
    "employer": "Sandro Walter"
   },
   {
-   "company": "Daimler Truck",
-   "id": "15707-1377042-5-S",
-   "title": "KFZ-Mechatroniker (m/w/d) – Schwerpunkt: Elektrik/Mechanik für Nutzfahrzeugtechnik, Daimler...",
-   "location": "Berlin, Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15707-1377042-5-S",
-   "posted": "2026-03-23",
-   "match": 1,
-   "first_seen": "2026-10-08T13:38:18+00:00",
-   "seed": true,
-   "src": "agency",
-   "employer": "Daimler Truck AG",
-   "closed_at": "2026-12-19T00:40:48+00:00"
-  },
-  {
    "company": "TKMS",
    "id": "16604-954631-008-S",
    "title": "(Junior) Systemingenieur (m/w/d) Sensor- und Effektor-Systeme",
@@ -95526,19 +94077,6 @@
    "employer": "Varta Aktiengesellschaft"
   },
   {
-   "company": "Telegärtner Karl Gärtner",
-   "id": "10000-1205751782-S",
-   "title": "Produktionsmitarbeiter (m/w/d)",
-   "location": "Steinenbronn, Württemberg, Baden Wuerttemberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1205751782-S",
-   "posted": "2026-03-06",
-   "match": 1,
-   "first_seen": "2026-10-08T13:38:18+00:00",
-   "seed": true,
-   "src": "agency",
-   "employer": "Telegärtner Karl Gärtner GmbH Fernmeldetechnik"
-  },
-  {
    "company": "Leonardo",
    "id": "10001-1002419245-S",
    "title": "Produktionsmitarbeiter (m/w/d)",
@@ -95563,6 +94101,19 @@
    "seed": true,
    "src": "agency",
    "employer": "Leonardo PersonalKonzept GmbH"
+  },
+  {
+   "company": "Telegärtner Karl Gärtner",
+   "id": "10000-1205751782-S",
+   "title": "Produktionsmitarbeiter (m/w/d)",
+   "location": "Steinenbronn, Württemberg, Baden Wuerttemberg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1205751782-S",
+   "posted": "2026-03-06",
+   "match": 1,
+   "first_seen": "2026-10-08T13:38:18+00:00",
+   "seed": true,
+   "src": "agency",
+   "employer": "Telegärtner Karl Gärtner GmbH Fernmeldetechnik"
   },
   {
    "company": "SH",
@@ -97756,5 +96307,5 @@
    "src": "site"
   }
  ],
- "updated": "2027-01-02T05:10:55+00:00"
+ "updated": "2027-01-02T06:30:01+00:00"
 }
