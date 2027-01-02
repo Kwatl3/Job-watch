@@ -4070,9 +4070,9 @@
    "raw": 14
   },
   "Northern Data": {
-   "ok": true,
-   "count": 0,
-   "raw": 2
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='northerndata.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/northerndata/NorthernDataCareers/jobs (Caused by ResponseError('too many ",
+   "count": 0
   },
   "IONOS": {
    "ok": true,
@@ -86795,18 +86795,6 @@
    "first_seen": "2026-10-09T06:06:52+00:00"
   },
   {
-   "company": "The Exploration Company",
-   "id": "3c87ef04-f1ba-4755-b84d-d9612984de8a",
-   "title": "Future Projects Thermal Engineer",
-   "location": "Munich, Germany",
-   "url": "https://jobs.ashbyhq.com/the-exploration-company/3c87ef04-f1ba-4755-b84d-d9612984de8a",
-   "posted": "2026-08-14",
-   "match": 1,
-   "src": "site",
-   "first_seen": "2026-10-09T06:06:52+00:00",
-   "closed_at": "2026-12-19T05:10:27+00:00"
-  },
-  {
    "company": "Diehl",
    "id": "https://new.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/entwicklungsingenieur-m-w-d-navigation-fuer-waffensysteme",
    "title": "Entwicklungsingenieur (m/w/d) Navigation für Waffensysteme",
@@ -97768,5 +97756,5 @@
    "src": "site"
   }
  ],
- "updated": "2027-01-02T04:12:47+00:00"
+ "updated": "2027-01-02T05:10:55+00:00"
 }
